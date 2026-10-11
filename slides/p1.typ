@@ -21,7 +21,7 @@
 )
 
 // Global settings.
-#set text(font: "New Computer Modern", weight: "semibold", size: 20pt, hyphenate: false, lang: "pl")
+#set text(font: "New Computer Modern", weight: "semibold", size: 20pt, hyphenate: false, lang: "eng")
 #set strong(delta: 100)
 #set par(justify: true)
 #set enum(numbering: n => block(fill: enumColor, radius: 2pt, inset: .1em)[#text(fill: white, [#n.])])
@@ -184,4 +184,100 @@
 
   - Additionally, you are allowed to miss up to #highlight[2 classes in the case of a formal excuse.]
 
+]
+
+#slide(title: [Attendance])[
+  #set align(center)
+  #image("png/pretty_please.jpg")
+]
+
+#new-section-slide([Objectives])
+
+#slide(title: [Objectives])[
+  - This course is designed to introduce students to dynamic social psychology concepts.
+
+  - Students will learn how the concepts from this field of study can be applied to real life situations.
+
+  - Students will develop knowledge and skills to find different dynamic explanations for human behavior in social situations.
+
+  - Students will aquire deep understanding and knowledge of connections between psychology and dynamical psychology, and will be able to analyze the impact of these connections on the development of psychology including complex systems and new patterns of behavior.
+]
+
+#new-section-slide([Dynamical Social Psychology])
+
+#focus-slide(background: mainColor,[
+  #set align(center)
+  What is Social Psychology?
+])
+
+#slide(title: [What is Social Psychology?])[
+  #set quote(block: true)
+  #v(25%)
+
+  #quote(attribution: "Allport, 1954", quotes: true)[Scientific investigation of how #highlight[thoughts, feelings and behavior] of individuals are #highlight[influenced] by the actual, imagined or implied #highlight[presence of others.]]
+]
+
+#focus-slide(background: mainColor,[
+  #set align(center)
+  What does dynamical mean?
+])
+
+#slide(title: [What does dynamical mean?])[
+  #grid(
+    columns: (1fr, 1fr),
+    align: (center, center),
+    column-gutter: 2em,
+    [
+      #v(15%)
+      #showybox(
+        frame: (
+          border-color: blue.darken(50%),
+          title-color: blue.lighten(60%),
+          body-color: white//otherColor.lighten(80%)
+        ),
+        title-style: (
+          color: black,
+          weight: "bold",
+          align: center
+        ),
+        shadow: (
+          offset: 3pt,
+        ),
+        title: "Dynamical System",
+        [
+          In mathematics, a dynamical system is a system in which a function describes #highlight[the time dependence] of a point in an ambient space, such as in a parametric curve.
+        ]
+        )
+    ],
+    [
+      #image("png/population_grwoth.png")
+    ]
+  )
+]
+
+#focus-slide(background: mainColor,[
+  In simple terms, #highlight[dynamical] means that things change in time.
+])
+
+#slide(title: [Dynamical Social Psychology])[
+  #grid(
+    columns: (2.3fr, 1fr),
+
+    align: (left, center),
+    [
+      - Social Psychology has always though about itself as dynamic.
+
+      - We talk about of group dynamics, dynamics of attitude change, interpersonal dynamics, etc.
+
+      - However, traditional social psychology often treats these dynamics in a static or linear manner, without fully capturing the complexity of change over time.
+
+      - That is because traditional methods often rely on static snapshots or linear models, which fail to capture the nonlinear and time-dependent nature of social interactions.
+    ],
+    [
+      #image("png/lalka.jpg")
+    ]
+  )
+]
+
+#slide(title: [Dynamical Social Psychology])[
 ]
