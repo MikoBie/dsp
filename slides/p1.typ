@@ -250,7 +250,7 @@
         )
     ],
     [
-      #image("png/population_grwoth.png")
+      #image("png/population_growth.png")
     ]
   )
 ]
