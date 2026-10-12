@@ -30,8 +30,11 @@
   #set text(fill: white)
   #it
 ]
-#show figure.caption: set text(size: 12pt)
 #show figure: set figure.caption(separator: ". ")
+#show figure.where(kind: image): it => {
+    it.body
+    it.caption.body
+  }
 #show figure.where(kind: table): set figure.caption(position: top)
 #show figure.where(kind: image): set figure(supplement: "Figure")
 #show smallcaps: it =>{
@@ -62,10 +65,6 @@
 // Regular slide.
 #slide(title: [Mikołaj Biesaga])[
   #set align(center)
-  #show figure: it => {
-    it.body
-    it.caption.body
-  }
   #grid(columns: (1fr, 1fr, 1fr),
   [
     #figure(image("png/gww.jpg", height: 85%),
@@ -136,7 +135,7 @@
     [Workshops],
     [
       #set align(left)
-      Multiple-choice tests:
+      Multiple-choice test:
 
       - 50 questions
       - questions from the lectures and literature
@@ -146,7 +145,7 @@
     ],
     [
       #set align(left)
-      Group projects:
+      Group project:
 
       - report and presentation
 
@@ -159,31 +158,30 @@
   #set align(center)
   #v(15%)
   #grid(
-    columns: (14em, 1em),
+    columns: (14em, 5em),
     align: (left, center),
     column-gutter: 2em,
     row-gutter: 1em,
     [Very good (5)],
-    [91-100],
+    [91-10 pts],
     [Good plus (4,5)],
-    [81-90],
+    [81-90 pts],
     [Good (4)],
-    [71-80],
+    [71-80 pts],
     [Satisfactory plus (3,5)],
-    [61-70],
+    [61-70 pts],
     [Satisfactory (3)],
-    [51-60],
-    [Fail (2)],
-    [0-50]
+    [51-60 pts],
+    [#set text(red); Fail (2)],
+    [#set text(red); 0-50 pts]
   )
 ]
 
 #slide(title: [Attendance])[
   #v(25%)
-  - You are allowed to miss up to #highlight[2 classes without a formal excuse.]
+  - The attendance is #highlight[compulatory.]
 
-  - Additionally, you are allowed to miss up to #highlight[2 classes in the case of a formal excuse.]
-
+  - According to the Study Regulations (§ 22 Section 4), the permissible number of #highlight[absences] is #highlight[no more than 20%.]
 ]
 
 #slide(title: [Attendance])[
@@ -194,7 +192,7 @@
 #new-section-slide([Objectives])
 
 #slide(title: [Objectives])[
-  - This course is designed to introduce students to dynamic social psychology concepts.
+  - This course is designed to introduce students to dynamical social psychology concepts.
 
   - Students will learn how the concepts from this field of study can be applied to real life situations.
 
@@ -280,4 +278,304 @@
 ]
 
 #slide(title: [Dynamical Social Psychology])[
+  #show strike: set strike(stroke: red)
+  #v(15%)
+  Studying social psychological phenomena is #strike[a challenge] an opportunity for growth for at least two reasons:
+    - Human thoughts, feelings and behaviors are inherently dynamic & depend on numerous external but also internal factors;
+    - Social psychological phenomena are complex, and this applies to many levels of analysis:
+      - Intra-individual
+      - Inter-individual
+]
+
+#slide(title: [Exercise])[
+  #grid(
+    columns: (.5fr, 1fr),
+    align: (left, center),
+    column-gutter: 1em,
+    [
+      #v(20%)
+      Draw how your emotions has changed over time. From when you got the acceptance letter to this day.
+
+    ],
+    [
+      #set align(center)
+      #set par(leading: .2em)
+      #set text(12pt)
+
+      #v(15%)
+      #cetz.canvas({
+      import cetz.draw: *
+      import cetz-plot: *
+      import calc.pow
+      import calc.cos
+      import calc: *
+
+      line((0,0), (16,0), mark: (end: ">"), stroke: 2pt, name: "time")
+      line((0,-3), (0,3), mark: (end: ">", start: ">"), stroke: 2pt)
+      content((-.5,0), angle:90deg, [#set align(center);Emotions\ (negative-positive)])
+      content((2,-.5), [Accepted])
+      content((10,-.5), [Arrival])
+      content((14,-.5), [Today])
+      line((2,-.1), (2,.1), stroke: 1pt)
+      line((10,-.1), (10,.1), stroke: 1pt)
+      line((14,-.1), (14,.1), stroke: 1pt)
+      content("time.end", anchor: "north", padding: .2em, [#set align(center);t])
+
+      })
+    ])
+]
+
+#slide(title: [Exercise])[
+      #set align(center)
+      #set par(leading: .2em)
+      #set text(12pt)
+
+      #v(15%)
+      #cetz.canvas({
+      import cetz.draw: *
+      import cetz-plot: *
+      import calc.pow
+      import calc.cos
+      import calc: *
+
+      line((0,0), (16,0), mark: (end: ">"), stroke: 2pt, name: "time")
+      line((0,-3), (0,3), mark: (end: ">", start: ">"), stroke: 2pt)
+      content((-.5,0), angle:90deg, [#set align(center);Emotions\ (negative-positive)])
+      content((2,-.5), [Accepted])
+      content((10,-.5), [Arrival])
+      content((14,-.5), [Today])
+      line((2,-.1), (2,.1), stroke: 1pt)
+      line((10,-.1), (10,.1), stroke: 1pt)
+      line((14,-.1), (14,.1), stroke: 1pt)
+      content("time.end", anchor: "north", padding: .2em, [#set align(center);t])
+      catmull((2,2), (5,.75), (8,.25), (9.75,-.2), (12,.75), (14,.5), tension: .5, stroke: blue)
+
+      })
+
+]
+
+#slide(title: [Dynamical Social Psychology])[
+  #set align(center)
+  #image("png/complex.jpeg")
+]
+
+#slide(title: [Dynamical Social Psychology])[
+  #v(10%)
+  Dynamic social psychology focuses on:
+  - _Intrinsic dynamics_: how attitudes, emotions, behaviour changes within a person (or more broadly, a system) over time than can be caused internally;
+
+  - _Complexity_ of the causal mechanisms producing social psychological phenomena and that phenomena itself.
+
+  In other words, #highlight[dynamical social psychology] allows to capture the #highlight[internal locus] and #highlight[complexity] of the cause of human experience in the precise language of science.
+]
+
+#focus-slide(background: mainColor, [
+  The main focus of Dynamical Social Psychology is to describe social psychological phenomena rather than merely explain them in simple casual terms.
+])
+
+#focus-slide(background: mainColor, [#set align(center); Is it new?])
+
+#focus-slide(background: mainColor, [#set align(center); Not really!])
+
+  
+#slide(title: [Is it new?])[
+
+  - William James (1890) – dynamic nature of thought and the "stream of consciousness";
+
+  - Charles Cooley (1902) – People experience a constant need to act, even in the absence of external forces and stimuli;
+
+  - Kurt Lewin (1936) – stability and variability in human behavior is an effect of a constant struggle to resolve inner conflicts resulting from different motivational forces;
+
+  - Solomon Ash (1946) – social judgments reflect a dynamic interplay of thoughts and feelings, on the basis of which unique wholes (Gestalts) emerge that cannot be reduced to the sum of their constituent elements.
+
+]
+
+#focus-slide(background: mainColor, [#set align(center); So why now-ish?])
+
+#slide(title: [So why now-ish?])[
+  - Shift from motivational to cognitive explanations of behavior between 1950s and 1990;
+  
+  - Cognitive approaches are more aligned with comparing behavior to some standard of rationality (think of rational choice theory from political science and economics);
+
+  - Dynamic processes are more aligned with motivational processes underlying behavior;
+
+  - Development of technology (computers, LLMs, etc.) and development of scientific language to describe the dynamics properly.
+
+]
+
+#focus-slide(background: mainColor, [#set align(center); So how?])
+
+#focus-slide(background: white)[
+  #set align(center)
+  #image("png/power_of_friendship.jpg")
+]
+#slide(title: [The Theory of Dynamical Systems])[
+
+  Dynamical systems theory describes the connections among a system’s elements and the changes in the system’s behavior to which this connections give rise.
+
+  #v(10%)
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
+    [
+      #showybox(
+      frame: (
+        border-color: yellow.darken(50%),
+        title-color: yellow.lighten(60%),
+        body-color: white//otherColor.lighten(80%)
+      ),
+      title-style: (
+        color: black,
+        weight: "bold",
+        align: center
+      ),
+      shadow: (
+        offset: 3pt,
+      ),
+      title: "Non-linear effects",
+      [
+        A small change in the state of one element can have big impact on the states of other elements.
+      ]
+      )
+    ],
+    [
+      #showybox(
+      frame: (
+        border-color: blue.darken(50%),
+        title-color: blue.lighten(60%),
+        body-color: white//otherColor.lighten(80%)
+      ),
+      title-style: (
+        color: black,
+        weight: "bold",
+        align: center
+      ),
+      shadow: (
+        offset: 3pt,
+      ),
+      title: "Emergence",
+      [
+        Interactions among few simple elements may produce extremely complex behavior.
+      ]
+      )
+    ]
+  )
+]
+
+#slide(title: [The Theory of Dynamical Systems])[
+
+  Dynamical systems theory describes the connections among a system’s elements and the changes in the system’s behavior to which this connections give rise.
+
+
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
+    [
+      #figure(
+        image("png/covid-19.png", height: 60%),
+        caption: "Non-linear effects."
+      )
+    ],
+    [
+      #figure(
+        image("png/flockofbirds.jpeg", width: 71%),
+        caption: "Emergence (mbolina/Getty Images)."
+      )
+    ]
+  )
+]
+
+#focus-slide(background: mainColor)[
+  In the Dynamical Social Psychology, we will use the Theory of Dynamical Systems to track intrinsic dynamics and complexity of social systems.
+]
+
+#slide(title: [Intrinsic Dynamics])[
+  #set align(center)
+  #image("png/intrinsic_dynamics.png", width: 80%)
+]
+
+#focus-slide(background: mainColor)[
+  Very often people themselves are the sources of their own thoughts, feelings, and actions.
+]
+
+#slide(title: [Intrinsic Dynamics])[
+
+  The state of the system is determined by its state in the previous moment:
+  #context[
+    #set align(center)
+    $x_{t+1} = f(x_t)$
+  ]
+  #v(10%)
+  Bidirectional influences are common, meaning that cause and effect can influence each other reciprocally.
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
+    [
+      #showybox(
+      frame: (
+        border-color: yellow.darken(50%),
+        title-color: yellow.lighten(60%),
+        body-color: white//otherColor.lighten(80%)
+      ),
+      title-style: (
+        color: black,
+        weight: "bold",
+        align: center
+      ),
+      shadow: (
+        offset: 3pt,
+      ),
+      title: "Positive feedback loops",
+      [
+        It amplifies change – the more it happens, the more it continues.
+      ]
+      )
+    ],
+    [
+      #showybox(
+      frame: (
+        border-color: blue.darken(50%),
+        title-color: blue.lighten(60%),
+        body-color: white//otherColor.lighten(80%)
+      ),
+      title-style: (
+        color: black,
+        weight: "bold",
+        align: center
+      ),
+      shadow: (
+        offset: 3pt,
+      ),
+      title: "Negative feedback loops",
+      [
+        It reduces change – the more it happens, the more it stabilizes.
+      ]
+      )
+    ]
+  )
+
+
+]
+
+#focus-slide(background: mainColor)[
+  External factors interact with internal dynamics and can change the behavior of the system, but their effect can only be described when considering the system’s internally generated sources of change.
+]
+
+
+#slide(title: [Intrinsic Dynamics -- Ruprechter et al. (2020)])[
+  #set align(center)
+  #image("png/wikipedia_chart.png", width: 80%)
+]
+
+#focus-slide(background: mainColor)[
+  In social psychology interaction between intrinsic dynamics and external factors is traditionally known as the Person x Situation interaction.
+]
+
+#slide(title: [Intrinsic Dynamics -- external factors])[
+
+  - Many of the features of human actions do not conform to simple cause-and-effect relationships.
+
+  - Rather, patterns of causal relations shape the phenomena in question.
+
+
 ]
