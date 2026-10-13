@@ -557,6 +557,25 @@
 
 ]
 
+#slide(title: [Feedback loops])[
+  #grid(
+    columns: (1fr, .76fr),
+    column-gutter: 1em,
+    [
+      #figure(
+        image("png/barca_femini.png"),
+        caption: [Positive feedback loop (FC Barcelona)]
+      )
+    ],
+    [
+      #figure(
+        image("png/barca_men.jpeg", height: 80%),
+        caption: [Negative feedback loop]
+      )
+    ]
+  )
+]
+
 #focus-slide(background: mainColor)[
   External factors interact with internal dynamics and can change the behavior of the system, but their effect can only be described when considering the system’s internally generated sources of change.
 ]
@@ -568,14 +587,307 @@
 ]
 
 #focus-slide(background: mainColor)[
-  In social psychology interaction between intrinsic dynamics and external factors is traditionally known as the Person x Situation interaction.
+  In social psychology interaction between intrinsic dynamics and external factors is traditionally known as the #highlight[Person x Situation] interaction.
 ]
 
-#slide(title: [Intrinsic Dynamics -- external factors])[
+#slide(title: [Intrinsic Dynamics -- patterns])[
+  Focus on intrinsic dynamics allows to investigate the pattern of change as a unit of analysis.
+  #set align(center)
+  #image("png/influenza.png", height: 80%)
 
-  - Many of the features of human actions do not conform to simple cause-and-effect relationships.
+]
 
-  - Rather, patterns of causal relations shape the phenomena in question.
+#focus-slide(background: mainColor)[
+  Instead of focusing on the static value of a given variable (emotions, attitudes, behavior), #highlight[we analyze the changes over some time frame.]
+]
 
+#slide(title: [Complex Systems])[
+  #grid(
+    columns: (1fr, .5fr),
+    column-gutter: 1em,
+    align: (left, right),
+    [
+      #v(15%)
+      Complex systems are characterized by multiple interacting components (subsytems), such as atoms, molecules, cells, neurons, and even entire organisms (people).
+      #v(10%)
+
+      These interactions result in emergent behavior of the system that cannot be predicted solely from the properties of individual components.
+    ],
+    [
+      #image("png/cities_science.jpg")
+    ]
+  )
+]
+
+#slide(title: [Complex Systems in Social Science])[
+  #set text(14pt, hyphenate: true)
+  #set par(justify: false)
+  #grid(
+    columns: (1fr, 1fr, 1fr),
+    align: (center, center, center),
+    column-gutter: 1em,
+    [
+      #figure(
+        image("png/insideout.jpeg", height: 80%),
+        caption: [emotions, thoughts, feelings, etc.]
+      )
+    ],
+    [
+      #figure(
+        image("png/ladyandtramp.jpeg", height: 80%),
+        caption: [romantic relationships, social interactions, etc.]
+      )
+    ],
+    [
+      #figure(
+        image("png/spacejam.jpg", height: 80%),
+        caption: [group interactions, social dynamics, etc.]
+      )
+    ]
+    )
+]
+
+#slide(title: [Emergence of Segregation])[
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
+    align: (left, right),
+    [
+      - A -- the best investments (green);
+      - B -- desirable neighborhoods (blue);
+      - C -- neighborhoods in decline (yellow);
+      - D -- areas considered hazardous (red). 
+      The ratings purported to use #highlight[objective criteria;] the HOLC and FHA #highlight[valued homogeneity over heterogeneity,] particularly in regard to ethnicity and race.
+
+    ],
+    [
+      #v(5%)
+      #figure(
+        image("png/segregation.png"),
+        caption: [from #link("https://www.pbssocal.org/shows/lost-la/segregation-in-the-city-of-angels-a-1939-map-of-housing-inequality-in-l-a")[PBSOCAL]]
+      )
+    ],
+  )
+]
+
+#slide(title: [Emergence of Segregation])[
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
+    align: (left, right),
+    [
+    #set quote(block: true)
+    
+    #v(10%)
+    #quote(attribution: "Reft, 2017",quotes: true)[Neighborhoods fell into a vicious circle of decline: the inability to access capital lead to disrepair and the physical decline of a community’s housing stock, which in turn reinforced the redline designation. ]
+
+    ],
+    [
+      #v(5%)
+      #figure(
+        image("png/segregation.png"),
+        caption: [from #link("https://www.pbssocal.org/shows/lost-la/segregation-in-the-city-of-angels-a-1939-map-of-housing-inequality-in-l-a")[PBSOCAL]]
+      )
+    ],
+  )
+
+]
+
+#focus-slide(background: white)[
+  #set align(center)
+  #image("png/charliebrown.jpeg")
+]
+
+#slide(title: [Reasons to be optimistic])[
+  + Simplification -- very often complex behavior is produced by simple underlying rules.
+    - Key challenge: finding the right level of simplification!
+
+  + Limited number of equilibria -- despite the complexity, systems often settle into a few stable states.
+    - Identifying those stable states should come as a first task if we want to describe any complex system.
+
+  + Complex Systems can usually be visualized as networks.
+    - Nodes represent entities and edges represent relationships between them.
+]
+
+#slide(title: [Attractors in Complex Systems])[
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
+    align: (left, right),
+    [
+      #set quote(block: true)
+      #v(10%)
+      #quote(quotes: false)[Attractor is a #highlight[state] or a reliable #highlight[pattern of changes] (e.g. oscillations between two states), #highlight[toward which a dynamical system evolves over time], and to which the system returns after it has been perturbed.]
+    ],
+    [
+      #set par(justify: false)
+      #v(5%)
+      #figure(
+        image("png/attractor.jpg"),
+        caption: [from Vallacher, Van Geert, & Nowak (2015)]
+      )
+    ],
+  )
+]
+
+#slide(title: [Types of attractors in Complex Systems])[
+  #v(15%)
+  #grid(
+    columns: (1fr, 1fr, 1fr),
+    column-gutter: 1em,
+    align: (center, center, center),
+    [
+      #showybox(
+        frame: (
+          border-color: yellow.darken(50%),
+          title-color: yellow.lighten(60%),
+          body-color: white//otherColor.lighten(80%)
+        ),
+        title-style: (
+          color: black,
+          weight: "bold",
+          align: center
+        ),
+        shadow: (
+          offset: 3pt,
+        ),
+        title: "Fixed-point",
+        [
+          Single stable state that system settles into.
+        ],
+        [
+          #set par(justify: false)
+          attitudes, beliefs, preferences
+        ]
+        )
+    ],
+    [
+      #showybox(
+        frame: (
+          border-color: blue.darken(50%),
+          title-color: blue.lighten(60%),
+          body-color: white//otherColor.lighten(80%)
+        ),
+        title-style: (
+          color: black,
+          weight: "bold",
+          align: center
+        ),
+        shadow: (
+          offset: 3pt,
+        ),
+        title: "Periodic",
+        [
+          System oscillates between states in a periodic pattern.
+        ],
+        [
+          #set par(justify: false)
+          bipolar disorder, turn-taking
+        ]
+        )
+
+    ],
+    [
+      #showybox(
+        frame: (
+          border-color: red.darken(50%),
+          title-color: red.lighten(60%),
+          body-color: white//otherColor.lighten(80%)
+        ),
+        title-style: (
+          color: black,
+          weight: "bold",
+          align: center
+        ),
+        shadow: (
+          offset: 3pt,
+        ),
+        title: "Chaotic (stange)",
+        [
+          System will never visit the same state twice.
+        ],
+        [
+          conflict between two people
+        ]
+        )
+    ]
+  )
+]
+
+#focus-slide(background: mainColor)[
+  The opposite of an attractor, in dynamical systems' theory (more frequently than "repellor"), is a #highlight[repeller], a state or pattern of changes that the system moves away from over time.
+]
+
+#slide(title: [Methods])[
+  
+  - As mentioned, key characteristics of dynamic systems include #highlight[intrinsic dynamics] and #highlight[non-linearity.]
+
+  - For that reason, methods used dynamic social psychology need to be able to:
+    - Capture evolution of the system in time;
+    - Capture the non-linear complexity of the system.
+
+  - We will focus on three main methods:
+    - Differential/difference equations
+    - Cellular automata and agent-based modelling
+    - Network analysis
+]
+
+#slide(title: [Differential equations])[
+  Dynamic systems may be described by the system of equations that account for change in time. The equations include two types of parameters:
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
+    [
+      #showybox(
+        frame: (
+          border-color: yellow.darken(50%),
+          title-color: yellow.lighten(60%),
+          body-color: white//otherColor.lighten(80%)
+        ),
+        title-style: (
+          color: black,
+          weight: "bold",
+          align: center
+        ),
+        shadow: (
+          offset: 3pt,
+        ),
+        title: "Order parameter",
+        [
+          Tells you what the system is doing in time (dynamics).
+        ],
+        )
+    ],
+    [
+      #showybox(
+        frame: (
+          border-color: blue.darken(50%),
+          title-color: blue.lighten(60%),
+          body-color: white//otherColor.lighten(80%)
+        ),
+        title-style: (
+          color: black,
+          weight: "bold",
+          align: center
+        ),
+        shadow: (
+          offset: 3pt,
+        ),
+        title: "Control parameter",
+        [
+          Tells you under which conditions the system is doing it (structure).
+        ],
+        )
+    ]
+  )
+]
+
+
+#focus-slide(background: white)[
+  #set align(center)
+  #image("png/captain.jpg")
+]
+
+#slide(title: [Bibliography])[
 
 ]
