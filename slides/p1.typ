@@ -179,7 +179,7 @@
 
 #slide(title: [Attendance])[
   #v(25%)
-  - The attendance is #highlight[compulatory.]
+  - The attendance is #highlight[obligatory.]
 
   - According to the Study Regulations (§ 22 Section 4), the permissible number of #highlight[absences] is #highlight[no more than 20%.]
 ]
@@ -833,7 +833,8 @@
 ]
 
 #slide(title: [Differential equations])[
-  Dynamic systems may be described by the system of equations that account for change in time. The equations include two types of parameters:
+  #v(10%)
+  Dynamic systems may be described by the system of equations that accounts for change in time. The equations include two types of parameters:
   #grid(
     columns: (1fr, 1fr),
     column-gutter: 1em,
@@ -882,6 +883,151 @@
   )
 ]
 
+#slide(title: [When is it worth going to a bar?])[
+  #set align(center)
+
+  #image("png/barstudio.jpeg")
+]
+
+#slide(title: [When is it worth going to a bar?])[
+  #grid(
+    columns: (1fr, .5fr),
+    column-gutter: 1em,
+    align: (left, right),
+    [
+    #v(10%)
+    A simple model for bar attendance:
+      - The bar has a fixed capacity of people;
+
+      - If the bar is full, nobody likes it;
+
+      - The decision to go to the bar depends on how crowded it was the previous day.
+    ],
+    [
+      #figure(
+        image("png/barstudio.jpeg", height: 80%),
+        caption: [Bar Studio]
+      )
+    ]
+  )
+]
+
+#slide(title: [When is it worth going to a bar?])[
+  #grid(
+    columns: (1fr, .5fr),
+    column-gutter: 1em,
+    align: (left, right),
+    [
+    Initial occupancy:
+    #context[
+      #set align(center)
+      $"ba"_0 = 0.2$
+    ]
+    Word of mouth growth (order parameter):
+    #context[
+      #set align(center)
+      $"ba"_{t+1} = r times("ba"_t)$
+    ]
+    Constraint for overcrowding (control parameter):
+    #context[
+      #set align(center)
+      $"ba"_{t+1} = (1 - "ba"_t)$
+    ]
+    Bar Dynamics:
+    #context[
+      #set align(center)
+      $"ba"_{t+1} = r times("ba"_t) times (1 - "ba"_t)$
+    ]
+
+    ],
+    [
+      #figure(
+        image("png/barstudio.jpeg", height: 80%),
+        caption: [Bar Studio]
+      )
+    ]
+  )
+]
+
+#slide(title: [When is it worth going to a bar?])[
+  #set align(center)
+
+  #image("png/bar_dynamics.png")
+]
+
+#focus-slide(background: mainColor)[
+  Identifying the order and control parameters is a theoretical task.
+]
+
+#slide(title: [Agent Based Modeling])[
+  #grid(
+    columns: (1fr, .6fr),
+    column-gutter: 1em,
+    align: (left, right),
+    [
+      - Instead of modeling the behavior of the whole system, we model behavior at the level of individual components (cells).
+
+      - Agent Based Model consists of a grid of cells, each of which can be in a finite number of states.
+
+      - The state of each cell at the next time step is determined by a set of rules that depend on the states of neighboring cells.
+
+      - We can observe complex global behavior emerging from simple local rules.
+
+    ],
+    [
+      #figure(
+        image("png/polygons.png", height: 80%),
+        caption: [#link("https://ncase.me/polygons/")[by Nicky Case]]
+      )
+
+    ]
+  )
+]
+
+#slide(title: [Networks Analysis])[
+  #grid(
+    columns: (1fr, 1fr),
+    align: (left, right),
+    column-gutter: 1em,
+    [
+      - Networks are composed of nodes (vertices) and edges (links) connecting them.
+
+      - They can represent various real-world systems, such as social networks, transportation networks, and biological networks.
+
+      - Analyzing network structure helps us understand the behavior and properties of complex systems.
+    ],
+    [
+      #figure(
+        image("png/baconoracle.png", height: 80%),
+        caption: [from #link("https://baconoracle.com/")[The Oracle of Bacon]]
+      )
+    ]
+  )
+]
+
+#slide(title: [Networks Analysis])[
+  #grid(
+    columns: (1fr, .7fr),
+    align: (left, right),
+    column-gutter: 1em,
+    [
+      1. Think about people you would ask for emotional support.
+        - Who are the central figures in your support network?
+
+      2. Now, think about people you would turn to for legal advice.
+        - Who are the central figures in your legal support network?
+
+      3. Do the central figures in your emotional support network overlap with those in your legal support network?
+    ],
+    [
+      #figure(
+        image("png/baconoracle.png", height: 80%),
+        caption: [from #link("https://baconoracle.com/")[The Oracle of Bacon]]
+      )
+    ]
+  )
+
+]
 
 #focus-slide(background: white)[
   #set align(center)
@@ -889,5 +1035,19 @@
 ]
 
 #slide(title: [Bibliography])[
+  #set text(16pt)
+  - Allport, G. W. (1954). The historical background of modern social psychology. In G. Lindzey (Ed.), Handbook of Social Psychology (Vol. 1, pp. 3–56). Addison-Wesley.
 
+  - Asch, S. E. (1946). Forming impressions of personality. The Journal of Abnormal and Social Psychology, 41(3), 258–290.
+
+  - Cooley, C. H. (1902). Human nature and the social order. Charles Scribner's Sons.
+
+  - James, W. (1890). The principles of psychology (Vol. 1). Henry Holt and Company.
+
+
+  - Lewin, K. (1936). Principles of topological psychology. McGraw-Hill.
+
+  - Ruprechter, T., Horta Ribeiro, M., Santos, T. et al. Volunteer contributions to Wikipedia increased during COVID-19 mobility restrictions. Sci Rep 11, 21505 (2021).
+
+  - Vallacher, R. R., Van Geert, P., & Nowak, A. (2015). The intrinsic dynamics of psychological process. Current Directions in Psychological Science, 24(1), 58–64.
 ]
