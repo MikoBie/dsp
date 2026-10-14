@@ -719,7 +719,7 @@
     [
       #set quote(block: true)
       #v(10%)
-      #quote(quotes: false)[Attractor is a #highlight[state] or a reliable #highlight[pattern of changes] (e.g. oscillations between two states), #highlight[toward which a dynamical system evolves over time], and to which the system returns after it has been perturbed.]
+      #quote(quotes: false)[Attractor is a #highlight[state] or a reliable #highlight[pattern of changes] (e.g. oscillations between two states), #highlight[toward which a dynamical system evolves over time,] and to which the system returns after it has been perturbed.]
     ],
     [
       #set par(justify: false)
