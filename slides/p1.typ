@@ -95,7 +95,7 @@
     [#set text(fill: enumColor); Office Hours:],
     [Wednesdays before or after class (please email to schedule)],
     [#set text(fill: enumColor); Emails:],
-    [the official info will go througs emails],
+    [the official info will go through emails],
     [#set text(fill: enumColor);Google Classroom:],
     [materials and presentations will be posted on Google Classroom]
   )
@@ -267,7 +267,7 @@
 
       - We talk about of group dynamics, dynamics of attitude change, interpersonal dynamics, etc.
 
-      - However, traditional social psychology often treats these dynamics in a static or linear manner, without fully capturing the complexity of change over time.
+      - However, traditional #highlight[social psychology] often #highlight[treats these dynamics in a static or linear manner,] without fully capturing the complexity of change over time.
 
       - That is because traditional methods often rely on static snapshots or linear models, which fail to capture the nonlinear and time-dependent nature of social interactions.
     ],
@@ -279,11 +279,13 @@
 
 #slide(title: [Dynamical Social Psychology])[
   #show strike: set strike(stroke: red)
-  #v(15%)
+  #v(10%)
   Studying social psychological phenomena is #strike[a challenge] an opportunity for growth for at least two reasons:
-    - Human thoughts, feelings and behaviors are inherently dynamic & depend on numerous external but also internal factors;
-    - Social psychological phenomena are complex, and this applies to many levels of analysis:
+    + Human thoughts, feelings and behaviors are inherently dynamic & depend on numerous external but also internal factors;
+
+    + Social psychological phenomena are complex, and this applies to many levels of analysis:
       - Intra-individual
+
       - Inter-individual
 ]
 
@@ -325,7 +327,7 @@
     ])
 ]
 
-#slide(title: [Exercise])[
+#slide(title: [Exercise -- Mikołaj])[
       #set align(center)
       #set par(leading: .2em)
       #set text(12pt)
@@ -341,9 +343,9 @@
       line((0,0), (16,0), mark: (end: ">"), stroke: 2pt, name: "time")
       line((0,-3), (0,3), mark: (end: ">", start: ">"), stroke: 2pt)
       content((-.5,0), angle:90deg, [#set align(center);Emotions\ (negative-positive)])
-      content((2,-.5), [Accepted])
-      content((10,-.5), [Arrival])
-      content((14,-.5), [Today])
+      content((2,-.5), [Attending DSP])
+      content((10,-.5), [PhD])
+      content((14,-.5), [Teaching DSP])
       line((2,-.1), (2,.1), stroke: 1pt)
       line((10,-.1), (10,.1), stroke: 1pt)
       line((14,-.1), (14,.1), stroke: 1pt)
@@ -382,7 +384,7 @@
 
   - William James (1890) – dynamic nature of thought and the "stream of consciousness";
 
-  - Charles Cooley (1902) – People experience a constant need to act, even in the absence of external forces and stimuli;
+  - Charles Cooley (1902) – people experience a constant need to act, even in the absence of external forces and stimuli;
 
   - Kurt Lewin (1936) – stability and variability in human behavior is an effect of a constant struggle to resolve inner conflicts resulting from different motivational forces;
 
@@ -986,11 +988,11 @@
 
 #slide(title: [Networks Analysis])[
   #grid(
-    columns: (1fr, 1fr),
+    columns: (1fr, .7fr),
     align: (left, right),
     column-gutter: 1em,
     [
-      - Networks are composed of nodes (vertices) and edges (links) connecting them.
+      - Networks are composed of #highlight[nodes] (vertices) and #highlight[edges] (links) connecting them.
 
       - They can represent various real-world systems, such as social networks, transportation networks, and biological networks.
 
@@ -1027,6 +1029,20 @@
     ]
   )
 
+]
+
+#slide(title: [General Plan])[
+
+  #v(20%)
+  - Topic 1: Dynamical Social Psychology
+
+  - Topic 2 & 3: Dynamic approach to self and relationships with others
+
+  - Topic 4: Social Influence, attitudes, and judgments
+
+  - Topic 5 & 6: Complex systems approach to (intergroup) conflict
+
+  - Topic 7: Network analysis, the strength of weak ties.
 ]
 
 #focus-slide(background: white)[
