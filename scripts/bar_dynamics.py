@@ -88,10 +88,12 @@ plt.show()
 ## r = 2.5
 ba_order_1_5 = bar_dynamics(ba0, 2.5, bifurcation=True)
 plt.figure(figsize=(10, 6))
-plt.plot(t, ba_order_1_5, color="green", marker="s", linestyle="--")
+plt.plot(t, ba_order_1_5, color="blue", marker="s", linestyle="--")
 plt.xlabel("Days")
 plt.ylabel("Bar Occupancy")
 plt.title("Bar Dynamics Bifurcation")
 plt.tight_layout()
 plt.savefig(PNG / "bar_dynamics_bifurcation.png")
 plt.show()
+
+# %%

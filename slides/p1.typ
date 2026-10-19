@@ -1052,7 +1052,7 @@
   #set quote(block: true)
   #v(15%)
 
-  #quote(attribution: "Nowak & Lewenstein, 1994", quotes: true)[In nonlinear dynamics, smooth and #highlight[small changes in control parameters may lead to dramatic qualitative changes in behavior.] (...) Radical change in the pattern usually follows from a change in control pararmeters and thus is an idciator of #highlight[external influecnes] (i.e., nice weather affecting the bar occupancy).]
+  #quote(attribution: "Nowak & Lewenstein, 1994", quotes: true)[In nonlinear dynamics, smooth and #highlight[small changes in control parameters may lead to dramatic qualitative changes in behavior.] (...) Radical change in the pattern usually follows from a change in control pararmeters and thus is an idciator of #highlight[external influecnes] [i.e., nice weather affecting the bar occupancy].]
 ]
 
 #focus-slide(background: mainColor)[
