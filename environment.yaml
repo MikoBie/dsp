@@ -1,4 +1,4 @@
-name: nodes
+name: dsp
 channels:
   - defaults
 dependencies:

@@ -58,8 +58,8 @@
   authors: [Mikołaj Biesaga],
   title: [Dynamical Social Psychology],
   subtitle: [Introduction],
-  date: datetime.today().display("[day] [month repr:long] [year]"),
-  funding: [#link("mailto:m.biesaga@swps.edu.pl")[m.biesaga\@swps.edu.pl]],
+  date: [14 October 2026],//datetime.today().display("[day] [month repr:long] [year]"),
+  funding: [#link("mailto:m.biesaga@swps.edu.pl")[mbiesaga\@swps.edu.pl]],
 )
 
 // Regular slide.
@@ -817,7 +817,7 @@
 ]
 
 #focus-slide(background: mainColor)[
-  The opposite of an attractor, in dynamical systems' theory (more frequently than "repellor"), is a #highlight[repeller], a state or pattern of changes that the system moves away from over time.
+  The opposite of an attractor, in dynamical systems' theory (more frequently than "repellor"), is a #highlight[repeller,] a state or pattern of changes that the system moves away from over time.
 ]
 
 #slide(title: [Methods])[
