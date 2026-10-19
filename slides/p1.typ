@@ -953,13 +953,265 @@
 
 #slide(title: [When is it worth going to a bar?])[
   #set align(center)
+  #grid(
+    rows: (1fr, 1fr),
+    row-gutter: 1em,
+    [
+    #grid(
+      columns: (1fr, 1fr),
+      column-gutter: 0em,
+      [
+        #image("png/bar_dynamics_stable.png", height: 100%)
+      ],
+      [
+        #image("png/bar_dynamics_cyclic.png", height: 100%)
+      ],
+    )
+    ],
+    [
+      #image("png/bar_dynamics_chaotic.png", height: 100%)
+    ]
+  )
 
-  #image("png/bar_dynamics.png")
 ]
 
 #focus-slide(background: mainColor)[
   Identifying the order and control parameters is a theoretical task.
 ]
+
+#slide(title: [Bifurcation])[
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
+    [
+      #v(15%)
+      Imagine that the order parameter has been changed. Summar came and the capacity of the bar has increased. They added space outside the bar.
+      #context[
+        #set align(center)
+        $"ba"_{t+1} = 2.5 times("ba"_t) times (1.5 - "ba"_t)$
+      ]
+    ],
+    [
+      #table(
+        columns: (.4fr, 1fr, 1fr),
+        align: (x,y) =>
+          if y == 0 {center + horizon}
+          else {center + horizon}, 
+        fill: (x, y) => if x == 2 and y > 1 {black} else {white},
+        table.header([Days],[Stable], [New]),
+        [10],[0.6],[0.6],
+        [11],[0.6],[1.35],
+        [12],[0.6],[0.51],
+        [13],[0.6],[1.26],
+        [14],[0.6],[0.76],
+        [15],[0.6],[1.41],
+        [16],[0.6],[0.33],
+        [17],[0.6],[0.97],
+        [18],[0.6],[1.29],
+        [19],[0.6],[0.68],
+      )
+      
+    ]
+  )
+
+]
+
+#slide(title: [Bifurcation])[
+  #grid(
+    columns: (.8fr, 1fr),
+    column-gutter: 1em,
+    [
+      #table(
+        columns: (.4fr, 1fr, 1fr),
+        align: (x,y) =>
+          if y == 0 {center + horizon}
+          else {center + horizon}, 
+        fill: (x, y) => if x == 2 and y != 0 {white} else {white},
+        table.header([Days],[Stable], [New]),
+        [10],[0.6],[0.6],
+        [11],[0.6],[1.35],
+        [12],[0.6],[0.51],
+        [13],[0.6],[1.26],
+        [14],[0.6],[0.76],
+        [15],[0.6],[1.41],
+        [16],[0.6],[0.33],
+        [17],[0.6],[0.97],
+        [18],[0.6],[1.29],
+        [19],[0.6],[0.68],
+      )
+      
+    ],
+    [
+      #v(5%)
+      #image("png/bar_dynamics_bifurcation.png", width: 100%)
+    ]
+  )
+]
+
+#slide(title: [Bifurcation])[
+  #set quote(block: true)
+  #v(15%)
+
+  #quote(attribution: "Nowak & Lewenstein, 1994", quotes: true)[In nonlinear dynamics, smooth and #highlight[small changes in control parameters may lead to dramatic qualitative changes in behavior.] (...) Radical change in the pattern usually follows from a change in control pararmeters and thus is an idciator of #highlight[external influecnes] (i.e., nice weather affecting the bar occupancy).]
+]
+
+#focus-slide(background: mainColor)[
+  Bifurcation is a change in the #highlight[pattern of behavior] of a system.
+]
+
+#focus-slide(background: mainColor)[
+  #set align(center)
+  When is it hot enough to wear summer clothes?
+] 
+
+#slide(title: [Hysteresis])[
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
+    [
+      #cetz.canvas({
+      import cetz.draw: *
+      import cetz-plot: *
+      import calc.pow
+      import calc.cos
+      import calc: *
+
+      line((4,-.1), (4,.1), name: "18", stroke: 1pt)
+      line((6,-.1), (6,.1), name: "20", stroke: 1pt)
+      line((8,-.1), (8,.1), name: "22", stroke: 1pt)
+      line((-.1, 9.5), (.1, 9.5), name: "9", stroke: 1pt)
+      content("18", anchor: "north", padding: .3em, [#set align(center);$18 degree$])
+      content("20", anchor: "north", padding: .3em, [#set align(center);$20 degree$])
+      content("22", anchor: "north", padding: .3em, [#set align(center);$22 degree$])
+      content("9", anchor: "east", padding: .3em, [#set align(center);$1$])
+      content((2,2), [Spring])
+      content((9,8), [Fall])
+
+      plot.plot(
+        size: (10,10),
+        x-tick-step: none,
+        y-tick-step: none,
+        y-min: 0,
+        x-min: 0,
+        y-max: 10,
+        x-max: 10,
+        y-label: [p(b)],
+        x-label: [T],
+        stroke: 20pt,
+        axis-style: "left",
+        {
+          plot.add(((.5,.5), (7,3), (4,7), (9,9)), line: "spline")
+        }
+      )
+
+      })
+    ],
+    [
+      #v(20%)
+      Hysteresis refers to the dependence of a system's state on its history (memory). The gradual #highlight[change in control parameter] can lead to #highlight[different system responses depending on the direction of change.] It occurs in bistable or multistable systems.
+    ],
+  )
+]
+
+#slide(title: [Agent Based Modeling])[
+  #grid(
+    columns: (.7fr, 1fr),
+    column-gutter: 1em,
+    [
+      #v(10%)
+      + Draw a series of the following symbols.
+
+      + Mark symbols that are unhappy (red) -- the ones which are surrounded by more individuals of different types than their own type.
+      
+      + Unhappy symbol moves to a random empty location.
+    ],
+    [ 
+      #v(25%)
+      #set align(center)
+      #cetz.canvas({
+        import cetz.draw: *
+        import calc: *
+
+        for x in range(-1,16){
+          if x in (0, 2, 3, 4, 7, 9, 10) {
+            rect((x - .2,- .2), (x + .2, .2))
+          } else if x not in (-1, 15) {
+            circle((x, 0), radius: .2)
+          }
+        }
+      })
+      #v(15%)
+
+      #cetz.canvas({
+        import cetz.draw: *
+        import calc: *
+
+        for x in range(-1,16){
+          if x in (0, 2, 3, 4, 7, 9, 10) {
+            rect((x - .2,- .2), (x + .2, .2))
+          } else if x not in (-1, 15) {
+            circle((x, 0), radius: .2)
+          }
+          if x in (1, 5, 7, 8, 10) {
+            circle((x, .4), radius: .05, fill: red, stroke: none)
+          } else if x in (0, 2, 3, 4, 6, 9, 11, 12, 13, 14 ) {
+            circle((x, .4), radius: .05, fill: green, stroke: none)
+          }
+        }
+      })
+
+      #v(15%)
+    ]
+  )
+
+
+]
+
+#focus-slide(background: white)[
+  #set align(center)
+  #image("png/few_moments.jpg")
+]
+
+#slide(title: [Agent Based Modeling])[
+  #set align(center)
+  #v(35%)
+      #cetz.canvas({
+        import cetz.draw: *
+        import calc: *
+
+        for x in range(-1,16){
+          if x in (2, 3, 4, 5, 6, 7, 8) {
+            rect((x - .2,- .2), (x + .2, .2))
+          } 
+          if x in (-1, 0, 10, 11, 12, 13, 14 ,15) {
+            circle((x, 0), radius: .2)
+          }
+          if x in (-1,0, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15) {
+            circle((x, .4), radius: .05, fill: green, stroke: none)
+          }
+        }
+      })
+]
+
+#slide(title: [Agent Based Modeling])[
+  #grid(
+    columns: (.7fr, 1fr),
+    column-gutter: 1em,
+    [
+      #v(10%)
+      #set quote(block: true)
+      #quote(attribution: "Shelling, 1971", quotes: true)[If an individual is surrounded by more individuals of different types than the number of individuals of their own type, then the individual moves from the current location to a random empty location.]
+    ],
+    [ 
+      #v(15%)
+      #image("png/schelling1.png")
+      #image("png/schelling2.png")
+    ]
+  )
+
+
+]
+
 
 #slide(title: [Agent Based Modeling])[
   #grid(
@@ -1031,6 +1283,13 @@
 
 ]
 
+#focus-slide(background: mainColor)[
+  #set quote(block: true)
+
+  #quote(attribution: "Nowak & Lewenstein, 1994", quotes: true)[We may, however, make use of the theory of dynamical systems in a #highlight[qualitative way without evoking any specifc dynamical equations.] We can just look for similarities between different properites of dynamical systems and people behaving in social contexts.]
+  
+]
+
 #slide(title: [General Plan])[
 
   #v(20%)
@@ -1042,16 +1301,17 @@
 
   - Topic 5 & 6: Complex systems approach to (intergroup) conflict
 
-  - Topic 7: Network analysis, the strength of weak ties.
+  - Topic 7: Network analysis, the strength of weak ties
 ]
 
-#focus-slide(background: white)[
-  #set align(center)
-  #image("png/captain.jpg")
-]
+
+//#focus-slide(background: white)[
+//  #set align(center)
+//  #image("png/captain.jpg")
+//]
 
 #slide(title: [Bibliography])[
-  #set text(16pt)
+  #set text(14pt)
   - Allport, G. W. (1954). The historical background of modern social psychology. In G. Lindzey (Ed.), Handbook of Social Psychology (Vol. 1, pp. 3–56). Addison-Wesley.
 
   - Asch, S. E. (1946). Forming impressions of personality. The Journal of Abnormal and Social Psychology, 41(3), 258–290.
@@ -1063,7 +1323,11 @@
 
   - Lewin, K. (1936). Principles of topological psychology. McGraw-Hill.
 
+  - Nowak, A., & Lewenstein, M. (1994). Dynamical systems: A tool for social psychology? In R. R. Vallacher & A. Nowak (Eds.), Dynamical systems in social psychology (pp. 17–53). Academic Press.
+
   - Ruprechter, T., Horta Ribeiro, M., Santos, T. et al. Volunteer contributions to Wikipedia increased during COVID-19 mobility restrictions. Sci Rep 11, 21505 (2021).
+
+  - Schelling, T. C. (1971). Dynamic models of segregation† . The Journal of Mathematical Sociology, 1(2), 143–186.
 
   - Vallacher, R. R., Van Geert, P., & Nowak, A. (2015). The intrinsic dynamics of psychological process. Current Directions in Psychological Science, 24(1), 58–64.
 ]

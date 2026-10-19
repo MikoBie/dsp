@@ -7,5 +7,6 @@ dependencies:
      - ipykernel
      - numpy
      - matplotlib
+     - ipython
      - pre-commit
 
