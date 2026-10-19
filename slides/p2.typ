@@ -112,3 +112,27 @@
   #set align(center)
   What is self?
 ]
+
+#slide(title: [What is Self?])[
+  #grid(
+    columns: (1fr, .8fr),
+    column-gutter: 1em,
+    [
+      Self holds enormous amount of information about ourselves and about all that has happened in our lives and that we consider in any way, even ever so slightly, to be personally pertinent. Such as:
+      - Feelings
+      - Values
+      - Goals and Fears
+      - Preferences and antipathies
+      - Memories
+      - etc.
+
+    ],
+    [
+      #set text(13pt)
+      #figure(
+        image("png/esher.jpg"),
+        caption: [Self-Portrait in Spherical Mirror\ by M.C. Escher]
+      )
+    ] 
+  )
+]
