@@ -434,7 +434,7 @@
 
 #slide(title: [Positive Attractor])[
   #grid(
-    columns: (1fr, .9fr),
+    columns: (1fr, 1fr),
     column-gutter: 1em,
     [
       #v(20%)
@@ -451,12 +451,12 @@
 
 #slide(title: [Negative Attractor])[
   #grid(
-    columns: (.9fr, 1fr),
+    columns: (1fr, 1fr),
     column-gutter: 1em,
     [
       #figure(
         image("png/negative_self.png"),
-        caption: [The self-concept with a nagative bias]
+        caption: [The self-concept with a negative bias]
       )
     ],
     [
@@ -474,26 +474,193 @@
 
 ]
 
-#focus-slide(background: white)[
-  #figure(
-    image("png/lack_attractors.png"),
-    caption: [#set text(fill:black, size: 18pt); Lack of attractors stabilizing self-evaluation]
-  ) 
+#slide(title: [Depression])[
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
+    [
+      #v(25%)
+      Depression might be manifested as a lack of stable self-evaluation attractors, leading to vulnerability to negative self-perceptions.
+    ],
+    [
+      #figure(
+        image("png/lack_attractors.png", width: 100%),
+        caption: [#set text(fill:black, size: 18pt); Johnson and Nowak, 2002]
+      )
+    ]
+  )
 ]
 
 
 #focus-slide(background: mainColor)[
-  The Society of Self model proposes that self-organization is the mechanism underlying the organization of self-relevant information in the self-concept.
+  The self provides the means by which human experience is structured and interpreted, shaping how individuals perceive and respond to the world around them. However, the self is itself subject to control and organization. In other words...
 ]
+
 
  
 #focus-slide(background: mainColor)[
 
   #quote(attribution: "Jean-Paul Sartre, 1938", quotes: true)[
-    (...) a man is always a teller of tales, he sees everything that happens to him through them; and he tries to live his own life as if he were telling a story. But you have to choose: live or tell.
+    (...) #highlight[a man is always a teller of tales,] he sees everything that happens to him through them; and he #highlight[tries to live his own life] as if he were telling a story. But you have to choose: live or tell.
   ]
 ]
 
-#slide(title: [Psychology of Life Stories])[
-  
+#slide(title: [Exercise])[
+  #v(5%)
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
+    [
+      #v(25%)
+      Please pair up. Tell one another a funny experience with your best friend.
+    ],
+    [
+      #image("png/barstudio.jpeg")
+    ]
+  )
+]
+
+#slide(title: [Exercise])[
+  #v(5%)
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
+    [
+      #v(20%)
+      + How many psychological constructs did you use?
+      + Did you mention any personality traits?
+    
+    ],
+    [
+      #image("png/barstudio.jpeg")
+    ]
+  )
+]
+
+#focus-slide(background: mainColor)[
+  #quote(attribution: "McAdams, 2001")[
+    As personality psychologists began to turn their attention to people's lives, they found notions such as #highlight["story" and "narrative"] to be especially useful in conveying the coherence and the meaning of lives.
+  ]
+]
+
+#slide(title: [Life is a play])[
+  #v(10%)
+  #grid(
+    columns: (1fr, .9fr),
+    column-gutter: 1em,
+    [
+      #v(5%)
+      - In the 1980s, the concept of single traits personality research was challenged by the idea that individuals' behavior should be understood as part of a broader life narrative.
+      - Tomkins (1979) introduced the script theory, highlighting the central role of emotional scripts in shaping personality and behavior.
+    ],
+    [
+      #v(5%)
+      #figure(
+        image("png/theathre.jpg", width: 100%),
+        caption: [#set text(fill:black, size: 18pt); Teatr Wielki -- Polish National Opera]
+      )
+    ]
+  )
+]
+
+#slide(title: [Psychology of Life Stories (McAdams, 2001)])[
+  #grid(
+    rows: (1fr, 3fr),
+    row-gutter: 1em,
+    [
+      People construct their identities and make sense of their experiences through the stories they tell about their lives. These life stories provide coherence, meaning, and a framework for understanding personal and social experiences.
+    ],
+    [
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
+    [
+      - Narrator (I) vs Actor (Me)
+      - Me is constructed throught selfing -- the ongoing process of interpreting and narrating one's own experiences.
+      - The personality is described on three levels: dispositional traits, goals and motives, and integrated life narratives.
+    ],
+    [
+      #figure(
+        image("png/truman_show.jpg"),
+        caption: []
+      )
+    ]
+  )
+
+    ]
+  )
+]
+
+#slide(title: [Life Stories Model of Identity])[
+  #set text(size: 16pt)
+  - #highlight[Narrative tone] -- overall tone or attitude, ranging from hopeless pessimism to boundless optimism.
+
+  - #highlight[Imagery] -- the use of vivid and descriptive language to create mental images and evoke sensory experiences.
+
+  - #highlight[Theme] -- the central topics or underlying messages that recur throughout the life story.
+
+  - #highlight[Ideological setting] -- the cultural, social, and moral context within which the life story unfolds.
+
+  - #highlight[Nuclear episodes] -- key events or turning points that significantly shape the individual's life narrative.
+
+  - #highlight[Imagoes] -- significant figures or archetypal characters that influence the individual's life story.
+
+  - #highlight[Endings] -- the conclusions or resolutions of the life story, reflecting how the individual makes sense of their experiences.
+]
+
+#focus-slide(background: white)[
+  #set align(center)
+  #image("png/lifepaths.png")
+]
+
+#focus-slide(background: mainColor)[
+  The main idea of the life stories model is that individuals #highlight[integrate their experiences] and #highlight[construct subjectively meaningful life narratives] that help them understand themselves and their place in the world.
+]
+
+#slide(title: [Dynamics of Life Stories])[
+  Life stories are dynamic and evolve over time as individuals encounter new experiences, reinterpret past events, and revise their narratives to maintain coherence and meaning. McAdams (2001) distiguish three phases:
+  - #highlight[Pre-narrative phase] -- the period before individuals begin to construct coherent life stories, often characterized by fragmented memories and experiences.
+  - #highlight[Narrative phase] -- the period during which individuals actively construct and revise their life stories, integrating experiences into a coherent narrative.
+  - #highlight[Post-narrative phase] -- the period after the life story has been largely constructed, where individuals reflect on and reinterpret their narratives in light of new experiences.
+]
+
+#focus-slide(background: mainColor)[
+  #set align(center)
+  What does make a good life story?
+]
+
+#focus-slide(background: mainColor)[
+  #set align(center)
+  Plot...
+]
+
+#slide(title: [Elements of a Good Life Story])[
+  #set text(size: 18pt)
+  - #highlight[Coherence] -- the life story should have a logical and consistent structure, with events and experiences connected in a meaningful way.
+  - #highlight[Openness] -- the life story should be open to new experiences and interpretations, allowing for growth and adaptation over time.
+  - #highlight[Credibility] -- the life story should be believable and authentic, reflecting the individual's genuine experiences and perspectives.
+  - #highlight[Diversity] -- the life story should reflect a range of experiences, perspectives, and influences, capturing the complexity of the individual's life.
+  - #highlight[Conflict Resolution] -- the life story should address and resolve conflicts, demonstrating how the individual navigates challenges and reconciles opposing forces in their life.
+  - #highlight[Generosity] -- the life story should reflect the individual's capacity for giving, sharing, and contributing to the well-being of others.
+
+]
+
+#focus-slide(background: white)[
+  #set align(center)
+  #image("png/captain.jpg")
+]
+
+#slide(title: [Bibliography])[
+  #set text(size: 15pt)
+  - Baumeister, R. F. (Ed.). (1986). Public self and private self. Springer-Verlag.
+  - James, W. (1890). The principles of psychology (Vol. 1). Henry Holt and Company.
+  - Johnson, S. L., & Nowak, A. (2002). Dynamical Patterns in Bipolar Depression. Personality and Social Psychology Review, 6(4), 380–387. 
+  - Markus, H. R., & Kitayama, S. (1991). Culture and the self: Implications for cognition, emotion, and motivation. Psychological Review, 98(2), 224–253.
+  - McAdams, D. P. (2001). The Psychology of Life Stories. Review of General Psychology, 5(2), 100-122.
+  - Mead, G. H. (1934). Mind, self, and society: From the standpoint of a social behaviorist (C. W. Morris, Ed.). University of Chicago Press.
+  - Nowak, A., Vallacher, R. R., Tesser, A., & Borkowski, W. (2000). Society of self: The emergence of collective properties in self-structure. Psychological Review, 107(1), 39–61.
+  - Sartre, J.-P. (2000). Nausea (R. Baldick, Trans.). Penguin Classics.
+  - Tomkins S. S. (1979). Script theory. In Howe H. E. Jr. & Dienstbier R. A., Nebraska Symposium on Motivation (Vol. 26, pp. 201–236). Lincoln: University of Nebraska Press.
+  - Triandis, H. C. (1989). The self and social behavior in differing cultural contexts. Psychological Review, 96(3), 506–520.
+
 ]
