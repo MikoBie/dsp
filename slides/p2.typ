@@ -64,6 +64,42 @@
 )
 
 // Regular slide.
+//#slide(title: [Exercise])[
+//  #grid(
+//    columns: (1fr, 1fr),
+//    column-gutter: 1em,
+//    [
+//      #v(25%)
+//      + Take a piece of paper and write your name using your dominant hand.
+//      + Now, try writing your name with your non-dominant hand.
+//    ],
+//    [
+//    ]
+//  )
+//]
+//
+//#slide(title: [Exercise])[
+//
+//  #grid(
+//    columns: (1fr, 1fr),
+//    column-gutter: 1em,
+//    [
+//      #v(25%)
+//      + Was writing with both hands equally easy or difficult?
+//      + What did you focus on while writing with each hand?
+//    ],
+//    [
+//      #image("png/signature.jpg")
+//    ]
+//  )
+//]
+//
+//#slide(title: [Action Identification Theory])[
+//  
+//  
+//]
+
+
 
 
 #focus-slide(background: mainColor)[
@@ -76,7 +112,7 @@
     columns: (1fr, .8fr),
     column-gutter: 1em,
     [
-      Self holds enormous amount of information about ourselves and about all that has happened in our lives and that we consider in any way, even ever so slightly, to be personally pertinent. Such as:
+      The Self holds an enormous amount of information about us, including everything that has happened in our lives and that we consider personally relevant, even in the slightest way. This includes:
       - Feelings
       - Values
       - Goals and Fears
@@ -182,7 +218,7 @@
     columns: (1fr, .8fr),
     column-gutter: 2em,
     [
-       Traditionally, the concept of self has been understood as a #highlight[stable, generalized, average view of one-self:]
+       Traditionally, the concept of self has been understood as a #highlight[stable, generalized, average view of oneself:]
     - Material vs social vs spiritual (James, 1890);
     - Individual vs collective (Mead, 1934);
     - Personal vs public vs cultural (Baumaister, 1986; Triandis, 1989);
@@ -196,7 +232,7 @@
 ]
 
 #slide(title: [Complexity of Self])[
-  Newer approaches to understanding the self emphasize multifaced and multi-dimensional aspects of self (e.g. Epstein 1980, Carver & Scheier 1981).
+  Newer approaches to understanding the self emphasize its multifaceted and multidimensional aspects (e.g., Epstein, 1980; Carver & Scheier, 1981).
 
   #showybox(
     frame: (
@@ -239,7 +275,7 @@
             body-color: white//otherColor.lighten(80%)
           ),
           [
-          Centrality of the information to our self-concept (stength)
+          Centrality of the information to our self-concept (strength)
         ])
       ]
     )
@@ -249,7 +285,7 @@
 
 #slide(title: [Dynamism of Self])[
   #v(10%)
-  No matter the theoretical approach, psychologists generally agree that self is a dynamic (active) interpretive structure that mediates:
+  No matter the theoretical approach, psychologists generally agree that the self is a dynamic (active) interpretive structure that mediates:
   #grid(
     columns: (1fr, 1fr),
     column-gutter: 1em,
@@ -320,7 +356,7 @@
   #set quote(block: true)
 
   #quote(attribution: "Nowak et al., 2002", quotes: true)[
-    [Self] is a #highlight[relatively coherent] structure within which the multitude of self-relevant thoughts and feelings acheive #highlight[organization.]]
+    [Self] is a #highlight[relatively coherent] structure within which the multitude of self-relevant thoughts and feelings achieve #highlight[organization.]]
 
 ]
 
@@ -330,7 +366,7 @@
     column-gutter: 1em,
     [
       The self is viewed as a complex dynamical system in which:
-      - elements of self-view interact with one another, creating a coherent macro-structure that can not be reduced to the sum of its parts.
+      - Elements of the self-view interact with one another, creating a coherent macrostructure that cannot be reduced to the sum of its parts.
       - multiple feedback loops:
         - Congruent elements provide cross-validation,
         - Incongruent elements set in motion the processes that aim to eliminate the incoherence.
@@ -347,11 +383,11 @@
     columns: (1fr, .9fr),
     column-gutter: 1em,
     [
-      Each tile represents individual piece of self-knowledge that has two properties:
+      Each tile represents an individual piece of self-knowledge with two properties:
       - valence (either -1 or 1);
       - relevance (a value between 0 and 1).
       
-      Elements tend to adapt the valence most characteristic of their neighbours:
+      Elements tend to adapt the valence most characteristic of their neighbors:
         #context[
           #set align(center)
           $V_i = sum V_j times W_j$
@@ -360,7 +396,7 @@
     [
       #figure(
         image("png/grid_society_of_self.png"),
-        caption: [Nowak et al., 2002]
+        caption: [from Nowak et al., 2002]
       )
     ]
   )
@@ -377,7 +413,7 @@
       #set align(center)
       #figure(
         image("png/society_of_self.png", height: 30%),
-        caption: [Computer simultaion of self-organization process (Nowak et al., 2002)]
+        caption: [Computer simulation of the self-organization process (Nowak et al., 2002)]
       )
   ]
   - As long as the local areas of self-system are internally coherent with respect to evaluation, a person has a coherent self-concept;
@@ -412,7 +448,7 @@
     column-gutter: 1em,
     [
       #v(15%)
-      The self-esteem:
+      Self-esteem:
       #context[
         #set align(center)
         $"SE" = (sum_(i)^(n) V_i times W_i)/(sum_(i)^(n)W_i)$
@@ -485,7 +521,7 @@
     [
       #figure(
         image("png/lack_attractors.png", width: 100%),
-        caption: [#set text(fill:black, size: 18pt); Johnson and Nowak, 2002]
+        caption: [#set text(fill:black, size: 18pt); from Johnson and Nowak, 2002]
       )
     ]
   )
@@ -512,7 +548,7 @@
     column-gutter: 1em,
     [
       #v(25%)
-      Please pair up. Tell one another a funny experience with your best friend.
+      Please pair up and tell each other about a funny experience with your best friend.
     ],
     [
       #image("png/barstudio.jpeg")
@@ -550,7 +586,7 @@
     column-gutter: 1em,
     [
       #v(5%)
-      - In the 1980s, the concept of single traits personality research was challenged by the idea that individuals' behavior should be understood as part of a broader life narrative.
+      - In the 1980s, the concept of single-trait personality research was challenged by the idea that individuals' behavior should be understood as part of a broader life narrative.
       - Tomkins (1979) introduced the script theory, highlighting the central role of emotional scripts in shaping personality and behavior.
     ],
     [
@@ -576,7 +612,7 @@
     column-gutter: 1em,
     [
       - Narrator (I) vs Actor (Me)
-      - Me is constructed throught selfing -- the ongoing process of interpreting and narrating one's own experiences.
+      - Me is constructed through selfing -- the ongoing process of interpreting and narrating one's own experiences.
       - The personality is described on three levels: dispositional traits, goals and motives, and integrated life narratives.
     ],
     [
@@ -618,15 +654,15 @@
 ]
 
 #slide(title: [Dynamics of Life Stories])[
-  Life stories are dynamic and evolve over time as individuals encounter new experiences, reinterpret past events, and revise their narratives to maintain coherence and meaning. McAdams (2001) distiguish three phases:
+  Life stories are dynamic and evolve over time as individuals encounter new experiences, reinterpret past events, and revise their narratives to maintain coherence and meaning. McAdams (2001) distinguishes three phases:
   - #highlight[Pre-narrative phase] -- the period before individuals begin to construct coherent life stories, often characterized by fragmented memories and experiences.
   - #highlight[Narrative phase] -- the period during which individuals actively construct and revise their life stories, integrating experiences into a coherent narrative.
-  - #highlight[Post-narrative phase] -- the period after the life story has been largely constructed, where individuals reflect on and reinterpret their narratives in light of new experiences.
+  - #highlight[Post-narrative phase] -- the period after the life story has been largely constructed, during which individuals reflect on and reinterpret their narratives in light of new experiences.
 ]
 
 #focus-slide(background: mainColor)[
   #set align(center)
-  What does make a good life story?
+  What makes a good life story?
 ]
 
 #focus-slide(background: mainColor)[
@@ -647,7 +683,7 @@
 
 #focus-slide(background: white)[
   #set align(center)
-  #image("png/captain.jpg")
+  #image("png/zuck.jpg")
 ]
 
 #slide(title: [Bibliography])[

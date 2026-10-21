@@ -101,7 +101,7 @@
   )
   #set text(fill: red)
   #v(10%)
-  I will try to answer your inquiries as soon as possible but do not count on an immediate response.
+  I will try to answer your inquiries as soon as possible, but do not count on an immediate response.
 ]
 
 #slide(title: [Emails])[
@@ -138,8 +138,8 @@
       Multiple-choice test:
 
       - 50 questions
-      - questions from the lectures and literature
-      - knowledge rather than skill questions
+      - questions based on the lectures and readings
+      - knowledge-based rather than skills-based questions
 
       #highlight[26/50 points to pass]
     ],
@@ -163,7 +163,7 @@
     column-gutter: 2em,
     row-gutter: 1em,
     [Very good (5)],
-    [91-10 pts],
+    [91-100 pts],
     [Good plus (4,5)],
     [81-90 pts],
     [Good (4)],
@@ -179,7 +179,7 @@
 
 #slide(title: [Attendance])[
   #v(25%)
-  - The attendance is #highlight[obligatory.]
+  - Attendance is #highlight[obligatory.]
 
   - According to the Study Regulations (§ 22 Section 4), the permissible number of #highlight[absences] is #highlight[no more than 20%.]
 ]
@@ -192,13 +192,13 @@
 #new-section-slide([Objectives])
 
 #slide(title: [Objectives])[
-  - This course is designed to introduce students to dynamical social psychology concepts.
+  - This course is designed to introduce students to concepts in dynamical social psychology.
 
-  - Students will learn how the concepts from this field of study can be applied to real life situations.
+  - Students will learn how concepts from this field of study can be applied to real-life situations.
 
-  - Students will develop knowledge and skills to find different dynamic explanations for human behavior in social situations.
+  - Students will develop the knowledge and skills to identify different dynamic explanations for human behavior in social situations.
 
-  - Students will aquire deep understanding and knowledge of connections between psychology and dynamical psychology, and will be able to analyze the impact of these connections on the development of psychology including complex systems and new patterns of behavior.
+  - Students will develop a deep understanding of the connections between psychology and dynamical systems, and will be able to analyze how these connections contribute to the development of psychology, including the study of complex systems and new patterns of behavior.
 ]
 
 #new-section-slide([Dynamical Social Psychology])
@@ -281,7 +281,7 @@
   #show strike: set strike(stroke: red)
   #v(10%)
   Studying social psychological phenomena is #strike[a challenge] an opportunity for growth for at least two reasons:
-    + Human thoughts, feelings and behaviors are inherently dynamic & depend on numerous external but also internal factors;
+    + Human thoughts, feelings, and behaviors are inherently dynamic and depend on numerous external as well as internal factors;
 
     + Social psychological phenomena are complex, and this applies to many levels of analysis:
       - Intra-individual
@@ -296,7 +296,7 @@
     column-gutter: 1em,
     [
       #v(20%)
-      Draw how your emotions has changed over time. From when you got the acceptance letter to this day.
+      Draw how your emotions have changed over time, from when you received the acceptance letter to today.
 
     ],
     [
@@ -372,7 +372,7 @@
 ]
 
 #focus-slide(background: mainColor, [
-  The main focus of Dynamical Social Psychology is to describe social psychological phenomena rather than merely explain them in simple casual terms.
+  The main focus of dynamical social psychology is to describe social psychological phenomena rather than merely explain them in simple causal terms.
 ])
 
 #focus-slide(background: mainColor, [#set align(center); Is it new?])
@@ -386,22 +386,22 @@
 
   - Charles Cooley (1902) – people experience a constant need to act, even in the absence of external forces and stimuli;
 
-  - Kurt Lewin (1936) – stability and variability in human behavior is an effect of a constant struggle to resolve inner conflicts resulting from different motivational forces;
+  - Kurt Lewin (1936) – stability and variability in human behavior result from a constant struggle to resolve inner conflicts arising from different motivational forces;
 
-  - Solomon Ash (1946) – social judgments reflect a dynamic interplay of thoughts and feelings, on the basis of which unique wholes (Gestalts) emerge that cannot be reduced to the sum of their constituent elements.
+  - Solomon Asch (1946) – social judgments reflect a dynamic interplay of thoughts and feelings, from which unique wholes (Gestalts) emerge that cannot be reduced to the sum of their constituent elements.
 
 ]
 
 #focus-slide(background: mainColor, [#set align(center); So why now-ish?])
 
 #slide(title: [So why now-ish?])[
-  - Shift from motivational to cognitive explanations of behavior between 1950s and 1990;
+  - A shift from motivational to cognitive explanations of behavior between the 1950s and 1990s;
   
   - Cognitive approaches are more aligned with comparing behavior to some standard of rationality (think of rational choice theory from political science and economics);
 
   - Dynamic processes are more aligned with motivational processes underlying behavior;
 
-  - Development of technology (computers, LLMs, etc.) and development of scientific language to describe the dynamics properly.
+  - The development of technology (computers, LLMs, etc.) and of a scientific language for properly describing these dynamics.
 
 ]
 
@@ -413,7 +413,7 @@
 ]
 #slide(title: [The Theory of Dynamical Systems])[
 
-  Dynamical systems theory describes the connections among a system’s elements and the changes in the system’s behavior to which this connections give rise.
+  Dynamical systems theory describes the connections among a system’s elements and the changes in the system’s behavior to which these connections give rise.
 
   #v(10%)
   #grid(
@@ -436,7 +436,7 @@
       ),
       title: "Non-linear effects",
       [
-        A small change in the state of one element can have big impact on the states of other elements.
+        A small change in the state of one element can have a big impact on the states of other elements.
       ]
       )
     ],
@@ -457,7 +457,7 @@
       ),
       title: "Emergence",
       [
-        Interactions among few simple elements may produce extremely complex behavior.
+        Interactions among a few simple elements may produce extremely complex behavior.
       ]
       )
     ]
@@ -466,7 +466,7 @@
 
 #slide(title: [The Theory of Dynamical Systems])[
 
-  Dynamical systems theory describes the connections among a system’s elements and the changes in the system’s behavior to which this connections give rise.
+  Dynamical systems theory describes the connections among a system’s elements and the changes in the system’s behavior to which these connections give rise.
 
 
   #grid(
@@ -488,7 +488,7 @@
 ]
 
 #focus-slide(background: mainColor)[
-  In the Dynamical Social Psychology, we will use the Theory of Dynamical Systems to track intrinsic dynamics and complexity of social systems.
+  In dynamical social psychology, we will use dynamical systems theory to track the intrinsic dynamics and complexity of social systems.
 ]
 
 #slide(title: [Intrinsic Dynamics])[
@@ -497,7 +497,7 @@
 ]
 
 #focus-slide(background: mainColor)[
-  Very often people themselves are the sources of their own thoughts, feelings, and actions.
+  Very often, people themselves are the sources of their own thoughts, feelings, and actions.
 ]
 
 #slide(title: [Intrinsic Dynamics])[
@@ -589,11 +589,11 @@
 ]
 
 #focus-slide(background: mainColor)[
-  In social psychology interaction between intrinsic dynamics and external factors is traditionally known as the #highlight[Person x Situation] interaction.
+  In social psychology, the interaction between intrinsic dynamics and external factors is traditionally known as the #highlight[person × situation] interaction.
 ]
 
 #slide(title: [Intrinsic Dynamics -- patterns])[
-  Focus on intrinsic dynamics allows to investigate the pattern of change as a unit of analysis.
+  Focusing on intrinsic dynamics allows us to investigate patterns of change as a unit of analysis.
   #set align(center)
   #image("png/influenza.png", height: 80%)
 
@@ -610,7 +610,7 @@
     align: (left, right),
     [
       #v(15%)
-      Complex systems are characterized by multiple interacting components (subsytems), such as atoms, molecules, cells, neurons, and even entire organisms (people).
+      Complex systems are characterized by multiple interacting components (subsystems), such as atoms, molecules, cells, neurons, and even entire organisms (people).
       #v(10%)
 
       These interactions result in emergent behavior of the system that cannot be predicted solely from the properties of individual components.
@@ -659,7 +659,7 @@
       - B -- desirable neighborhoods (blue);
       - C -- neighborhoods in decline (yellow);
       - D -- areas considered hazardous (red). 
-      The ratings purported to use #highlight[objective criteria;] the HOLC and FHA #highlight[valued homogeneity over heterogeneity,] particularly in regard to ethnicity and race.
+      The ratings purported to use #highlight[objective criteria;] the HOLC and FHA #highlight[valued homogeneity over heterogeneity,] particularly with regard to ethnicity and race.
 
     ],
     [
@@ -681,7 +681,7 @@
     #set quote(block: true)
     
     #v(10%)
-    #quote(attribution: "Reft, 2017",quotes: true)[Neighborhoods fell into a vicious circle of decline: the inability to access capital lead to disrepair and the physical decline of a community’s housing stock, which in turn reinforced the redline designation. ]
+    #quote(attribution: "Reft, 2017",quotes: true)[Neighborhoods fell into a vicious circle of decline: the inability to access capital lead to disrepair and the physical decline of a community’s housing stock, which in turn reinforced the redline designation.]
 
     ],
     [
@@ -704,8 +704,8 @@
   + Simplification -- very often complex behavior is produced by simple underlying rules.
     - Key challenge: finding the right level of simplification!
 
-  + Limited number of equilibria -- despite the complexity, systems often settle into a few stable states.
-    - Identifying those stable states should come as a first task if we want to describe any complex system.
+  + A limited number of equilibria -- despite their complexity, systems often settle into a few stable states.
+    - Identifying those stable states should be one of the first tasks when describing a complex system.
 
   + Complex Systems can usually be visualized as networks.
     - Nodes represent entities and edges represent relationships between them.
@@ -755,7 +755,7 @@
         ),
         title: "Fixed-point",
         [
-          Single stable state that system settles into.
+          A single stable state into which the system settles.
         ],
         [
           #set par(justify: false)
@@ -780,7 +780,7 @@
         ),
         title: "Periodic",
         [
-          System oscillates between states in a periodic pattern.
+          The system oscillates between multiple states.
         ],
         [
           #set par(justify: false)
@@ -804,12 +804,12 @@
         shadow: (
           offset: 3pt,
         ),
-        title: "Chaotic (stange)",
+        title: "Chaotic (strange)",
         [
-          System will never visit the same state twice.
+          The system never visits the same state twice.
         ],
         [
-          conflict between two people
+          Conflict between two people
         ]
         )
     ]
@@ -817,26 +817,26 @@
 ]
 
 #focus-slide(background: mainColor)[
-  The opposite of an attractor, in dynamical systems' theory (more frequently than "repellor"), is a #highlight[repeller,] a state or pattern of changes that the system moves away from over time.
+  The opposite of an attractor in dynamical systems theory is a #highlight[repeller,] a state or pattern of changes that the system moves away from over time.
 ]
 
 #slide(title: [Methods])[
   
-  - As mentioned, key characteristics of dynamic systems include #highlight[intrinsic dynamics] and #highlight[non-linearity.]
+  - As mentioned, key characteristics of dynamical systems include #highlight[intrinsic dynamics] and #highlight[nonlinearity.]
 
-  - For that reason, methods used dynamic social psychology need to be able to:
-    - Capture evolution of the system in time;
-    - Capture the non-linear complexity of the system.
+  - For that reason, the methods used in dynamical social psychology need to be able to:
+    - Capture the evolution of the system over time;
+    - Capture the system's nonlinear complexity.
 
   - We will focus on three main methods:
     - Differential/difference equations
-    - Cellular automata and agent-based modelling
+    - Cellular automata and agent-based modeling
     - Network analysis
 ]
 
 #slide(title: [Differential equations])[
   #v(10%)
-  Dynamic systems may be described by the system of equations that accounts for change in time. The equations include two types of parameters:
+  Dynamical systems may be described by a system of equations that accounts for change over time. These equations include two types of parameters:
   #grid(
     columns: (1fr, 1fr),
     column-gutter: 1em,
@@ -857,7 +857,7 @@
         ),
         title: "Order parameter",
         [
-          Tells you what the system is doing in time (dynamics).
+          Tells you what the system is doing over time (its dynamics).
         ],
         )
     ],
@@ -878,7 +878,7 @@
         ),
         title: "Control parameter",
         [
-          Tells you under which conditions the system is doing it (structure).
+          Tells you under what conditions the system does so (its structure).
         ],
         )
     ]
@@ -985,7 +985,7 @@
     column-gutter: 1em,
     [
       #v(15%)
-      Imagine that the order parameter has been changed. Summar came and the capacity of the bar has increased. They added space outside the bar.
+      Imagine that a parameter has changed. Summer has arrived, and the bar's capacity has increased because space has been added outside.
       #context[
         #set align(center)
         $"ba"_{t+1} = 2.5 times("ba"_t) times (1.5 - "ba"_t)$
@@ -1052,7 +1052,7 @@
   #set quote(block: true)
   #v(15%)
 
-  #quote(attribution: "Nowak & Lewenstein, 1994", quotes: true)[In nonlinear dynamics, smooth and #highlight[small changes in control parameters may lead to dramatic qualitative changes in behavior.] (...) Radical change in the pattern usually follows from a change in control pararmeters and thus is an idciator of #highlight[external influecnes] [i.e., nice weather affecting the bar occupancy].]
+  #quote(attribution: "Nowak & Lewenstein, 1994", quotes: true)[In nonlinear dynamics, smooth and #highlight[small changes in control parameters may lead to dramatic qualitative changes in behavior.] (...) Radical change in the pattern usually follows from a change in control parameters and thus is an indicator of #highlight[external influences] [i.e., nice weather affecting bar occupancy].]
 ]
 
 #focus-slide(background: mainColor)[
@@ -1119,11 +1119,11 @@
     column-gutter: 1em,
     [
       #v(10%)
-      + Draw a series of the following symbols.
+      + Draw a row of the following symbols.
 
-      + Mark symbols that are unhappy (red) -- the ones which are surrounded by more individuals of different types than their own type.
+      + Mark the unhappy symbols in red -- those surrounded by more individuals of different types than of their own type.
       
-      + Unhappy symbol moves to a random empty location.
+      + An unhappy symbol moves to a random empty location.
     ],
     [ 
       #v(25%)
@@ -1200,7 +1200,7 @@
     [
       #v(10%)
       #set quote(block: true)
-      #quote(attribution: "Shelling, 1971", quotes: true)[If an individual is surrounded by more individuals of different types than the number of individuals of their own type, then the individual moves from the current location to a random empty location.]
+      #quote(attribution: "Schelling, 1971", quotes: true)[If an individual is surrounded by more individuals of different types than the number of individuals of their own type, then the individual moves from the current location to a random empty location.]
     ],
     [ 
       #v(15%)
@@ -1221,7 +1221,7 @@
     [
       - Instead of modeling the behavior of the whole system, we model behavior at the level of individual components (cells).
 
-      - Agent Based Model consists of a grid of cells, each of which can be in a finite number of states.
+      - An agent-based model consists of a grid of cells, each of which can be in a finite number of states.
 
       - The state of each cell at the next time step is determined by a set of rules that depend on the states of neighboring cells.
 
@@ -1238,7 +1238,7 @@
   )
 ]
 
-#slide(title: [Networks Analysis])[
+#slide(title: [Network Analysis])[
   #grid(
     columns: (1fr, .7fr),
     align: (left, right),
@@ -1259,16 +1259,16 @@
   )
 ]
 
-#slide(title: [Networks Analysis])[
+#slide(title: [Network Analysis])[
   #grid(
     columns: (1fr, .7fr),
     align: (left, right),
     column-gutter: 1em,
     [
-      1. Think about people you would ask for emotional support.
+      1. Think about the people you would turn to for emotional support.
         - Who are the central figures in your support network?
 
-      2. Now, think about people you would turn to for legal advice.
+      2. Now think about the people you would turn to for legal advice.
         - Who are the central figures in your legal support network?
 
       3. Do the central figures in your emotional support network overlap with those in your legal support network?
@@ -1286,7 +1286,7 @@
 #focus-slide(background: mainColor)[
   #set quote(block: true)
 
-  #quote(attribution: "Nowak & Lewenstein, 1994", quotes: true)[We may, however, make use of the theory of dynamical systems in a #highlight[qualitative way without evoking any specifc dynamical equations.] We can just look for similarities between different properites of dynamical systems and people behaving in social contexts.]
+  #quote(attribution: "Nowak & Lewenstein, 1994", quotes: true)[We may, however, make use of the theory of dynamical systems in a #highlight[qualitative way without evoking any specific dynamical equations.] We can just look for similarities between different properties of dynamical systems and the behavior of people in social contexts.]
   
 ]
 
@@ -1295,20 +1295,20 @@
   #v(20%)
   - Topic 1: Dynamical Social Psychology
 
-  - Topic 2 & 3: Dynamic approach to self and relationships with others
+  - Topics 2 and 3: A dynamic approach to the self and relationships with others
 
-  - Topic 4: Social Influence, attitudes, and judgments
+  - Topic 4: Social influence, attitudes, and judgments
 
-  - Topic 5 & 6: Complex systems approach to (intergroup) conflict
+  - Topics 5 and 6: A complex systems approach to (intergroup) conflict
 
-  - Topic 7: Network analysis, the strength of weak ties
+  - Topic 7: Network analysis and the strength of weak ties
 ]
 
 
-//#focus-slide(background: white)[
-//  #set align(center)
-//  #image("png/captain.jpg")
-//]
+#focus-slide(background: white)[
+  #set align(center)
+  #image("png/captain.jpg")
+]
 
 #slide(title: [Bibliography])[
   #set text(14pt)
