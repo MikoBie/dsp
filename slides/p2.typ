@@ -60,7 +60,7 @@
   title: [Dynamical Social Psychology],
   subtitle: [Dynamical approach to self],
   date: datetime.today().display("[day] [month repr:long] [year]"),
-  funding: [#link("mailto:m.biesaga@swps.edu.pl")[m.biesaga\@swps.edu.pl]],
+  funding: [#link("mailto:mbiesaga@swps.edu.pl")[mbiesaga\@swps.edu.pl]],
 )
 
 // Regular slide.
@@ -627,59 +627,254 @@
   )
 ]
 
-#slide(title: [Life Stories Model of Identity])[
-  #set text(size: 16pt)
-  - #highlight[Narrative tone] -- overall tone or attitude, ranging from hopeless pessimism to boundless optimism.
+#slide(title: [Narratives])[
+  - People are "storytelling animals" (Gottshall, 2012). People are not computers and they think with stories not with data (Robinson & Hawpe, 1986).
 
-  - #highlight[Imagery] -- the use of vivid and descriptive language to create mental images and evoke sensory experiences.
+  - People create subjectively consistent story in which they are the main hero (McAdams, 1986).
 
-  - #highlight[Theme] -- the central topics or underlying messages that recur throughout the life story.
+  - Whenever they find themselves in a new situation or face a decision, people use narratives to understand the circumstances and compare potential scenarios (Beach, 2021).
 
-  - #highlight[Ideological setting] -- the cultural, social, and moral context within which the life story unfolds.
-
-  - #highlight[Nuclear episodes] -- key events or turning points that significantly shape the individual's life narrative.
-
-  - #highlight[Imagoes] -- significant figures or archetypal characters that influence the individual's life story.
-
-  - #highlight[Endings] -- the conclusions or resolutions of the life story, reflecting how the individual makes sense of their experiences.
-]
-
-#focus-slide(background: white)[
-  #set align(center)
-  #image("png/lifepaths.png")
-]
-
-#focus-slide(background: mainColor)[
-  The main idea of the life stories model is that individuals #highlight[integrate their experiences] and #highlight[construct subjectively meaningful life narratives] that help them understand themselves and their place in the world.
-]
-
-#slide(title: [Dynamics of Life Stories])[
-  Life stories are dynamic and evolve over time as individuals encounter new experiences, reinterpret past events, and revise their narratives to maintain coherence and meaning. McAdams (2001) distinguishes three phases:
-  - #highlight[Pre-narrative phase] -- the period before individuals begin to construct coherent life stories, often characterized by fragmented memories and experiences.
-  - #highlight[Narrative phase] -- the period during which individuals actively construct and revise their life stories, integrating experiences into a coherent narrative.
-  - #highlight[Post-narrative phase] -- the period after the life story has been largely constructed, during which individuals reflect on and reinterpret their narratives in light of new experiences.
-]
-
-#focus-slide(background: mainColor)[
-  #set align(center)
-  What makes a good life story?
-]
-
-#focus-slide(background: mainColor)[
-  #set align(center)
-  Plot...
-]
-
-#slide(title: [Elements of a Good Life Story])[
-  #set text(size: 18pt)
-  - #highlight[Coherence] -- the life story should have a logical and consistent structure, with events and experiences connected in a meaningful way.
-  - #highlight[Openness] -- the life story should be open to new experiences and interpretations, allowing for growth and adaptation over time.
-  - #highlight[Credibility] -- the life story should be believable and authentic, reflecting the individual's genuine experiences and perspectives.
-  - #highlight[Diversity] -- the life story should reflect a range of experiences, perspectives, and influences, capturing the complexity of the individual's life.
-  - #highlight[Conflict Resolution] -- the life story should address and resolve conflicts, demonstrating how the individual navigates challenges and reconciles opposing forces in their life.
-  - #highlight[Generosity] -- the life story should reflect the individual's capacity for giving, sharing, and contributing to the well-being of others.
+  - #highlight[Thus, stories are the primary tool by which people experience the world. They provide meaning to reality (Popova, 2015).]
 
 ]
+
+#slide(title: [What are narratives?])[
+  #show: text.with(size: 19pt)
+  #v(20%)
+  #grid(columns: (1fr, 1fr,),
+  column-gutter: 40pt,
+  align: (center, center),
+  [
+    #showybox(
+      frame: (
+        border-color: blue.darken(50%),
+        title-color: blue.lighten(60%),
+        body-color: blue.lighten(80%)
+      ),
+      title-style: (
+        color: black,
+        weight: "extrabold",
+        align: center
+      ),
+      title: [Narratives tell us:],
+      [
+        - What is this?
+        - How is the situation changing?
+        - Who are the actors?
+      ]
+    )
+  ],
+  [
+    #showybox(
+      frame: (
+        border-color: yellow.darken(50%),
+        title-color: yellow.lighten(60%),
+        body-color: yellow.lighten(80%)
+      ),
+      title-style: (
+        color: black,
+        weight: "extrabold",
+        align: center
+      ),
+      title: [Narratvies perform 3 functions:],
+      [
+        - Organize our perception;
+        - Guide our actions;
+        - Synchronize collective actions.
+      ]
+    )
+  ])
+
+]
+
+#slide(title:[Narrative types])[
+  #show: align.with(center)
+  #show: text.with(size:18pt)
+  #grid(columns: 5,
+  column-gutter: 30pt,
+  [
+    #cetz.canvas({
+      import cetz.draw: *
+      import cetz-plot: *
+      set-style(axes: (stroke: 2pt),
+       stroke: (thickness: 3pt),
+       )
+      plot.plot(size: (4,4),
+      y-label: "",
+      name: "plot",
+      x-label: "",
+      x-tick-step: none,
+      y-tick-step: none,
+      axis-style: "left",
+      {
+        plot.add(((.1,.1),(1,1)), style: (stroke: none))
+        plot.add-anchor("start", (0.2, 0.2))
+        plot.add-anchor("stop", (0.9, 0.9))
+      }
+      )
+      line("plot.start","plot.stop", name: "line", stroke: (paint:red), mark: (end: ">", fill: red))
+      content("plot.south", [#smallcaps[Progress]], padding: (bottom: -1cm))
+      content(("plot.south", 50%, (2.5,-3.5)), box(width: 5cm)[#show: text.with(size:15pt);Historically, the world has been getting better with each decade.], anchor: "north")
+    })
+  ],
+  [
+    #cetz.canvas({
+      import cetz.draw: *
+      import cetz-plot: *
+      set-style(axes: (stroke: 2pt),
+       stroke: (thickness: 3pt),
+       )
+      plot.plot(size: (4,4),
+      y-label: "",
+      name: "plot",
+      x-label: "",
+      x-tick-step: none,
+      y-tick-step: none,
+      axis-style: "left",
+      {
+        plot.add(((.1,.1),(1,1)), style: (stroke: none))
+        plot.add-anchor("start", (0.2, 0.9))
+        plot.add-anchor("stop", (0.9, 0.2))
+      }
+      )
+      line("plot.start","plot.stop", name: "line", stroke: (paint:red), mark: (end: ">", fill: red))
+      content("plot.south", [#smallcaps[Degradation]], padding: (bottom:-1cm))
+      content(("plot.south", 50%,(2.5,-3.5)), box(width: 5cm)[#show: text.with(size:15pt);Our world is generally worse than the one of our parents and grandparents.], anchor: "north")
+    })
+  ],
+  [
+    #cetz.canvas({
+      import cetz.draw: *
+      import cetz-plot: *
+      set-style(axes: (stroke: 2pt),
+       stroke: (thickness: 3pt),
+       )
+      plot.plot(size: (4,4),
+      y-label: "",
+      name: "plot",
+      x-label: "",
+      x-tick-step: none,
+      y-tick-step: none,
+      axis-style: "left",
+      {
+        plot.add(((.1,.1),(1,1)), style: (stroke: none))
+        plot.add-anchor("start", (0.2, 0.55))
+        plot.add-anchor("stop", (0.9, 0.55))
+      }
+      )
+      line("plot.start","plot.stop", name: "line", stroke: (paint:red), mark: (end: ">", fill: red))
+      content("plot.south", [#smallcaps[Balance]], padding: (bottom:-1cm))
+      content(("plot.south", 50%, (2.5,-3.5)), box(width: 5cm)[#show: text.with(size:15pt);The world does not change fundamentally. The cost of progress cancels out most benefits.], anchor: "north")
+    })
+  ],
+  [
+    #cetz.canvas({
+      import cetz.draw: *
+      import cetz-plot: *
+      set-style(axes: (stroke: 2pt),
+       stroke: (thickness: 3pt),
+       )
+      plot.plot(size: (4,4),
+      y-label: "",
+      name: "plot",
+      x-label: "",
+      x-tick-step: none,
+      y-tick-step: none,
+      axis-style: "left",
+      {
+        plot.add(((.1,.1),(1,1)), style: (stroke: none))
+        plot.add-anchor("start", (0.2, 0.2))
+        plot.add-anchor("middle", (0.55, 0.55))
+        plot.add-anchor("stop", (0.9, 0.2))
+      }
+      )
+      line("plot.start", "plot.middle","plot.stop", name: "line", stroke: (paint:red), mark: (end: ">", fill: red))
+      content("plot.south", [#smallcaps[Rise and fall]], padding: (bottom:-1cm))
+      content(("plot.south",50%,(2.5,-3.5)), box(width: 5cm)[#show: text.with(size:15pt);The world used to get better, but now it is getting worse.], anchor: "north")
+    })
+  ],
+  [
+    #cetz.canvas({
+      import cetz.draw: *
+      import cetz-plot: *
+      set-style(axes: (stroke: 2pt),
+       stroke: (thickness: 3pt),
+       )
+      plot.plot(size: (4,4),
+      y-label: "",
+      name: "plot",
+      x-label: "",
+      x-tick-step: none,
+      y-tick-step: none,
+      axis-style: "left",
+      {
+        plot.add(((.1,.1),(1,1)), style: (stroke: none))
+        plot.add-anchor("start", (0.2, 0.9))
+        plot.add-anchor("middle", (0.55, 0.55))
+        plot.add-anchor("stop", (0.9, 0.9))
+      }
+      )
+      line("plot.start", "plot.middle","plot.stop", name: "line", stroke: (paint:red), mark: (end: ">", fill: red))
+      content("plot.south", [#smallcaps[Crisis]], padding: (bottom:-1cm))
+      content(("plot.south", 50%, (2.5,-3.5)), box(width: 5cm)[#show: text.with(size:15pt);We are facing a~major global crisis but things will get better again.], anchor: "north")
+    })
+  ]
+  )
+]
+
+//#slide(title: [Life Stories Model of Identity])[
+//  #set text(size: 16pt)
+//  - #highlight[Narrative tone] -- overall tone or attitude, ranging from hopeless pessimism to boundless optimism.
+//
+//  - #highlight[Imagery] -- the use of vivid and descriptive language to create mental images and evoke sensory experiences.
+//
+//  - #highlight[Theme] -- the central topics or underlying messages that recur throughout the life story.
+//
+//  - #highlight[Ideological setting] -- the cultural, social, and moral context within which the life story unfolds.
+//
+//  - #highlight[Nuclear episodes] -- key events or turning points that significantly shape the individual's life narrative.
+//
+//  - #highlight[Imagoes] -- significant figures or archetypal characters that influence the individual's life story.
+//
+//  - #highlight[Endings] -- the conclusions or resolutions of the life story, reflecting how the individual makes sense of their experiences.
+//]
+//
+//#focus-slide(background: white)[
+//  #set align(center)
+//  #image("png/lifepaths.png")
+//]
+//
+//#focus-slide(background: mainColor)[
+//  The main idea of the life stories model is that individuals #highlight[integrate their experiences] and #highlight[construct subjectively meaningful life narratives] that help them understand themselves and their place in the world.
+//]
+//
+//#slide(title: [Dynamics of Life Stories])[
+//  Life stories are dynamic and evolve over time as individuals encounter new experiences, reinterpret past events, and revise their narratives to maintain coherence and meaning. McAdams (2001) distinguishes three phases:
+//  - #highlight[Pre-narrative phase] -- the period before individuals begin to construct coherent life stories, often characterized by fragmented memories and experiences.
+//  - #highlight[Narrative phase] -- the period during which individuals actively construct and revise their life stories, integrating experiences into a coherent narrative.
+//  - #highlight[Post-narrative phase] -- the period after the life story has been largely constructed, during which individuals reflect on and reinterpret their narratives in light of new experiences.
+//]
+//
+//#focus-slide(background: mainColor)[
+//  #set align(center)
+//  What makes a good life story?
+//]
+//
+//#focus-slide(background: mainColor)[
+//  #set align(center)
+//  Plot...
+//]
+//
+//#slide(title: [Elements of a Good Life Story])[
+//  #set text(size: 18pt)
+//  - #highlight[Coherence] -- the life story should have a logical and consistent structure, with events and experiences connected in a meaningful way.
+//  - #highlight[Openness] -- the life story should be open to new experiences and interpretations, allowing for growth and adaptation over time.
+//  - #highlight[Credibility] -- the life story should be believable and authentic, reflecting the individual's genuine experiences and perspectives.
+//  - #highlight[Diversity] -- the life story should reflect a range of experiences, perspectives, and influences, capturing the complexity of the individual's life.
+//  - #highlight[Conflict Resolution] -- the life story should address and resolve conflicts, demonstrating how the individual navigates challenges and reconciles opposing forces in their life.
+//  - #highlight[Generosity] -- the life story should reflect the individual's capacity for giving, sharing, and contributing to the well-being of others.
+//
+//]
 
 #focus-slide(background: white)[
   #set align(center)
@@ -689,12 +884,16 @@
 #slide(title: [Bibliography])[
   #set text(size: 15pt)
   - Baumeister, R. F. (Ed.). (1986). Public self and private self. Springer-Verlag.
+  - Beach, L. R. (2021). Scenarios as narratives. Futures & Foresight Science, 3(1).
+  - Gottschall, J. (2012). The storytelling animal: How stories make us human. Houghton Mifflin Harcourt.
   - James, W. (1890). The principles of psychology (Vol. 1). Henry Holt and Company.
   - Johnson, S. L., & Nowak, A. (2002). Dynamical Patterns in Bipolar Depression. Personality and Social Psychology Review, 6(4), 380–387. 
   - Markus, H. R., & Kitayama, S. (1991). Culture and the self: Implications for cognition, emotion, and motivation. Psychological Review, 98(2), 224–253.
   - McAdams, D. P. (2001). The Psychology of Life Stories. Review of General Psychology, 5(2), 100-122.
   - Mead, G. H. (1934). Mind, self, and society: From the standpoint of a social behaviorist (C. W. Morris, Ed.). University of Chicago Press.
   - Nowak, A., Vallacher, R. R., Tesser, A., & Borkowski, W. (2000). Society of self: The emergence of collective properties in self-structure. Psychological Review, 107(1), 39–61.
+  - Popova, Y. B. (2015). Stories, meaning, and experience: Narrativity and enaction. Routledge.
+  - Robinson, J. A., & Hawpe, L. (1986). Narrative thinking as a heuristic process (pp. 111-125). TR Sarbin (Ed.), Narrative psychology: The storied nature of human conduct.
   - Sartre, J.-P. (2000). Nausea (R. Baldick, Trans.). Penguin Classics.
   - Tomkins S. S. (1979). Script theory. In Howe H. E. Jr. & Dienstbier R. A., Nebraska Symposium on Motivation (Vol. 26, pp. 201–236). Lincoln: University of Nebraska Press.
   - Triandis, H. C. (1989). The self and social behavior in differing cultural contexts. Psychological Review, 96(3), 506–520.

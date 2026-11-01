@@ -59,7 +59,7 @@
   title: [Dynamical Social Psychology],
   subtitle: [Introduction],
   date: [14 October 2026],//datetime.today().display("[day] [month repr:long] [year]"),
-  funding: [#link("mailto:m.biesaga@swps.edu.pl")[mbiesaga\@swps.edu.pl]],
+  funding: [#link("mailto:mbiesaga@swps.edu.pl")[mbiesaga\@swps.edu.pl]],
 )
 
 // Regular slide.
