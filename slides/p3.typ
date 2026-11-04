@@ -201,6 +201,26 @@
   })
 ]
 
+#slide(title: [Levels of Coordination])[
+  #v(10%)
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
+    [
+      #figure(
+        image("png/drill.jpeg"),
+        caption: [Military Drill]
+      )
+    ],
+    [
+      #figure(
+        image("png/lesbians_ang_gays_support_miners.jpg", height: 64%),
+        caption: [Protests]
+      )
+    ]
+  )
+]
+
 #focus-slide(background: mainColor)[
   #set align(center)
   How do we coordinate?
@@ -297,12 +317,48 @@
 
     ]
   )
-  
+]
 
+#focus-slide(background: mainColor)[
+  #set align(center)
+  Thank You!
+]
+
+#slide(title: [Synchronization])[
+  - People tend to spontaneously often unconsciously synchronize in simple actions, for example, when walking together (van Ulzen, Lamoth, Daffertshofer, Semin, & Beek, 2008) or clapping (Neda et al., 2000).
+  - Movement synchrony increases perceptual sensitivity and facilitates success in joint actions by fostering social cohesion (Valdesolo, Ouyang, & DeSteno, 2010).
+  - Being synchronized leads to more positive evaluations of the interaction partner (Kulesza & Nowak, 2007; Miles, Nind, & Macrae, 2009).
+  - Furthermore, it increases the chances of establishing a rapport – defined as an affective state of mutual attention and positivity – in daily life situations (Bernieri, 1988; Isabella & Belsky, 1991; Tickle-Degnen & Rosenthal, 1990).
 
 ]
 
+#slide(title: [Exercise])[
+  #grid(
+    columns: (1.4fr, 1fr),
+    column-gutter: 1em,
+    [
+      + Try to move your index finger and middle finger alternately.
+
+      + Try to move your index finger and middle finger alternately as fast as you can.
+
+      + Now, clap your hands.
+
+      + Try to clap your hands in synchrony with a partner.
+
+      + Increase your clapping speed while maintaining synchrony with your partner.
+    ],
+    [
+      #set align(right)
+      #image("png/leo_clapping.jpg")
+    ]
+  )
+]
+
 #slide(title: [Bibliography])[
+  - Néda, Z., Ravasz, E., Brechet, Y., Vicsek, T., & Barabási, A. L. (2000). The sound of many hands clapping. Nature, 403(6772), 849-850.
   - Kelley, H. H., Berscheid, E., Christensen, A., Harvey, J. H., Huston, T. L., Levinger, G., & Peterson, D. R. (1983). Analyzing close relationships. In H. H. Kelley, E. Berscheid, A. Christensen, J. H. Harvey, T. L. Huston, G. Levinger & D. R. Peterson (Eds.), Close relationships (pp. 20-67). New York, NY: Freeman.
+  - van Ulzen, N. R., Lamoth, C. J., Daffertshofer, A., Semin, G. R., & Beek, P. J. (2008). Characteristics of instructed and uninstructed interpersonal coordination while walking side-by-side. Neuroscience Letters, 432(2), 88–93.
+  - Zivotofsky, A. Z., & Hausdorff, J. M. (2007). The sensory feedback mechanisms enabling couples to walk synchronously: An initial investigation. Journal of Neuroengineering and Rehabilitation, 4(1).
+  - Schmidt, R. C., Carello, C., & Turvey, M. T. (1990). Phase transitions and critical fluctuations in the visual coordination of rhythmic movements between people. Journal of Experimental Psychology: Human Perception and Performance, 16(2), 227–247.
 ]
 

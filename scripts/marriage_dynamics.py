@@ -1,6 +1,7 @@
 # %%
 import numpy as np
 import matplotlib.pyplot as plt
+from scipy.integrate import odeint
 
 
 # %%
@@ -89,7 +90,7 @@ W_divorce, H_divorce = simulate_gottman_model(
     val_pos_h=1.0,
     w0=1.0,
     h0=1.0,
-    steps=100,
+    steps=t_steps,
 )
 
 # %%
@@ -146,4 +147,107 @@ ax3.legend()
 
 plt.tight_layout()
 plt.show()
+
+
 # %%
+def marriage_dynamics(r1, r2, alfa, x1, x2, steps):
+    x1_values = [x1]
+    x2_values = [x2]
+    for _ in range(steps):
+        x1_new = (
+            r1 * x1_values[-1] * (1 - x1_values[-1])
+            + alfa * x2_values[-1] * (1 - x2_values[-1])
+        ) / (1 + alfa)
+        x2_new = (
+            r2 * x2_values[-1] * (1 - x2_values[-1])
+            + alfa * x1_values[-1] * (1 - x1_values[-1])
+        ) / (1 + alfa)
+        x1_values.append(x1_new)
+        x2_values.append(x2_new)
+    return np.array(x1_values), np.array(x2_values)
+
+
+# %%
+# Example usage of the marriage_dynamics function
+x1_vals, x2_vals = marriage_dynamics(
+    r1=2.5, r2=3.99, alfa=0.74, x1=0.3, x2=0.5, steps=100
+)
+time_vals = np.arange(
+    101
+)  # Since steps=100, we have 101 values including the initial state
+
+plt.plot(time_vals, x1_vals, "b-o", label="Partner A Affect", markersize=4)
+plt.plot(time_vals, x2_vals, "g-s", label="Partner B Affect", markersize=4)
+plt.axhline(0, color="gray", linestyle="--", alpha=0.5)
+plt.title("Marriage Dynamics Example")
+plt.xlabel("Time")
+plt.ylabel("Affect Score (Positive - Negative)")
+plt.grid(True, linestyle=":", alpha=0.6)
+plt.legend()
+plt.show()
+
+# %%
+
+
+# 1. Define the linear system of differential equations
+def love_dynamics(state, t, a, b, c, d):
+    R, J = state
+    dRdt = a * R + b * J
+    dJdt = c * R + d * J
+    return [dRdt, dJdt]
+
+
+# 2. Parameters defining their psychological profiles
+# Romeo: Eager to pursue when Juliet shows love (b > 0), neutral on self (a = 0)
+# Juliet: Spooked when Romeo shows love (c < 0), neutral on self (d = 0)
+a, b = 0.0, 1.0  # dR/dt =  J
+c, d = -1.0, 0.0  # dJdt = -R
+
+# Initial emotional state: Romeo starts with warm feelings (1.0), Juliet is neutral (0.0)
+R0, J0 = 1.0, 0.0
+initial_state = [R0, J0]
+
+# 3. Time grid for simulation (e.g., 20 time steps)
+t = np.linspace(0, 20, 500)
+
+# 4. Solve the differential equations
+solution = odeint(love_dynamics, initial_state, t, args=(a, b, c, d))
+R, J = solution.T
+
+# 5. Create plots
+fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(14, 5))
+
+# Plot 1: Emotional trajectories over time
+ax1.plot(t, R, "b-", lw=2, label="Romeo's Affection R(t)")
+ax1.plot(t, J, "r--", lw=2, label="Juliet's Affection J(t)")
+ax1.axhline(0, color="black", linewidth=0.8, linestyle=":")
+ax1.set_xlabel("Time")
+ax1.set_ylabel("Emotional State (+ Love, - Hostility)")
+ax1.set_title("Affection Over Time (Pursuit & Withdrawal Cycle)")
+ax1.grid(True, alpha=0.3)
+ax1.legend()
+
+# Plot 2: Phase Portrait (Vector Field + Trajectory)
+R_grid, J_grid = np.meshgrid(np.linspace(-2, 2, 15), np.linspace(-2, 2, 15))
+dR_grid = a * R_grid + b * J_grid
+dJ_grid = c * R_grid + d * J_grid
+
+# Normalize vectors for clear direction arrows
+norm = np.hypot(dR_grid, dJ_grid)
+norm[norm == 0] = 1
+dR_grid /= norm
+dJ_grid /= norm
+
+ax2.quiver(R_grid, J_grid, dR_grid, dJ_grid, color="gray", alpha=0.5)
+ax2.plot(R, J, "purple", lw=2, label="Trajectory")
+ax2.plot(R0, J0, "go", markersize=8, label="Start Point (1.0, 0.0)")
+ax2.axhline(0, color="black", linewidth=0.8, linestyle=":")
+ax2.axvline(0, color="black", linewidth=0.8, linestyle=":")
+ax2.set_xlabel("Romeo's Affection (R)")
+ax2.set_ylabel("Juliet's Affection (J)")
+ax2.set_title("Phase Space Trajectory")
+ax2.grid(True, alpha=0.3)
+ax2.legend()
+
+plt.tight_layout()
+plt.show()
