@@ -675,7 +675,7 @@
       - rigid aspirations;
       - alternatives provide little benefit;
       - tendency to overreact;
-      - reduced inhibitions agains aggresive actions;
+      - reduced inhibitions against aggresive actions;
       - escalation of retaliatory behavior;
       - reduced capacity for conflict management.
 
@@ -922,7 +922,7 @@
       )
     ],
     [
-      In real data, there are two steady states:
+      In real data, there are two classes of steady states:
       - one corresponding to a positive attractor
       - one corresponding to a negative attractor
 
@@ -932,10 +932,22 @@
 ]
 
 #slide(title: [Bibliography])[
+  #set text(14pt)
+  - Bartkowski, W., Nowak, A., Czajkowski, F. I., Schmidt, A., & Müller, F. (2023, April). In sync: Exploring synchronization to increase trust between humans and non-humanoid robots. In Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems (pp. 1-14).
+  - Bernieri, F. J. (1988). Coordinated movement and rapport in teacher-student interactions. Journal of Nonverbal Behavior, 12(2), 120–138.
+  - Biesaga, M., Motyka, P., & Nowak, Andrzej. (2018). The Effects of Synchronization With Either Joyful or Angry People on Perception of an Emotionally Neutral Person. Social Psychology Bulletin, 13(4), 1–19.
+  - Gottman, J. M., & Levenson, R. W. (2002). A two‐factor model for predicting when a couple will divorce: Exploratory analyses using 14‐year longitudinal data. Family process, 41(1), 83-96.
+  - Gottman, J., Swanson, C., & Murray, J. (1999). The mathematics of marital conflict: Dynamic mathematical nonlinear modeling of newlywed marital interaction. Journal of Family Psychology, 13(1), 3.
+  - Kulesza, W., & Nowak, A. (2007). Dlaczego Ciebie lubię? Bo się koordynujemy. In K. Winkowska-Nowak, A. Nowak, & A. Rychwalska (Eds.), Modelowanie matematyczne i symulacje komputerowe w naukach społecznych. Warszawa, Poland: Wydawnictwo SWPS Academica.
   - Néda, Z., Ravasz, E., Brechet, Y., Vicsek, T., & Barabási, A. L. (2000). The sound of many hands clapping. Nature, 403(6772), 849-850.
   - Kelley, H. H., Berscheid, E., Christensen, A., Harvey, J. H., Huston, T. L., Levinger, G., & Peterson, D. R. (1983). Analyzing close relationships. In H. H. Kelley, E. Berscheid, A. Christensen, J. H. Harvey, T. L. Huston, G. Levinger & D. R. Peterson (Eds.), Close relationships (pp. 20-67). New York, NY: Freeman.
+  - Miles, L. K., Nind, L. K., & Macrae, N. C. (2009). The rhythm of rapport: Interpersonal synchrony and social perception. Journal of Experimental Social Psychology, 45(3), 585–589.
+  - Schmidt, R. C., Carello, C., & Turvey, M. T. (1990). Phase transitions and critical fluctuations in the visual coordination of rhythmic movements between people. Journal of Experimental Psychology: Human Perception and Performance, 16(2), 227–247.
+  - Tickle-Degnen, L., & Rosenthal, R. (1990). The nature of rapport and its nonverbal correlates. Psychological Inquiry, 1(4), 285–293.
+  - Valdesolo, P., Ouyang, J., & DeSteno, D. (2010). The rhythm of joint action: Synchrony promotes cooperative ability. Journal of Experimental Social Psychology, 46(4), 693–695.
   - van Ulzen, N. R., Lamoth, C. J., Daffertshofer, A., Semin, G. R., & Beek, P. J. (2008). Characteristics of instructed and uninstructed interpersonal coordination while walking side-by-side. Neuroscience Letters, 432(2), 88–93.
   - Zivotofsky, A. Z., & Hausdorff, J. M. (2007). The sensory feedback mechanisms enabling couples to walk synchronously: An initial investigation. Journal of Neuroengineering and Rehabilitation, 4(1).
-  - Schmidt, R. C., Carello, C., & Turvey, M. T. (1990). Phase transitions and critical fluctuations in the visual coordination of rhythmic movements between people. Journal of Experimental Psychology: Human Perception and Performance, 16(2), 227–247.
+
+
 ]
 

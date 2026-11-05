@@ -59,7 +59,7 @@
   authors: [Mikołaj Biesaga],
   title: [Dynamical Social Psychology],
   subtitle: [Dynamical approach to self],
-  date: datetime.today().display("[day] [month repr:long] [year]"),
+  date: [21 October 2026],//datetime.today().display("[day] [month repr:long] [year]"),
   funding: [#link("mailto:mbiesaga@swps.edu.pl")[mbiesaga\@swps.edu.pl]],
 )
 
@@ -690,6 +690,7 @@
 #slide(title:[Narrative types])[
   #show: align.with(center)
   #show: text.with(size:18pt)
+  #set par(justify: false)
   #grid(columns: 5,
   column-gutter: 30pt,
   [
