@@ -16,7 +16,7 @@
 // Option of the theme.
 #show: iss-theme.with(
   left-footer: [Mikołaj Biesaga],
-  short-title: [DSP: Dynamical approach to self],
+  short-title: [DSP: Dynamical approach to relationships],
   color: mainColor,
 )
 
@@ -58,7 +58,7 @@
 #title-slide(
   authors: [Mikołaj Biesaga],
   title: [Dynamical Social Psychology],
-  subtitle: [A Dynamical Approach to Relationships],
+  subtitle: [A dynamical approach to relationships],
   date: datetime.today().display("[day] [month repr:long] [year]"),
   funding: [#link("mailto:mbiesaga@swps.edu.pl")[mbiesaga\@swps.edu.pl]],
 )
@@ -632,6 +632,7 @@
 ]
 
 #slide(title: [Feedback Loop of Conflict])[
+  #set par(justify: false)
   #grid(
     columns: (1fr, .5fr),
     column-gutter: 1em,
@@ -645,7 +646,11 @@
         content("a-attacks-b.mid", [#box(fill: white, height: 1cm, width: 5cm)[#smallcaps[A attacks B]]])
 
         content((10,0), [#smallcaps[B's feeling\ of loss]])
+        line((10,-1), (10,-3), mark: (end: ">"), stroke: (thickness: 2pt, dash: "dashed"))
+        line((0,-1), (0,-3), mark: (start: ">"), stroke: (thickness: 2pt, dash: "dashed"))
         content((10,-4), [#smallcaps[B's desires\ for vengeance]])
+
+        content((5, -1.5), [#box(width: 4cm)[#image("png/wojak.jpg")]])
 
         arc-through((0,-5), (5, -8), (10,-5), mark: (start: ">"), stroke: (thickness: 2pt, dash: "dashed"), name: "b-attacks-a")
         content("b-attacks-a.mid", [#box(fill: white, height: 1cm, width: 5cm)[#smallcaps[B attacks A]]])
@@ -659,6 +664,271 @@
     ]
   )
 
+]
+
+#slide(title: [Conflict escalation])[
+  #grid(
+    columns: (1fr, .5fr),
+    column-gutter: 1em,
+    [
+      Conflict escalation refers to the process by which conflicts intensify over time, often leading to more severe disputes and potentially destructive outcomes. It is characterized by:
+      - rigid aspirations;
+      - alternatives provide little benefit;
+      - tendency to overreact;
+      - reduced inhibitions agains aggresive actions;
+      - escalation of retaliatory behavior;
+      - reduced capacity for conflict management.
+
+      At some point, the #highlight[goal shifts from self-advancement to harming the other party.]
+    ],
+    [
+      #image("png/strangelove.jpg", height: 100%)
+    ]
+    
+  )
+]
+
+#slide(title: [Dynamical Systems Approach to Conflict])[
+
+  #grid(
+    columns: (.8fr, 1fr),
+    column-gutter: 1em,
+    [
+      The dynamical systems approach to conflict views conflicts as evolving processes influenced by the interactions between parties over time. It emphasizes:
+      - feedback loops;
+
+      - non-linear dynamics;
+
+      - dependence on past states;
+
+      - phase transitions in conflict intensity.
+    ],
+    [
+      #image("png/coyote.jpg")
+    ]
+  )
+
+]
+
+#slide(title: [Conflict as an Attractor])[
+
+  #grid(
+    columns: (.8fr, 1fr),
+    column-gutter: 1em,
+    [
+      In the context of dynamical systems, a conflict can be seen as an attractor, a state towards which the system tends to evolve. This perspective highlights:
+      - conflict might be a stable state;
+
+      - conflicts can exhibit attractor-like behavior, drawing the system back even after perturbations.
+    ],
+    [
+      #grid(
+      columns: (1fr, 1fr),
+      [
+        #image("png/tom_and_jerry1.png")
+      ],
+      [
+        #image("png/tom_and_jerry2.png")
+      ]
+
+      )
+
+    ]
+  )
+
+]
+
+#slide(title: [Conflict as an Attractor])[
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
+    [
+      #v(05%)
+      #cetz.canvas({
+      import cetz.draw: *
+      import cetz-plot: *
+      import calc.pow
+      import calc.cos
+      import calc: *
+
+      set-style(axes: (stroke: 1.5pt, tick: (stroke: 0pt), label: (offset:10pt)))
+
+      plot.plot(
+      size: (12, 8),
+      axis-style: none,
+      x-tick-step: none,
+      y-tick-step: none,
+      y-label: none,
+      x-label: [Czas],
+      stroke: 10pt,
+      name: "plot",
+      legend: none,
+      {
+        plot.add(t => cos(t * calc.pi), domain: (0, 2),  style: (fill: white, stroke: red))
+        plot.add(t => cos(t * calc.pi), domain: (2, 4),  style: (fill: white, stroke: green))
+      })
+        on-layer(1, {
+          circle((3,.28), radius: .2, fill: blue)
+          content((3, -.5), [Conflict])
+          content((9, -.5), [Peace])
+        })
+      })
+    ],
+    [
+      Each state of the system (attractor) is characterized by:
+
+      - depth of the attractor basin, indicating stability against perturbations.
+      - width of the attractor basin, reflecting the range of initial conditions leading to the attractor.
+      - shape of the attractor basin, which can influence the system's response to different types of perturbations.
+    ]
+  )
+]
+
+#slide(title: [Dynamics of marital conflict])[
+  #grid(
+    columns: (2.5fr, 1fr),
+    column-gutter: 1em,
+    [
+      Gottman and Levenson (2002) explored the strength of couple's conflict attractor by assessing their ability to recover from conflicts and return to a stable state.
+      - Couples which were able to stabilize on the positive conversation shortly after a conflict discussion proved to have a strong attractor for positive interactions.
+      - Couples showing disgust, anger, or runaway responses during the imposed positive conversation, demonstrated the effect of a continous pulling force toward the conflict attractor and a weak attractor for positive interaction.
+    ],
+    [
+      #image("png/mariege_story.png")
+    ]
+  )
+]
+
+#focus-slide(background: mainColor)[
+  #set align(center)
+
+  What does shape the mood of the partner in the relationship?
+]
+
+#slide(title: [Dynamics of a marriage model])[
+  #grid(
+    columns: (1.5fr, 1fr),
+    column-gutter: 1em,
+    [
+      #v(15%)
+      The mood of the partner depends on:
+      - their own previous mood,
+      - the influence of their partner's mood,
+      - and some external influences.
+      #context[
+        #set align(center)
+        $W_(t+1) = r_(1) times W_(t) + I_(H W)(H_(t)) + a$
+
+        $H_(t+1) = r_(1) times H_(t) + I_(W H)(W_(t)) + b$
+      ]
+      
+    ],
+    [
+      #image("png/krammer.jpg")
+    ]
+  )
+]
+
+#slide(title: [Influence function])[
+  #v(15%)
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
+    [
+      The influence function is typically represented as a piecewise function:
+      - Negative influence when the partner's mood is below the negative threshold.
+      - Positive influence when the partner's mood is above the positive threshold.
+      - Zero influence otherwise.
+    ],
+    [
+      #figure(
+        image("png/gottman_function.png"),
+        caption: [Gottman et al., 1999]
+      )
+    ]
+  )
+]
+
+#slide(title: [Gottman et al., 1999])[
+  #set text(14pt)
+
+  #show table.cell.where(y: 0): it => {
+    set text(white, weight: "black")
+    it
+  }
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
+    [
+  #table(
+    columns: (1fr, 1fr, 1fr,),
+    align: (x,y) =>
+      if y == 0 {center + horizon}
+      else if x == 0 {left + horizon}
+      else {center + horizon}, 
+    inset: (x: .4em, y: .5em),
+    fill: (x, y) => 
+      if y > 0 and calc.rem-euclid(y, 2) == 0 {blue.lighten(50%)}
+      else if y == 0 {mainColor}
+      else {white},
+    column-gutter: (.1em, 0em, 0em, 0em),
+    row-gutter: (.1em, 0em, 0em, 0em),
+    table.header([Parameter],[Stable Marriage], [Divorcing Marriage]),
+    [a],[0.3],[-1.3],
+    [b],[0.4],[-1.3],
+    [r1],[0.4],[0.4],
+    [r2],[0.4],[0.3],
+    [thresh_neg_w],[-5.3],[-4],
+    [thresh_pos_w],[8.2],[1.5],
+    [thresh_neg_h],[-5.3],[-4],
+    [thresh_pos_h],[8.4],[1.5],
+    [val_neg_w],[-2],[-2],
+    [val_pos_w],[2],[-2],
+    [val_neg_h],[-2],[2],
+    [val_pos_h],[2],[-2],
+  )
+    ],
+    [
+      #grid(
+        rows: (1fr, 1fr),
+        row-gutter: 0em,
+        [
+          #figure(
+            image("png/gottman_simulation.png"),
+            caption: []
+          )
+        ],
+        [
+          #figure(
+            image("png/gottman_simulation2.png"),
+            caption: [Simulation results]
+          )
+
+        ]
+      )
+    ]
+  )
+
+]
+
+#slide(title: [Gottman et al., 1999])[
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
+    [
+      #figure(
+        image("png/gottman_attractors.png"),
+        caption: []
+      )
+    ],
+    [
+      In real data, there are two steady states:
+      - one corresponding to a positive attractor
+      - one corresponding to a negative attractor
+
+      Both types of attractors are observed in the experimental data. In healthy couples, the positive attractor is more prevalent, while in distressed couples, the negative attractor is more common.
+    ]
+  )
 ]
 
 #slide(title: [Bibliography])[

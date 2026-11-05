@@ -55,41 +55,41 @@ time = np.arange(t_steps)
 
 # %%
 # 1. Stable Couple Parameters (Higher uninfluenced baselines, sensitive negative thresholds)
+# 1. Stable Couple Parameters (Higher uninfluenced baselines, sensitive negative thresholds)
 W_stable, H_stable = simulate_gottman_model(
     a=0.3,
     b=0.4,
-    r1=0.7,
-    r2=0.6,
-    thresh_neg_w=-0.5,
-    thresh_pos_w=0.5,
-    val_neg_w=-1.0,
-    val_pos_w=1.0,
-    thresh_neg_h=-0.5,
-    thresh_pos_h=0.5,
-    val_neg_h=-1.0,
-    val_pos_h=1.0,
-    w0=1.0,
-    h0=1.0,
+    r1=0.4,
+    r2=0.4,
+    thresh_neg_w=-5.3,
+    thresh_pos_w=8.2,
+    val_neg_w=-2.0,
+    val_pos_w=2.0,
+    thresh_neg_h=-5.3,
+    thresh_pos_h=8.4,
+    val_neg_h=-2.0,
+    val_pos_h=2.0,
+    w0=-2.0,
+    h0=-2.0,
     steps=t_steps,
 )
 
-# %%
 # 2. Divorcing Couple Parameters (Negative uninfluenced baselines, deep negative thresholds)
 W_divorce, H_divorce = simulate_gottman_model(
-    a=0.3,
-    b=0.4,
-    r1=-1.7,
-    r2=-1.6,
-    thresh_neg_w=-0.5,
-    thresh_pos_w=0.5,
-    val_neg_w=-1.0,
-    val_pos_w=1.0,
-    thresh_neg_h=-0.5,
-    thresh_pos_h=0.5,
-    val_neg_h=-1.0,
-    val_pos_h=1.0,
-    w0=1.0,
-    h0=1.0,
+    a=-1.3,
+    b=-1.3,
+    r1=0.4,
+    r2=0.3,
+    thresh_neg_w=-7.7,
+    thresh_pos_w=7.2,
+    val_neg_w=-4.0,
+    val_pos_w=1.5,
+    thresh_neg_h=-7.7,
+    thresh_pos_h=6.6,
+    val_neg_h=-4.0,
+    val_pos_h=1.5,
+    w0=-2.0,
+    h0=-2.0,
     steps=t_steps,
 )
 
@@ -115,7 +115,7 @@ W_cyclic, H_cyclic = simulate_gottman_model(
 
 # %%
 # Plotting Results
-fig, (ax1, ax2, ax3) = plt.subplots(1, 3, figsize=(18, 5), sharey=True)
+fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(14, 6), sharey=True)
 
 # Stable Couple
 ax1.plot(time, W_stable, "b-o", label="Partner A Affect", markersize=4)
@@ -135,15 +135,6 @@ ax2.set_title("Divorce-Prone Trajectory\n(High Negative Threshold & Negative Bas
 ax2.set_xlabel("Time")
 ax2.grid(True, linestyle=":", alpha=0.6)
 ax2.legend()
-
-# Cyclic Couple
-ax3.plot(time, W_cyclic, "b-o", label="Partner A Affect", markersize=4)
-ax3.plot(time, H_cyclic, "g-s", label="Partner B Affect", markersize=4)
-ax3.axhline(0, color="gray", linestyle="--", alpha=0.5)
-ax3.set_title("Cyclic Couple Trajectory\n(Alternating Threshold Responses)")
-ax3.set_xlabel("Time")
-ax3.grid(True, linestyle=":", alpha=0.6)
-ax3.legend()
 
 plt.tight_layout()
 plt.show()
@@ -170,7 +161,7 @@ def marriage_dynamics(r1, r2, alfa, x1, x2, steps):
 # %%
 # Example usage of the marriage_dynamics function
 x1_vals, x2_vals = marriage_dynamics(
-    r1=2.5, r2=3.99, alfa=0.74, x1=0.3, x2=0.5, steps=100
+    r1=2.5, r2=3.99, alfa=0.4, x1=0.3, x2=0.5, steps=100
 )
 time_vals = np.arange(
     101
@@ -251,3 +242,113 @@ ax2.legend()
 
 plt.tight_layout()
 plt.show()
+
+# %%
+
+
+def plot_phase_plane(
+    ax,
+    a,
+    b,
+    r1,
+    r2,
+    tn_w,
+    tp_w,
+    vn_w,
+    vp_w,
+    tn_h,
+    tp_h,
+    vn_h,
+    vp_h,
+    title,
+    w_start=-4.0,
+    h_start=-4.0,
+):
+    # Grid for Nullclines
+    vals = np.linspace(-10, 10, 500)
+
+    # Wife's Nullcline: W as a function of H
+    w_null = [(a + ogive_influence(h, tn_w, tp_w, vn_w, vp_w)) / (1 - r1) for h in vals]
+    # Husband's Nullcline: H as a function of W
+    h_null = [(b + ogive_influence(w, tn_h, tp_h, vn_h, vp_h)) / (1 - r2) for w in vals]
+
+    # Plot Nullclines (Note axes: W is X-axis, H is Y-axis)
+    ax.plot(w_null, vals, "b-", lw=2.2, label="Wife's Nullcline ($W_{t+1} = W_t$)")
+    ax.plot(vals, h_null, "r-", lw=2.2, label="Husband's Nullcline ($H_{t+1} = H_t$)")
+
+    # Simulate an actual conversation trajectory from negative initial conditions
+    steps = 40
+    W = np.zeros(steps)
+    H = np.zeros(steps)
+    W[0], H[0] = w_start, h_start
+
+    for t in range(steps - 1):
+        i_hw = ogive_influence(H[t], tn_w, tp_w, vn_w, vp_w)
+        i_wh = ogive_influence(W[t], tn_h, tp_h, vn_h, vp_h)
+        W[t + 1] = a + r1 * W[t] + i_hw
+        H[t + 1] = b + r2 * H[t] + i_wh
+
+    # Plot Trajectory in Phase Plane
+    ax.plot(W, H, "g--o", lw=1.8, markersize=4, label="Interaction Trajectory")
+    ax.plot(W[0], H[0], "go", markersize=8, label="Start State ($W_0, H_0$)")
+    ax.plot(W[-1], H[-1], "k*", markersize=12, label="Attractor (Steady State)")
+
+    # Axis formatting
+    ax.axhline(0, color="gray", linestyle=":", alpha=0.5)
+    ax.axvline(0, color="gray", linestyle=":", alpha=0.5)
+    ax.set_xlim(-10, 10)
+    ax.set_ylim(-10, 10)
+    ax.set_xlabel("Wife's Affect ($W$)", fontsize=11)
+    ax.set_ylabel("Husband's Affect ($H$)", fontsize=11)
+    ax.set_title(title, fontsize=12)
+    ax.grid(True, linestyle="--", alpha=0.4)
+    ax.legend(loc="upper left", fontsize=9)
+
+
+# Create figure
+fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(14, 6))
+
+# 1. Stable Marriage Phase Space
+plot_phase_plane(
+    ax1,
+    a=0.3,
+    b=0.4,
+    r1=0.4,
+    r2=0.4,
+    tn_w=-5.3,
+    tp_w=8.2,
+    vn_w=-2.0,
+    vp_w=2.0,
+    tn_h=-5.3,
+    tp_h=8.4,
+    vn_h=-2.0,
+    vp_h=2.0,
+    title="Stable Marriage Phase Plane\n(Trajectory pulls toward Positive Attractor)",
+    w_start=-4.0,
+    h_start=-4.0,
+)
+
+# 2. Divorcing Marriage Phase Space
+plot_phase_plane(
+    ax2,
+    a=-1.3,
+    b=-1.3,
+    r1=0.4,
+    r2=0.3,
+    tn_w=-7.7,
+    tp_w=7.2,
+    vn_w=-4.0,
+    vp_w=1.5,
+    tn_h=-7.7,
+    tp_h=6.6,
+    vn_h=-4.0,
+    vp_h=1.5,
+    title="Divorcing Marriage Phase Plane\n(Trajectory pulled into Negative Basin of Attraction)",
+    w_start=-4.0,
+    h_start=-4.0,
+)
+
+plt.tight_layout()
+plt.show()
+
+# %%
