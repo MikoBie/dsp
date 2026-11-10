@@ -362,7 +362,7 @@
 
 #slide(title: [Society of Self])[
   #grid(
-    columns: (1fr, 1fr),
+    columns: (1fr, .9fr),
     column-gutter: 1em,
     [
       The self is viewed as a complex dynamical system in which:
