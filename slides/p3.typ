@@ -59,19 +59,9 @@
   authors: [Mikołaj Biesaga],
   title: [Dynamical Social Psychology],
   subtitle: [A dynamical approach to relationships],
-  date: datetime.today().display("[day] [month repr:long] [year]"),
+  date: [5 November 2026],//datetime.today().display("[day] [month repr:long] [year]"),
   funding: [#link("mailto:mbiesaga@swps.edu.pl")[mbiesaga\@swps.edu.pl]],
 )
-
-//#focus-slide(background: mainColor)[
-//  #set align(center)
-//  What does it mean to be in sync?
-//]
-//
-//#slide(title: [Exercise])[
-//
-//
-//]
 
 #focus-slide(background: white)[
   #set align(center)
@@ -133,7 +123,7 @@
     column-gutter: 1em,
     [
       #v(5%)
-      - Social coordination is essential feature of social life, enabling individuals to work together effectively and achieve common goals.
+      - Social coordination is an essential feature of social life, enabling individuals to work together effectively and achieve common goals.
 
       - Coordination helps distinguish between a social group and a collection of individuals.
 
@@ -320,7 +310,7 @@
 ]
 
 #slide(title: [Human-to-human Synchronization])[
-  - People tend to spontaneously often unconsciously synchronize in simple actions, for example, when walking together (van Ulzen, Lamoth, Daffertshofer, Semin, & Beek, 2008) or clapping (Neda et al., 2000).
+  - People tend to spontaneously and often unconsciously synchronize in simple actions, for example, when walking together (van Ulzen, Lamoth, Daffertshofer, Semin, & Beek, 2008) or clapping (Neda et al., 2000).
   - Movement synchrony increases perceptual sensitivity and facilitates success in joint actions by fostering social cohesion (Valdesolo, Ouyang, & DeSteno, 2010).
   - Being synchronized leads to more positive evaluations of the interaction partner (Kulesza & Nowak, 2007; Miles, Nind, & Macrae, 2009).
   - Furthermore, it increases the chances of establishing a rapport -- defined as an affective state of mutual attention and positivity -- in daily life situations (Bernieri, 1988; Isabella & Belsky, 1991; Tickle-Degnen & Rosenthal, 1990).
@@ -492,7 +482,7 @@
 ]
 
 #focus-slide(background: mainColor)[
-  When the tempo of behavior is increased, it may prove to impossible for people to coordinate their respective behaviors in any other than in phase manner.
+  When the tempo of behavior is increased, it may prove impossible for people to coordinate their respective behaviors in any other than in-phase manner.
 ]
 
 #slide(title: [The tempo of movement])[
@@ -528,7 +518,7 @@
 
       + What were your goals and the goals of the other party?
 
-      + What kind of actions you took to resolve the disagreement?
+      + What kind of actions did you take to resolve the disagreement?
     ],
     [
       #image("png/mayo.jpg")
@@ -598,9 +588,9 @@
     column-gutter: 1em,
     [
       #v(15%)
-      + Think, what would be your strategy in single round trust game.
+      + Think: what would be your strategy in a single-round trust game?
 
-      + What would be your strategy in repeated trust game?
+      + What would be your strategy in a repeated trust game?
     ],
     [
       #figure(
@@ -613,7 +603,7 @@
 
 #focus-slide(background: mainColor)[
 
-  The most succesive strategy in iterated prisoner's dillema is tit-for-tat (equivalent retaliation strategy): #highlight[start with cooperation, then replicate the opponent's previous move in subsequent rounds.]
+  The most successful strategy in the iterated prisoner's dilemma is tit-for-tat (equivalent retaliation strategy): #highlight[start with cooperation, then replicate the opponent's previous move in subsequent rounds.]
 
 
 ]
@@ -675,7 +665,7 @@
       - rigid aspirations;
       - alternatives provide little benefit;
       - tendency to overreact;
-      - reduced inhibitions against aggresive actions;
+      - reduced inhibitions against aggressive actions;
       - escalation of retaliatory behavior;
       - reduced capacity for conflict management.
 
@@ -789,9 +779,9 @@
     columns: (2.5fr, 1fr),
     column-gutter: 1em,
     [
-      Gottman and Levenson (2002) explored the strength of couple's conflict attractor by assessing their ability to recover from conflicts and return to a stable state.
-      - Couples which were able to stabilize on the positive conversation shortly after a conflict discussion proved to have a strong attractor for positive interactions.
-      - Couples showing disgust, anger, or runaway responses during the imposed positive conversation, demonstrated the effect of a continous pulling force toward the conflict attractor and a weak attractor for positive interaction.
+      Gottman and Levenson (2002) explored the strength of a couple's conflict attractor by assessing their ability to recover from conflicts and return to a stable state.
+      - Couples that were able to stabilize on the positive conversation shortly after a conflict discussion proved to have a strong attractor for positive interactions.
+      - Couples showing disgust, anger, or runaway responses during the imposed positive conversation demonstrated the effect of a continuous pulling force toward the conflict attractor and a weak attractor for positive interaction.
     ],
     [
       #image("png/mariege_story.png")
@@ -802,7 +792,7 @@
 #focus-slide(background: mainColor)[
   #set align(center)
 
-  What does shape the mood of the partner in the relationship?
+  What shapes the mood of the partner in the relationship?
 ]
 
 #slide(title: [Dynamics of a marriage model])[
@@ -940,7 +930,7 @@
   - Gottman, J., Swanson, C., & Murray, J. (1999). The mathematics of marital conflict: Dynamic mathematical nonlinear modeling of newlywed marital interaction. Journal of Family Psychology, 13(1), 3.
   - Kulesza, W., & Nowak, A. (2007). Dlaczego Ciebie lubię? Bo się koordynujemy. In K. Winkowska-Nowak, A. Nowak, & A. Rychwalska (Eds.), Modelowanie matematyczne i symulacje komputerowe w naukach społecznych. Warszawa, Poland: Wydawnictwo SWPS Academica.
   - Néda, Z., Ravasz, E., Brechet, Y., Vicsek, T., & Barabási, A. L. (2000). The sound of many hands clapping. Nature, 403(6772), 849-850.
-  - Kelley, H. H., Berscheid, E., Christensen, A., Harvey, J. H., Huston, T. L., Levinger, G., & Peterson, D. R. (1983). Analyzing close relationships. In H. H. Kelley, E. Berscheid, A. Christensen, J. H. Harvey, T. L. Huston, G. Levinger & D. R. Peterson (Eds.), Close relationships (pp. 20-67). New York, NY: Freeman.
+  - Kelley, H. H., Berscheid, E., Christensen, A., Harvey, J. H., Huston, T. L., Levinger, G., & Peterson, D. R. (1983). Analyzing close relationships. In H. H. Kelley, E. Berscheid, A. Christensen, J. H. Harvey, T. L. Huston, G. Levinger, & D. R. Peterson (Eds.), Close relationships (pp. 20-67). New York, NY: Freeman.
   - Miles, L. K., Nind, L. K., & Macrae, N. C. (2009). The rhythm of rapport: Interpersonal synchrony and social perception. Journal of Experimental Social Psychology, 45(3), 585–589.
   - Schmidt, R. C., Carello, C., & Turvey, M. T. (1990). Phase transitions and critical fluctuations in the visual coordination of rhythmic movements between people. Journal of Experimental Psychology: Human Perception and Performance, 16(2), 227–247.
   - Tickle-Degnen, L., & Rosenthal, R. (1990). The nature of rapport and its nonverbal correlates. Psychological Inquiry, 1(4), 285–293.

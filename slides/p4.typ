@@ -16,7 +16,7 @@
 // Option of the theme.
 #show: iss-theme.with(
   left-footer: [Mikołaj Biesaga],
-  short-title: [DSP: Dynamical approach to relationships],
+  short-title: [DSP: Dynamical approach to opinions and attitudes change],
   color: mainColor,
 )
 
@@ -59,7 +59,7 @@
   authors: [Mikołaj Biesaga],
   title: [Dynamical Social Psychology],
   subtitle: [A dynamical approach to opinions and attitudes change],
-  date: datetime.today().display("[day] [month repr:long] [year]"),
+  date: [16 November 2026],//datetime.today().display("[day] [month repr:long] [year]"),
   funding: [#link("mailto:mbiesaga@swps.edu.pl")[mbiesaga\@swps.edu.pl]],
 )
 
@@ -93,8 +93,7 @@
 
 #slide(title: [Dynamical perspective])[
       #context[
-        #set align(center)
-        From the dynamical perspective ifluence can occur in one of two general ways:
+        From the dynamical perspective, influence can occur in one of two general ways:
       ]
       #v(10%)
       #grid(
@@ -119,7 +118,7 @@
         ),
           title: [Alter behavior],
           [
-            Strategies that focus on promoting desired behaviors and suppress undesiderd behaviors using incentives, punishment, and social norms.
+            Strategies that focus on promoting desired behaviors and suppressing undesired behaviors using incentives, punishment, and social norms.
           ]
         )
       ],
@@ -142,7 +141,7 @@
         ),
           title: [Alter attitudes],
           [
-            Strategies that focus on resetting the target's control parameters and in this way changing the target's subsequent thoughts, feelings, and behavior.
+            Strategies that focus on resetting the target's control parameters and, in this way, changing the target's subsequent thoughts, feelings, and behavior.
           ]
         )
       ]
@@ -155,6 +154,7 @@
     column-gutter: 1em,
     [
       This approach assumes that changing the external conditions or providing specific cues can directly influence the target's behavior without necessarily altering their underlying attitudes. For example:
+      #set par(justify: false)
       - rewards/incentives that encourage desired behavior,
 
       - laws and regulations that discourage undesired behavior,
@@ -175,6 +175,7 @@
     column-gutter: 1em,
     [
       This approach assumes that changing the external conditions or providing specific cues can directly influence the target's behavior without necessarily altering their underlying attitudes. For example:
+      #set par(justify: false)
       - rewards/incentives that encourage desired behavior,
 
       - laws and regulations that discourage undesired behavior,
@@ -201,7 +202,7 @@
 
 
 #focus-slide(background: mainColor)[
-  Although a wide range of moderators have been identified, a consistent finding is that particpant's motivation to perform the activity at a later time is undercut rather than enhacned by prospect of a reward (Lepper & Greene, 1978).
+  Although a wide range of moderators have been identified, a consistent finding is that participants' motivation to perform the activity at a later time is undercut rather than enhanced by the prospect of a reward (Lepper & Greene, 1978).
 ]
 
 #slide(title: [External Reinforcements])[
@@ -210,11 +211,11 @@
     column-gutter: 1em,
     align: (left, center),
     [
-      External reinforcements, such as rewards or punishments, can temporarily influence behavior. However, they are not effective in producing long-term change in people's behavior as:
-      - compliance (Milgram, 1974)
-      - modeling (Bandura, 1986)
-      - emphathy (Hoffman, 1981)
-      - conformity\* to group standards (Asch, 1956)
+      External reinforcements, such as rewards or punishments, can temporarily influence behavior. However, they are not effective in producing long-term change in people's behavior, such as:
+      - compliance (Milgram, 1974);
+      - modeling (Bandura & Walters, 1977);
+      - empathy (Hoffman, 1981);
+      - conformity\* to group standards (Asch, 1956).
     ],
     [
       #image("png/sports_ilustrated.jpg", height: 100%)
@@ -230,7 +231,7 @@
     [
       #v(25%)
       #quote(attribution: "Asch, 1956")[
-        Despite the effect of the majority the preponderance of estimates was,
+        Despite the effect of the majority, the preponderance of estimates was,
         under the present conditions, independent of the majority.
       ]
     ],
@@ -243,10 +244,10 @@
   )
 ]
 
-#slide(title: [Trump polling])[
+#slide(title: [Trump approval ratings])[
   #figure(
     image("png/trump_polling.png", width: 50%),
-    caption: [Trump polling by The Economist]
+    caption: [Trump approval ratings by The Economist]
   )
 ]
 
@@ -262,7 +263,7 @@
   #quote(attribution: "Krech et al., 1962")[
     A persistent system of positive or negative evaluations, feelings, and tendencies to act toward social objects. 
   ]
-  #quote(attribution: "Fishbein & Ajzen, 1975")[
+  #quote(attribution: "Fishbein & Ajzen, 1974")[
     A learned predisposition to respond positively or negatively toward an object.
   ]
 
@@ -349,7 +350,7 @@
 #slide(title: [Altering Attitudes])[
   #v(25%)
   #quote(attribution: "Lewin, 1947")[
-    A successful change includes therefore three aspects: unfreezing (if necessary) the present level L1, moving to the new level L2, and freezing group life on the new level. Since any level is determined by a force field, permanency implies that the new force field is made relatively secure against change.
+    A successful change includes, therefore, three aspects: unfreezing (if necessary) the present level L1, moving to the new level L2, and freezing group life on the new level. Since any level is determined by a force field, permanency implies that the new force field is made relatively secure against change.
   ]
 
 ]
@@ -438,7 +439,7 @@
               align: left
             ),
             [
-              This ensures that the new behaviors and attitudes are maintained over time and prevents regression to old habits.
+              This process ensures that the new behaviors and attitudes are maintained over time and prevents regression to old habits.
             ]
           )
         ]
@@ -553,12 +554,12 @@
 ]
 
 #focus-slide(background: mainColor)[
-  According to Action Identification Theory, #highlight[the change in behaviour happens on the low-level action identifications,] as high-level identifications focus on the purpose rather than the mechanics of the action.
+  According to Action Identification Theory, #highlight[the change in behaviour happens at the low-level action identifications,] as high-level identifications focus on the purpose rather than the mechanics of the action.
 ]
 
 #focus-slide(background: mainColor)[
   #quote(attribution: "Nowak & Vallacher, 1998")[
-    However, social influence represents more than an attempt to control one's though and behavior. (...) social influence is what enables individuals to coordinate their opinions, moods, evaluations, and behaviors at all levels of social reality, from dyads to social forms.]
+    However, social influence represents more than an attempt to control one's thoughts and behavior. (...) social influence is what enables individuals to coordinate their opinions, moods, evaluations, and behaviors at all levels of social reality, from dyads to social forms.]
 
 ]
 
@@ -569,9 +570,9 @@
     align: (left, center),
     [
       #v(10%)
-      - In a social group, each individual both influences and is influencedby the others.
-      - According to Latanè (1981) the influence is a function of:
-        - Strength: potential of an individual for the influencing others;
+      - In a social group, each individual both influences and is influenced by the others.
+      - According to Latanè (1981), the influence is a function of:
+        - Strength: potential of an individual for influencing others;
         - Immediacy: the closeness in time and space of the influencing individual;
         - Number: the number of individuals exerting influence.
     ],
@@ -592,7 +593,7 @@
       In the cellular automata model proposed by Nowak et al. (1990), each individual is characterized by:
         - their opinion on a topic;
         - their persuasive strength;
-        - position in a social space.
+        - their position in a social space.
       
       The strength of influence of each opinion is expressed by the following formula:
       #context[
@@ -612,12 +613,12 @@
 ]
 
 #focus-slide(background: mainColor)[
-  If the influence for an opinion is greater than the strength of the opinion one's holds, the individual is likely to change their opinion accordingly.
+  If the influence of an opinion is greater than the strength of the opinion one holds, the individual is likely to change their opinion accordingly.
 ]
 
 #slide(title: [Dynamical Model of Social Influence])[
   #v(5%)
-  There are three basic configurations by which minority clusters contatining leaders can survive (Nowak et al., 1996; Nowak et al., 1993):
+  There are three basic configurations by which minority clusters containing leaders can survive (Nowak et al., 1993):
   #v(10%)
   #grid(
     columns: (1fr, 1fr, 1fr),
@@ -645,13 +646,13 @@
 ]
 
 #slide(title: [Dynamical Model of Social Influence])[
-  Both computer simulations (Latanè and Nowak, 1997) and analytical approach (Lewenstein et al., 1993; Nowak, Lewenstein, & Frejlak, 1996) indicate three features important for the ermgence of polarization and clustering:
+  Both computer simulations (Latanè and Nowak, 1994) and analytical approaches (Lewenstein et al., 1993) indicate three features important for the emergence of polarization and clustering:
 
-  + The existence of of individual differences in persuasive strength;
+  + The existence of individual differences in persuasive strength;
   + Nonlinearity in attitude change;
-    - When individuals move incrementally toward the opinions of their interaction partners the outcome of the simulation is ivariably uniformity, with no minority clusters surviving (Abelson, 1979).
+    - When individuals move incrementally toward the opinions of their interaction partners, the outcome of the simulation is invariably uniformity, with no minority clusters surviving (Abelson, 1979).
   + Local nature of the influence dictated by the geometry of the space.
-    - People do not communicate equally with all memeber of a group, nor are their itneraction often random.
+    - People do not communicate equally with all members of a group, nor is their interaction often random.
 
 
 ]
@@ -732,9 +733,9 @@
         ),
           title: [View 2],
         [
-          There are unbridgeable gaps between various groups and that therefore,
+          There are unbridgeable gaps between various groups and that, therefore,
           #highlight[given any two people in the world, they will never link up]
-          becasue people have circles of acuaintances which do not necessarily
+          because people have circles of acquaintances which do not necessarily
           intersect.
         ]
       )
@@ -758,17 +759,17 @@
       #v(10%)
       - The median of intermediate persons was 5.
 
-      - Participants were three times more likely to send the package to a person of the same sex as to someone of the different sex.
+      - Participants were three times more likely to send the package to a person of the same sex than to someone of a different sex.
       #set align(center)
       #image("png/milgram_table.png", width: 80%)
     ]
   )
 ]
 
-#slide(title: [Could be a small world after all?])[
+#slide(title: [Could it be a small world after all?])[
   #v(15%)
   Kleinfeld (2002) rightly pointed out several limitations of Milgram's experiment:
-  + Only small percentage of packages reached the final destination (Kansas 5%; Nebrasks -- 30%).
+  + Only a small percentage of packages reached the final destination (Kansas 5%; Nebraska -- 30%).
 
   + Not a representative sample -- the recruitment process favored sociable individuals.
 
@@ -776,9 +777,9 @@
 ]
 
 #slide(title: [How small is the world, really?])[
-  - Facebook degrees of separtion -- 4.57 (Edunov et al., 2016).
+  - Facebook degrees of separation -- 4.57 (Edunov et al., 2016).
 
-  - Algorithmic vs. topological approach to the small wrold problem (Watts, 2016).
+  - Algorithmic vs. topological approach to the small world problem (Watts, 2016).
 
   #grid(
     columns: (1fr, 1fr),
@@ -802,8 +803,8 @@
         ),
           title: [Topological approach],
         [
-          The small world problem is a property of the network. The degree of
-          separation refers to the underling structure of the network.
+          The small-world problem is a property of the network. The degree of
+          separation refers to the underlying structure of the network.
         ]
       )
     ],
@@ -826,7 +827,7 @@
         ),
           title: [Algorithmic approach],
         [
-          The small world problem is a property of the algorithm. The degree of
+          The small-world problem is a property of the algorithm. The degree of
           separation refers to the ability to find the shortest path between two
           nodes.
         ]
@@ -909,9 +910,9 @@
     rows: (1fr, .49fr),
     row-gutter: 1em,
     [
-      - Information from small circle of freinds is more likely to be redundant that inforamtion acquired from an acquaintance in a distant region of a social network (Granovetter, 1973).
-      - There is a trade-off between the diversity of information acquired through weak briding ties and the volume of inforamtion, or bandwith, acquired through strong, structurally embedded ties (Park et al., 2018).
-      - Tie strength decreases as social ties become less mebedded, i.e., as they connect individuals with fewer network "neigbors" in common (Onnela et al., 2007).
+      - Information from a small circle of friends is more likely to be redundant than information acquired from an acquaintance in a distant region of a social network (Granovetter, 1973).
+      - There is a trade-off between the diversity of information acquired through weak bridging ties and the volume of information, or bandwidth, acquired through strong, structurally embedded ties (Park et al., 2018).
+      - Tie strength decreases as social ties become less embedded, i.e., as they connect individuals with fewer network "neighbors" in common (Onnela et al., 2007).
     ],
     [
       #figure(
@@ -923,7 +924,7 @@
 ]
 
 #focus-slide(background: mainColor)[
-  However, the tendency for social networks to be hihghly clusterd means that long range-ties are rarely observed in netwroks with no more than a ew thousand nodes, such as villages, schools, and workplaces.
+  However, the tendency for social networks to be highly clustered means that long-range ties are rarely observed in networks with no more than a few thousand nodes, such as villages, schools, and workplaces.
 ]
 
 #slide(title: [The strength of long-range ties])[
@@ -963,7 +964,7 @@
       )
     ],
     [
-      Singapore’s Twitter network, in which a tie is composed of one or more reciprocated \@mentions. The wormholes, defined here as ties above range six and above median tie strength make up 0.46% of all ties.
+      Singapore’s Twitter network, in which a tie is composed of one or more reciprocated \@mentions. The wormholes, defined here as ties above range six and above median tie strength, make up 0.46% of all ties.
 
       #showybox(
         frame: (
@@ -985,7 +986,7 @@
         [
           #set par(justify: true)
           #set text(size: 18pt)
-          These high-bandwidth long-range ties as network #highlight[wormholes,] though relatively rare, can provide high-bandwidth shortcuts across vast reaches of network space.
+          These high-bandwidth long-range ties, as network #highlight[wormholes,] though relatively rare, can provide high-bandwidth shortcuts across vast reaches of network space.
         ]
       )
     ]
@@ -997,7 +998,7 @@
     column-gutter: 1em,
     [
       #figure(
-        image("png/conversation_length.png",height: 80%),
+        image("png/conversation_length.png", height: 80%),
         caption: [from Park et al., 2018]
       )
     ],
@@ -1044,14 +1045,34 @@
 
 #slide(title: [Bibliography])[
   #set text(14pt)
-  - Edunov, S., Bhagat, S., Burke, M., Diuk, C., & Filiz, I. O., (2016). #link("https://research.facebook.com/blog/2016/2/three-and-a-half-degrees-of-separation/")[Three and a half degrees of separation]
+  - Abelson, R.P. (1979), Differences Between Belief and Knowledge Systems. Cognitive Science, 3: 355-366.
+  - Allport, G. W. (1935). Attitudes. In C. Murchison (Ed.), A handbook of social psychology (pp. 798–844). Worcester, MA: Clark University Press.
+  - Asch, S. E. (1955). Opinions and Social Pressure. Scientific American, 193(5), 31–35.
+  - Asch, S. E. (1956). Studies of independence and conformity: I. A minority of one against a unanimous majority. Psychological monographs: General and applied, 70(9), 1.
+  - Bandura, A., & Walters, R. H. (1977). Social learning theory (Vol. 1, pp. 141-154). Englewood Cliffs, NJ: Prentice-hall.
+  - Edunov, S., Bhagat, S., Burke, M., Diuk, C., & Filiz, I. O. (2016). #link("https://research.facebook.com/blog/2016/2/three-and-a-half-degrees-of-separation/")[Three and a half degrees of separation]
+  - Fishbein, M., & Ajzen, I. (1974). Attitudes towards objects as predictors of single and multiple behavioral criteria. Psychological review, 81(1), 59.
+  - Friend, R., Rafferty, Y., & Bramel, D. (1990). A puzzling misinterpretation of the Asch "conformity" study. European Journal of Social Psychology, 20(1), 29–44.
   - Granovetter, M. S. (1973). The Strength of Weak Ties. American Journal of Sociology, 78(6), 1360–1380.
+  - Hoffman, M. L. (1981). The development of empathy. Altruism and helping behavior: Social, personality, and developmental perspectives, 41-63.
   - Kleinfeld, J. S. (2002). The small world problem. 39, 61–66.
+  - Krech, D., Crutchfield, R.S., & Ballachey, E. L. (1962). Individual in society. New York: McGraw-Hill.
+  - Latané, B. (1981). The psychology of social impact. American psychologist, 36(4), 343.
+  - Latané, B., & Nowak, A. (1994). Attitudes as catastrophes: From dimensions to categories with increasing involvement. In R. R. Vallacher & A. Nowak (Eds.), Dynamical systems in social psychology (pp. 219–249). Academic Press.
   - Lee, E., Karimi, F., Wagner, C., Jo, H.-H., Strohmaier, M., & Galesic, M. (2019). Homophily and minority-group size explain perception biases in social networks. Nature Human Behaviour, 3(10), 1078–1087.
+  - Lin, H., Czarnek, G., Lewis, B. et al. Persuading voters using human–artificial intelligence dialogues. Nature 648, 394–401 (2025).
+  - Lepper, M. R., & Greene, D. (Eds.). (1978). The hidden costs of reward: New perspectives on the psychology of human motivation. Psychology Press.
+  - Lewin, K. (1947a). Frontiers in group dynamics: Concept, method and reality in social science; social equilibria and social change. Human Relations, 1, 5-41.
+  - Lewenstein, M., Nowak, A., & Latané, B. (1992). Statistical mechanics of social impact. Physical Review A, 45(2), 763.
   - Milgram, S. (1967). The small-world problem. Psychology Today, 1(1), 61–67.
+  - Milgram, S. (1974). The dilemma of obedience. The Phi Delta Kappan, 55(9), 603-606.
+  - Nowak, A., Szamrej, J., & Latané, B. (1990). From private attitude to public opinion: A dynamic theory of social impact. Psychological review, 97(3), 362.
+  - Nowak, A., Lewenstein, M., & Tarkowski, W. (1993). Repeller neural network. Physical Review E, 48(5), 4091-4094.
+  - Nowak, A., & Vallacher, R. R. (1998). Dynamical social psychology (Vol. 647). Guilford Press.
+  - Onnela, J. P., Saramäki, J., Hyvönen, J., Szabó, G., Lazer, D., Kaski, K., ... & Barabási, A. L. (2007). Structure and tie strengths in mobile communication networks. Proceedings of the national academy of sciences, 104(18), 7332-7336.
   - Park, P. S., Blumenstock, J. E., & Macy, M. W. (2018). The strength of long-range ties in population-scale social networks. Science, 362, 1410-1413.
   - Rajkumar, K., Saint-Jacques, G., Bojinov, I., Brynjolfsson, E., & Aral, S. (2022). A causal test of the strength of weak ties. Science, 377(6612), 1304–1310.
-  - Onnela, J. P., Saramäki, J., Hyvönen, J., Szabó, G., Lazer, D., Kaski, K., ... & Barabási, A. L. (2007). Structure and tie strengths in mobile communication networks. Proceedings of the national academy of sciences, 104(18), 7332-7336.
+  - Vallacher, R. R., & Wegner, D. M. (1987). What do people think they're doing? Action identification and human behavior. Psychological Review, 94(1), 3–15.
   - Watts, D. (2016). #link("https://medium.com/@duncanjwatts/how-small-is-the-world-really-736fa21808ba")[How small is the world, really?]
 
 ]
