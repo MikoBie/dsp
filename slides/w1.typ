@@ -89,7 +89,7 @@
   3. Establish your niche.
   4. Formulate your research question.
   5. Describe your methodology.
-  6. How you will analyze your data.
+  6. Analytical strategy.
   7. Discuss potential implications and limitations.
 ]
 
@@ -97,12 +97,17 @@
   #grid(
     columns: (1fr, 1.25fr),
     column-gutter: 1em,
+    align: (left, center),
     [
       #v(30%)
       Provide the description of the main idea behind your research that wuold be understandable for your grandparents.
     ],
     [
-      #image("png/lay-person.png")
+      #v(30%)
+      #figure(
+        image("png/lay-person.png"),
+        caption: [from Nowak et al., 2023]
+      )
     ]
   )
 ]
@@ -111,25 +116,173 @@
   #grid(
     columns: (1fr, 1.25fr),
     column-gutter: 1em,
+    align: (left, center),
     [
       #v(30%)
       Explain how your research relates to existing theories and findings.
     ],
     [
-      #image("png/lay-person.png")
+      #v(15%)
+      #figure(
+        image("png/literature.png"),
+        caption: [from Biesaga and Nowak, 2024]
+      )
     ]
   )
 ]
 
-#slide(title: [The Structure of the Written Report])[
-  1. Lay person explanation -- Provide the description of the main idea behind your research that wuold be understandable for your grandparents.
-  2. Put the phenomenon into scientific context -- Explain how your research relates to existing theories and findings.
-  3. Establish your niche -- Define why your research is important and how it fills a gap in the existing literature.
-  4. Formulate your research question -- State what specific question your research aims to answer (may be in the form of a hypothesis).
-  5. Describe your methodology -- Explain how you plan to conduct your research, including the design, participants, materials, and procedures.
-  6. How you will analyze your data -- Describe how you plan to analyze the data you collect.
-  7. Discuss potential implications and limitations -- What your findings might mean for the field, society, or future research, and what limitations of your approach are.
+#slide(title: [Establish Your Niche])[
+  #grid(
+    columns: (1fr, 1.25fr),
+    column-gutter: 1em,
+    align: (left, center),
+    [
+      #v(30%)
+      Define why your research is important and how it fills a gap in the existing literature.
+    ],
+    [
+      #v(20%)
+      #figure(
+        image("png/niche.png"),
+        caption: [from Biesaga et al., 2021]
+      )
+    ]
+  )
+]
 
+#slide(title: [Formulate Your Research Question])[
+  #grid(
+    columns: (1fr, 1.25fr),
+    column-gutter: 1em,
+    align: (left, center),
+    [
+      #v(30%)
+      State what specific question your research aims to answer (may be in the form of a hypothesis).
+    ],
+    [
+      #figure(
+        image("png/research-questions.png", height: 80%),
+        caption: [from Biesaga et al., 2023]
+      )
+    ]
+  )
+]
+
+#slide(title: [Describe Your Methodology])[
+  #grid(
+    columns: (1fr, 1.25fr),
+    column-gutter: 1em,
+    align: (left, center),
+    [
+      #v(30%)
+      Explain how you plan to conduct your research, including the design, participants, materials, and procedures.
+    ],
+    [ 
+      #v(10%)
+      #figure(
+        image("png/methodology.png"),
+        caption: [from Boros et al., 2025]
+      )
+    ]
+  )
+]
+
+#slide(title: [Analytical Strategy])[
+  #grid(
+    columns: (1fr, 1.25fr),
+    column-gutter: 1em,
+    align: (left, center),
+    [
+      #v(30%)
+      Describe how you plan to analyze the data you collect.
+    ],
+    [
+      #v(20%)
+      #figure(
+        image("png/analytical-strategy.png"),
+        caption: [from Nowak et al., 2023]
+      )
+    ]
+  )
+]
+
+#slide(title: [Discuss Potential Implications and Limitations])[
+  #grid(
+    columns: (1fr, 1.25fr),
+    column-gutter: 1em,
+    align: (left, center),
+    [
+      #v(30%)
+      Discuss what your findings might mean for the field, society, or future research, and what limitations of your approach are.
+    ],
+    [
+      #v(25%)
+      #figure(
+        image("png/implications.png"),
+        caption: [from Przyłuska & Biesaga, 2026]
+      )
+    ]
+  )
+]
+
+#slide(title: [Formal requirements])[
+  #v(10%)
+  - The deadline for the submission of the written report in Google Classroom is on #highlight[13.01.2027 at 11.59.59.]
+
+  - The report should not be shorter than 3 pages and not longer than 5 (single interline, font size: 12).
+
+  - Specify who was responsible for each part of the report.
+
+  - If you use Artificial Ingelligence derived content, specify which parts of the report were generated with its assistance.
+
+  - The report must include at least one scientific reference.
+
+]
+
+#focus-slide(background: mainColor)[
+  Last but not least, the report must look aesthetically. Please, spend some
+  time on formatting and checking spelling and grammar.
+]
+
+#slide(title: [Additional Resources])[
+  #figure(
+    image("png/cars.png", height: 85%),
+    caption: [#link("https://libguides.usc.edu/writingguide/purpose")[Organizing Your Social Sciences Research Paper]]
+  )
+]
+
+#slide(title: [Presentations])[
+  #v(10%)
+  - #highlight[20 minutes is less than you think,] make up-to-20 slides at most.
+
+  - Begin explaining the structure of the presentation.
+
+  - Use as many picture/schemes as possible.
+
+  - Don't use fancy transitions unless there is a good reason for that.
+
+  - Use colors wisely.
+
+  - Don't put too much bibliography on the slides; keep it concise.
+
+  - Rehearse your presentation before you give it.
+]
+
+#slide(title: [Workflow])[
+
+  #v(25%)
+  1. Introduction
+
+  2. Virtual Reality Experiments
+
+  3. Computer simulations
+
+  #v(15%)
+  #context[
+    #set align(center)
+    #set text(red)
+    On 9th of December group work on the project during our class.
+  ]
 ]
 
 #slide(title: [Non-linearity])[
@@ -139,7 +292,25 @@
     column-gutter: 1em,
     [
       #v(20%)
-      1. Think of an example of two psychological variables that have a non-linear relationship.
+      1. Look for an example of two psychological variables that have a non-linear relationship.
+      
+      //2. Think of an example of two psychological variables that have a linear relationship.
+    ],
+    [
+      #v(10%)
+      #image("png/age-height.png")
+    ]
+  )
+]
+
+#slide(title: [Non-linearity])[
+
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
+    [
+      #v(20%)
+      1. Look for an example of two psychological variables that have a non-linear relationship.
       
       2. Think of an example of two psychological variables that have a linear relationship.
     ],
@@ -148,4 +319,151 @@
       #image("png/age-height.png")
     ]
   )
+]
+
+#slide(title: [Exercise])[
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
+    [
+      #v(25%)
+      1. Split into two groups.
+      2. Imagine you are stranded on a desert island.
+      3. Without discussing with others, write down up to 3 items you would choose.
+    ],
+    [
+      #set text(16pt)
+      #set par(justify: false)
+      #grid(
+        rows: (1fr, 1fr, 1fr),
+        [
+          #grid(
+            columns: (1fr, 1fr, 1fr),
+            [
+              #figure(
+                image("png/bucket.png", height: 2.5cm),
+                caption: "Bucket"
+              )
+            ],
+            [
+              #figure(
+                image("png/flashlight.png", height: 2.5cm),
+                caption: "Flashlight"
+              )
+            ],
+            [
+              #figure(
+                image("png/camping-tent.png", height: 2.5cm),
+                caption: "Tent"
+              )
+            ]
+          )
+        ],
+        [
+          #grid(
+            columns: (1fr, 1fr, 1fr),
+            [
+              #figure(
+                image("png/hammer.png", height: 2.5cm),
+                caption: "Hammer"
+              )
+            ],
+            [
+              #figure(
+                image("png/matches.png", height: 2.5cm),
+                caption: "Matches"
+              )
+            ],
+            [
+              #figure(
+                image("png/rope.png", height: 2.5cm),
+                caption: "Rope"
+              )
+            ]
+          )
+        ],
+        [
+          #grid(
+            columns: (1fr, 1fr, 1fr),
+            [
+              #figure(
+                image("png/sesame.png", height: 2.5cm),
+                caption: "Seeds"
+              )
+            ],
+            [
+              #figure(
+                image("png/swiss-army-knife.png", height: 2.5cm),
+                caption: "Swiss army knife"
+              )
+            ],
+            [
+              #figure(
+                image("png/fishing-net.png", height: 2.5cm),
+                caption: "Fishing net"
+              )
+            ]
+          )
+        ]
+      )
+
+    ]
+  )
+]
+
+#slide(title: [Exercise])[
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
+    [
+      #v(10%)
+      1. Discuss with your group the items you chose.
+      2. Decide on how would you use the items for survival.
+      3. Prepare a short presentation for the other group:
+        - the items you have;
+        - how you would use them;
+        - who would do what.
+    ],
+    [
+      #figure(
+        image("png/desert_island.png", height: 100%),
+        caption: []
+      )
+
+    ]
+  )
+]
+
+#focus-slide(background: mainColor)[
+  #set align(center)
+
+  How did you split tasks between one another?
+
+]
+#focus-slide(background: mainColor)[
+  #set align(center)
+
+  What were all the initial factors that you thought of once were put in this new situation?
+
+]
+
+#focus-slide(background: mainColor)[
+  #set align(center)
+
+  How did the roles in your group emerge?
+
+]
+
+#focus-slide(background: mainColor)[
+  #set align(center)
+
+  How did the group come to its final decision? 
+
+]
+
+#focus-slide(background: mainColor)[
+  #set align(center)
+
+  Was there a natural leader or did norms emerge without explicit negotation?
+
 ]
