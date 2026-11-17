@@ -767,7 +767,7 @@
 ]
 
 #slide(title: [Could it be a small world after all?])[
-  #v(15%)
+  #v(10%)
   Kleinfeld (2002) rightly pointed out several limitations of Milgram's experiment:
   + Only a small percentage of packages reached the final destination (Kansas 5%; Nebraska -- 30%).
 
@@ -833,6 +833,76 @@
         ]
       )
     ]
+  )
+]
+
+#slide(title: [Exercise])[
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
+    [
+      #v(15%)
+      1. Scan the code and explore the website.
+
+      //2. What else can be represented as nodes and edges in a network?
+    ],
+    [
+      #image("png/bacon.png")
+    ]
+  )
+]
+
+#slide(title: [Exercise])[
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
+    [
+      #v(15%)
+      1. Scan the code and explore the website.
+
+      #v(10%)
+      2. What else can be represented as nodes and edges in a network?
+    ],
+    [
+      #image("png/bacon.png")
+    ]
+  )
+]
+
+#slide(title: [Erdős Number])[
+  #show table.cell.where(y: 0): it => {
+    set text(white, weight: "black")
+    it
+  }
+  #grid(
+    columns: (3fr, 1fr),
+    column-gutter: 1em,
+    [
+      The Erdős number describes the "collaborative distance" between a person and mathematician Paul Erdős, based on co-authorship of academic papers.
+    ],
+    [
+      #image("png/erdos.jpeg")
+    ]
+  )
+  #table(
+    columns: (2fr, 1fr, 1fr, 1fr, 1fr, 1fr, 1fr),
+    align: (x,y) =>
+      if y == 0 {center + horizon}
+      else if x == 0 {left + horizon}
+      else {center + horizon}, 
+    inset: (x: .4em, y: .5em),
+    fill: (x, y) => 
+      if y > 0 and calc.rem-euclid(y, 2) == 0 {blue.lighten(50%)}
+      else if y == 0 {mainColor}
+      else {white},
+    column-gutter: (.1em, 0em, 0em, 0em),
+    row-gutter: (.1em, 0em, 0em, 0em),
+    table.header([Prize],[Total],[%],[Min],[Max],[Average],[Median]),
+    [Fields Medal], [56], [100.0%], [2], [6], [3.36], [3],
+    [Nobel Economics], [76], [61.84%], [2], [8], [4.11], [4],
+    [Nobel Chemistry], [172], [24.42%], [3], [10], [5.48], [5],
+    [Nobel Medicine], [210], [27.62%], [3], [12], [5.50], [5],
+    [Nobel Physics], [200], [79.50%], [2], [12], [5.63], [5],
   )
 ]
 

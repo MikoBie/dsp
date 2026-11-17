@@ -71,9 +71,9 @@
   - The group project will consist of two parts:
     - written report;
 
-    - 15-20 minutes presentation and 10 minutes Q&A session.
+    - 15- 20-minute presentation and 10-minute Q&A session.
 
-  - The presentations will be held on 16th of December.
+  - #highlight[The presentations will be held on 16th of December.]
 
 ]
 
@@ -84,7 +84,7 @@
 
 #slide(title: [The Structure of the Written Report])[
   #v(15%)
-  1. Lay person explanation.
+  1. Layperson explanation.
   2. Put the phenomenon into scientific context.
   3. Establish your niche.
   4. Formulate your research question.
@@ -100,7 +100,7 @@
     align: (left, center),
     [
       #v(30%)
-      Provide the description of the main idea behind your research that wuold be understandable for your grandparents.
+      Provide the description of the main idea behind your research that would be understandable for your grandparents.
     ],
     [
       #v(30%)
@@ -229,18 +229,18 @@
   #v(10%)
   - The deadline for the submission of the written report in Google Classroom is on #highlight[13.01.2027 at 11.59.59.]
 
-  - The report should not be shorter than 3 pages and not longer than 5 (single interline, font size: 12).
+  - The report should not be shorter than 3 pages and not longer than 5 (single-line spacing, font size: 12).
 
   - Specify who was responsible for each part of the report.
 
-  - If you use Artificial Ingelligence derived content, specify which parts of the report were generated with its assistance.
+  - If you use Artificial Intelligence-derived content, specify which parts of the report were generated with its assistance.
 
   - The report must include at least one scientific reference.
 
 ]
 
 #focus-slide(background: mainColor)[
-  Last but not least, the report must look aesthetically. Please, spend some
+  Last but not least, the report must look aesthetically pleasing. Please, spend some
   time on formatting and checking spelling and grammar.
 ]
 
@@ -285,6 +285,8 @@
   ]
 ]
 
+#new-section-slide()[Workshops]
+
 #slide(title: [Non-linearity])[
 
   #grid(
@@ -312,13 +314,57 @@
       #v(20%)
       1. Look for an example of two psychological variables that have a non-linear relationship.
       
-      2. Think of an example of two psychological variables that have a linear relationship.
+      2. Look for an example of two psychological variables that have a linear relationship.
     ],
     [
       #v(10%)
       #image("png/age-height.png")
     ]
   )
+]
+
+#slide(title: [Exercise])[
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
+    align: (left, center),
+    [
+      #v(15%)
+      1. Take a piece of paper and write down as many uses of a brick as possible.
+
+      //2. Compare your lists with your partner.
+
+      //3. Discuss any new ideas that emerged from the comparison.
+    ],
+    [
+      #image("png/brick.jpg")
+    ]
+  )
+]
+
+#slide(title: [Exercise])[
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
+    align: (left, center),
+    [
+      #v(15%)
+      1. Take a piece of paper and write down as many uses of a brick as possible.
+
+      2. Pair up and compare your lists with your partner.
+
+      3. Discuss any new ideas that emerged from the comparison.
+    ],
+    [
+      #image("png/brick.jpg")
+    ]
+  )
+]
+
+#focus-slide(background: mainColor)[
+  #set align(center)
+
+  When did you come up with new idea(s)?
 ]
 
 #slide(title: [Exercise])[
@@ -418,7 +464,7 @@
     [
       #v(10%)
       1. Discuss with your group the items you chose.
-      2. Decide on how would you use the items for survival.
+      2. Decide how you would use the items for survival.
       3. Prepare a short presentation for the other group:
         - the items you have;
         - how you would use them;
@@ -443,7 +489,7 @@
 #focus-slide(background: mainColor)[
   #set align(center)
 
-  What were all the initial factors that you thought of once were put in this new situation?
+  What were all the initial factors that you thought of once you were put in this new situation?
 
 ]
 
@@ -464,6 +510,84 @@
 #focus-slide(background: mainColor)[
   #set align(center)
 
-  Was there a natural leader or did norms emerge without explicit negotation?
+  Was there a natural leader, or did norms emerge without explicit negotiation?
 
+]
+
+#slide(title: [What types of attractors can you find in those
+scenarios?])[
+  #v(25%)
+  #showybox(
+    [
+    A team of co-workers is tasked with deciding which new project to pursue.
+    Initially, there are several conflicting opinions, but after several rounds
+    of discussion, the team converges on a single decision that satisfies
+    everyone. From then on, every time a new project is suggested, the team
+    quickly agrees on the same approach without much debate.
+    ]
+  )
+]
+
+#slide(title: [What types of attractors can you find in those
+scenarios?])[
+  #v(25%)
+  #showybox(
+    [
+      Imagine a person who experiences regular mood swings throughout the week.
+      Their emotional state fluctuates between feeling very positive (happy) and
+      feeling low (sad), but this cycle is predictable and repeats every few
+      days. Despite external events, the person’s emotions always return to this
+      cyclical pattern.
+    ]
+  )
+]
+
+#slide(title: [What types of attractors can you find in those
+scenarios?])[
+  #v(25%)
+  #showybox(
+    [
+      In a small community, rumors tend to spread in a chaotic and unpredictable
+      way. When a new rumor starts, it can either gain a lot of attention
+      quickly or fizzle out.  Sometimes, the rumor spreads to a small group and
+      stops, while other times it unexpectedly goes viral. The path of rumor
+      spreading is highly sensitive to who hears it first and how they react,
+      making it impossible to predict exactly how the rumor will evolve.
+    ]
+  )
+]
+
+#slide(title: [What types of attractors can you find in those
+scenarios?])[
+  #v(25%)
+  #showybox(
+    [
+      A group of individuals frequently discusses political issues. When a new
+      issue arises, their opinions fluctuate wildly based on recent news and
+      discussions. Eventually, the group settles into one of two stable
+      viewpoints. This shift happens consistently—whenever a new issue is
+      introduced, the group members polarize into one of the two viewpoints.
+    ]
+  )
+]
+
+#slide(title: [What types of attractors can you find in those
+scenarios?])[
+  #v(25%)
+  #showybox(
+    [
+      Social trends often experience cycles of popularity and decline. A fashion
+      trend, for example, becomes popular, loses its appeal, and eventually
+      comes back in style after a few years. This cycle repeats itself over
+      time, with external factors (e.g., media influence) occasionally
+      disrupting the cycle but not eliminating it.
+    ]
+  )
+]
+
+#focus-slide(background: mainColor)[
+  #set quote(block: true)
+
+  #quote(attribution: "Nowak & Lewenstein, 1994", quotes: true)[We may, however, make use of the theory of dynamical systems in a #highlight[qualitative way without evoking any specific dynamical equations.] We can just look for similarities between different properties of dynamical systems and the behavior of people in social contexts.]
+  
 ]
