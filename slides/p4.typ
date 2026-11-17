@@ -663,11 +663,9 @@
   #grid(
     columns: (1fr, 1fr),
     column-gutter: 1em,
+    align: (center, left),
     [
-      #figure(
-        image("png/network.png", height: 80%),
-        caption: [from #link("https://interactioninstitute.org/network-analysis-for-change-collaborations-clusters-champions-and-coach-weavers/")[Ogden, 2020]]
-      )
+      #image("png/facebook_friends_network.png", height: 100%)
     ],
     [
       #highlight[Node:] An individual or entity within the network.
@@ -681,7 +679,33 @@
       #highlight[Clustering coefficient:] A measure of the degree to which nodes in a network tend to cluster together.
     ]
   )
+]
 
+#slide(title: [Networks])[
+  #set par(justify: false)
+  #grid(
+    columns: (1fr, 1fr, 1fr),
+    column-gutter: 1em,
+    align: center,
+    [
+      #figure(
+        image("png/facebook_friends_network.png", height: 70%),
+        caption: [Colors represent clusters],
+      )
+    ],
+    [
+      #figure(
+        image("png/facebook_friends_network_languages.png", height: 70%),
+        caption: [Colors represent languages spoken],
+      )
+    ],
+    [
+      #figure(
+        image("png/facebook_friends_networks_sex.png", height: 70%),
+        caption: [Colors represent sex],
+      )
+    ]
+  )
 ]
 
 #slide(title: [The small world problem])[
