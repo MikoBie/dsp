@@ -77,7 +77,7 @@ W_stable, H_stable = simulate_gottman_model(
 # 2. Divorcing Couple Parameters (Negative uninfluenced baselines, deep negative thresholds)
 W_divorce, H_divorce = simulate_gottman_model(
     a=-1.3,
-    b=-1.4,
+    b=-1.3,
     r1=0.4,
     r2=0.3,
     thresh_neg_w=-7.7,
