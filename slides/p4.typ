@@ -980,7 +980,7 @@
 ]
 
 #focus-slide(background: mainColor)[
-  The experiment involved around #highlight[20 million] LinkedIn users, who over the five years ended up creating about #highlight[2 billion new connections] on the site, recorded over #highlight[70 million job applications], and wound up accepting #highlight[600,000 new jobs] identified through the site.
+  The experiment involved around #highlight[20 million] LinkedIn users, who over the five years ended up creating about #highlight[2 billion new connections] on the site, recorded over #highlight[70 million job applications,] and wound up accepting #highlight[600,000 new jobs] identified through the site.
 ]
 
 #slide(title: [The power of weak ties])[
@@ -1024,7 +1024,7 @@
 #slide(title: [The strength of long-range ties])[
   #v(10%)
   Data collected from 11 population-scale communication networks from culturally and economically diverse populations spanning four continents:
-  - three independent nationwide #highlight[phone networks] (in Afghanistan, Rwanda, and a large European country)
+  - three independent nationwide #highlight[phone networks] (in Afghanistan, Rwanda, and a large European country;)
 
   - #highlight[6 million Twitter users] in eight countries with relatively high Twitter penetration (United States, United Kingdom, France, Netherlands, Japan, South Korea, Singapore, and Turkey).
 ]
