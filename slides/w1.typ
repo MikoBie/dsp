@@ -362,9 +362,10 @@
 ]
 
 #focus-slide(background: mainColor)[
-  #set align(center)
 
-  When did you come up with new idea(s)?
+  + Is your final list a simple sum of the individual lists?
+  
+  + How did the pairing influence the outcome?
 ]
 
 #slide(title: [Exercise])[
