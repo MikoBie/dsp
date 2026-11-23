@@ -59,7 +59,7 @@
   authors: [Mikołaj Biesaga],
   title: [Dynamical Social Psychology],
   subtitle: [Workshops],
-  date: [24 November 2026],//datetime.today().display("[day] [month repr:long] [year]"),
+  date: [23 November 2026],//datetime.today().display("[day] [month repr:long] [year]"),
   funding: [#link("mailto:mbiesaga@swps.edu.pl")[mbiesaga\@swps.edu.pl]],
 )
 
@@ -225,6 +225,6 @@
 #slide(title: [Tragedy of the Commons])[
   #figure(
     image("png/tragedy_of_commons.png", height: 80%),
-    caption: [#link("https://youtu.be/KZDjPnzoge0")[Tragedy of the Commons Video]]
+    caption: [#link("https://youtu.be/CxC161GvMPc?si=iQ65EQ81DVErIXvC")[Tragedy of the Commons Video]]
   )
 ]
