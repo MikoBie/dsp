@@ -63,21 +63,23 @@
   funding: [#link("mailto:mbiesaga@swps.edu.pl")[mbiesaga\@swps.edu.pl]],
 )
 
-#slide(title: [Exercise])[
+#slide(title: [Fishing game])[
   #grid(
     columns: (1fr, 1fr),
     column-gutter: 1em,
+    align: (left, center),
     [
+      #v(10%)
       + Everyone takes two skewer sticks (be careful with the sharp ends).
 
-      + Use the scotch tape to create a sticky net like in the picture.
+      + Use the scotch tape to create a net like in the picture.
 
       + Group in teams of four.
 
       + Every group should take one plate, four napkins, and a bag of M&Ms.
     ],
     [
-
+      #image("png/real_fishing_net.jpg")
     ]
   )
 ]
@@ -88,6 +90,7 @@
     column-gutter: 1em,
     align: (left, center),
     [
+      #v(10%)
       1. Put the plate in front of you so everyone has access to it.
 
       2. Put exactly 16 M&Ms on the plate.
@@ -109,7 +112,7 @@
 
   3. Every fish that is neither in your boat nor in the pond is lost.
 
-  4. If your fishing net breaks you need to repair it but the game does not stop for you.
+  4. If your fishing net breaks, you need to repair it, but the game does not stop for you.
 ]
 
 #focus-slide(background: mainColor)[
@@ -133,7 +136,7 @@
 
       - After each round, the pond will be replenished with new fish.
       
-      - For every pair left in the pond a new fish will be added.
+      - For every pair left in the pond, a new fish will be added.
 
       - You play until no more fish can be added to the pond.
     ],
@@ -155,7 +158,7 @@
 
       - After each round, the pond will be replenished with new fish.
       
-      - For every color pair of fish left in the pond a new fish of the same color will be added.
+      - For every color pair of fish left in the pond, a new fish of the same color will be added.
 
       - You play until no more fish can be added to the pond.
     ],
@@ -163,7 +166,8 @@
       #let green_mms = image("png/green_mms.png")
       #let red_mms = image("png/red_mms.png")
       #let brown_mms = image("png/brown_mms.png")
-      #let yellow_mms = image("png/yellow_mms.png")
+      #let orange_mms = image("png/orange_mms.png")
+      #let blue_mms = image("png/blue_mms.png")
       #cetz.canvas({
         import cetz.draw: *
 
@@ -173,23 +177,29 @@
         content((6,0), [=])
         content((8,0), [#box(width: 2cm)[#green_mms]])
 
-        content((0,3), [#box(width: 2cm)[#red_mms]])
-        content((2,3), [+])
-        content((4,3), [#box(width: 2cm)[#red_mms]])
-        content((6,3), [=])
-        content((8,3), [#box(width: 2cm)[#red_mms]])
+        content((0,2.5), [#box(width: 2cm)[#red_mms]])
+        content((2,2.5), [+])
+        content((4,2.5), [#box(width: 2cm)[#red_mms]])
+        content((6,2.5), [=])
+        content((8,2.5), [#box(width: 2cm)[#red_mms]])
 
-        content((0,6), [#box(width: 2cm)[#yellow_mms]])
-        content((2,6), [+])
-        content((4,6), [#box(width: 2cm)[#yellow_mms]])
-        content((6,6), [=])
-        content((8,6), [#box(width: 2cm)[#yellow_mms]])
+        content((0,5), [#box(width: 2cm)[#orange_mms]])
+        content((2,5), [+])
+        content((4,5), [#box(width: 2cm)[#orange_mms]])
+        content((6,5), [=])
+        content((8,5), [#box(width: 2cm)[#orange_mms]])
 
-        content((0,9), [#box(width: 2cm)[#brown_mms]])
-        content((2,9), [+])
-        content((4,9), [#box(width: 2cm)[#brown_mms]])
-        content((6,9), [=])
-        content((8,9), [#box(width: 2cm)[#brown_mms]])
+        content((0,7.5), [#box(width: 2cm)[#brown_mms]])
+        content((2,7.5), [+])
+        content((4,7.5), [#box(width: 2cm)[#brown_mms]])
+        content((6,7.5), [=])
+        content((8,7.5), [#box(width: 2cm)[#brown_mms]])
+
+        content((0,10), [#box(width: 2cm)[#blue_mms]])
+        content((2,10), [+])
+        content((4,10), [#box(width: 2cm)[#blue_mms]])
+        content((6,10), [=])
+        content((8,10), [#box(width: 2cm)[#blue_mms]])
 
       })
     ]
@@ -202,17 +212,14 @@
 ]
 
 #slide(title: [Fishing game])[
-  1. How many rounds did you play?
+  #v(15%)
+  1. How many rounds did you play? Did you manage to empty the bag of M&Ms?
 
   2. What was your strategy during the game? Did it change between the games?
 
   3. Did you make any rules in the second game? What kind of rules did you make?
 
-  4. Did everyone obeyed the rules?
-
-  5. What rules should be made to ensure fair play?
-
-  6. How would you enforce these rules?
+  4. Did everyone obey the rules?
 ]
 
 #slide(title: [Tragedy of the Commons])[
