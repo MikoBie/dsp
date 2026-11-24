@@ -290,7 +290,7 @@
 #slide(title: [Ostrom's Principles Summary])[
   + Clearly Defined Boundaries
 
-  + Congruence between appropriation and provision rules and local conditions
+  + Congruence Between Rules and Local Conditions
 
   + Collective-Choice Arrangements
 
@@ -329,8 +329,10 @@
     column-gutter: 1em,
     align: (left, center),
     [
+      #v(5%)
       Appropriation rules restricting time, place, technology, and/or quantity of resource units are related to local conditions and to provision rules requiring labor, material, and/or money.
-        - Appropriation Rules;.
+        - Appropriation Rules;
+
         - Provision Rules.
     ],
     [
@@ -391,40 +393,339 @@
 ]
 
 #slide(title: [Conflict-Resolution Mechanisms])[
-  Rapid, low-cost, local arenas exist for resolving conflicts among users or with officials.
-]
-
-#slide(title: [Minimal Recognition of Rights])[
-  The rights of local users to make their own rules are recognized by the government.
-]
-
-#slide(title: [Nested Enterprises])[
-  When a common-pool resource is closely connected to a larger social-ecological system, governance activities are organized in multiple nested layers.
-]
-
-#slide(title: [Another VR results])[
-
-]
-
-#slide(title: [Regulatory Social Influence Study])[
-
-]
-
-#slide(title: [Exercise])[
   #grid(
     columns: (1fr, 1fr),
     column-gutter: 1em,
-    align: (left, left),
+    align: (left, center),
+    [
+      #v(35%)
+      Rapid, low-cost, local arenas exist for resolving conflicts among users or with officials.
+    ],
+    [
+      #image("png/conflict_resolution.jpg", width: 60%)
+    ]
+  )
+]
+
+#slide(title: [Minimal Recognition of Rights])[
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
+    align: (left, center),
+    [
+      #v(35%)
+      The rights of local users to make their own rules are recognized by the government.
+    ],
+    [
+      #figure(
+        image("png/humna_rights.jpg"),
+        caption: [from World Human Rights Protection Commission]
+      )
+    ]
+  )
+]
+
+#slide(title: [Nested Enterprises])[
+  #v(15%)
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
+    align: (left, center),
+    [
+      #v(10%)
+      When a Common-Pool Resource is closely connected to a larger social-ecological system, governance activities are organized in multiple nested layers.
+    ],
+    [
+      #image("png/layers.png")
+    ]
+  )
+]
+
+#slide(title: [Montreal Protocol])[
+  #grid(
+    columns: (1.5fr, 1fr),
+    column-gutter: 1em,
+    align: (left, center),
+    [
+      - Universally ratified by the United Nations in 1987;
+      - Aims to protect the ozone layer by phasing out ozone-depleting substances.
+      #showybox(
+        frame: (
+          border-color: blue.darken(50%),
+          title-color: blue.lighten(60%),
+          body-color: blue.lighten(70%),
+        ),
+        [
+          The terms of the Montreal Protocol establish control measures, timelines, assessment and review, data reporting, methods of dealing with non-compliance, and measures to assist developing countries with compliance.
+        ]
+      )
+    ],
+    [
+      #v(10%)
+      #image("png/montreal.jpg")
+    ]
+  )
+]
+
+#slide(title: [Motion synchrony in VR])[
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
+    align: (left, center),
+    [
+      - Mimicking partners behavior increases the chances of establishing rapport (Miles, Nind, & Macrae, 2009)
+      - People tend to synchronize their body movements with their speech (McNeill & Duncan, 2000)
+      - Change of heads’ movements patterns
+      - Two experimental conditions:
+        - Cooperation condition 
+        - Competitive condition
+      
+    ],
+    [
+      #grid(
+        rows: (1fr, 1fr),
+        row-gutter: 1em,
+        [
+          #image("png/hats.png")
+        ],
+        [
+          #image("png/hats_people.png")
+        ]
+      )
+    ]
+  )
+]
+
+#focus-slide(background: mainColor)[
+  The experiment aimed to investigate motion synchrony in virtual reality within basic modes of social cognition: cooperation and competition. 
+]
+
+#slide(title: [Motion Synchrony in VR])[
+  #grid(
+    rows: (1fr, 1fr),
+    row-gutter: 1em,
+    [
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
+    align: (center, center),
+    [
+      #showybox(
+        frame: (
+          border-color: blue.darken(50%),
+          title-color: blue.lighten(60%),
+          body-color: blue.lighten(70%),
+        ),
+        title-style: (
+          color: black,
+          weight: "bold",
+          align: center,
+        ),
+        body-style: (
+          color: black,
+          align: left
+        ),
+        title: [Cooperation Condition],
+        [
+          Participants are asked to discuss the items from their lists and pick collectively the ones on which they both agree as useful.
+
+        ]
+      )
+    ],
+    [
+      #showybox(
+        frame: (
+          border-color: red.darken(50%),
+          title-color: red.lighten(60%),
+          body-color: red.lighten(70%),
+        ),
+        title-style: (
+          color: black,
+          weight: "bold",
+          align: center,
+        ),
+        body-style: (
+          color: black,
+          align: left
+        ),
+        title: [Competition Condition],
+        [
+          Participants are asked to discuss the items from their list and persuade the partner to only take items from their own list.
+        ]
+      )
+    ]
+  )
+],
+[
+  #grid(
+    columns: (1fr, 1fr, 1fr),
+    column-gutter: -10em,
+    align: (center, center, center),
+    [
+      #image("png/tropical_woman.png")
+    ],
+    [
+      #image("png/tropical_island.png")
+    ],
+    [
+      #image("png/tropical_man.png")
+    ]
+  )
+])
+]
+
+#slide(title: [Results])[
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: -20em,
+    [
+      #figure(
+        image("png/head_cooperation.png", height: 85%),
+        caption: [Cooperation]
+      )
+    ],
+    [
+      #figure(
+        image("png/head_competition.png", height: 85%),
+        caption: [Competition]
+      )
+    ]
+  )
+]
+
+#slide(title: [Regulatory Theory of Social Influence])[
+  #grid(
+  columns: (1fr, .5fr),
+  align: (left, right),
+  [
+    - The majority of the studies on social influence focus on the source of the influence (e.g., Cialdini, 1993);
+
+    - RTSI focuses on the target of the influence (Nowak, et al., 2020; Nowak, et al., 2023):
+      - cognitive resources limits lead to delegation of the imformation processing;
+      - interaction between (1) trust towards the source, (2) importance of the issue, (3) coherence of the source, and (4) expertise decides whether to delegate processing of the information.
+  ],
+  [
+    #image("png/target_in_control.jpg")
+  ]
+
+  )
+]
+
+#slide(title: [Hypotheses])[
+  + Importance of the issue regulates the level of seek information.
+    - when the issue is not important (e.g., buying the box of matches), the target is likely to seek for processed informaiton (opinions) while when the issue is important, the target is more likely to process the information themselves.
+  + Trust towards the source affects whether the target delegates processing of the information.
+    - when the target trusts the source (e.g., friends), they are more likely to delegate processing of the information (seek opinions), whereas lack of trust leads to independent processing (facts).
+]
+
+#slide(title: [Study material])[
+  #grid(columns: (1fr,1fr),
+        column-gutter: 1em,
+        [
+          #v(10%)
+          #set align(center)
+          #cetz.canvas({
+            import cetz.draw: *
+            rect((0,0),(12,9), name: "monitor", fill: gray.lighten(40%))
+            rect((.25,.25),(5.5,3.75), name: "opinia", fill: white)
+            rect((6.5,.25),(11.75,3.75), name: "fakty", fill: white)
+            rect((3,5.25),(9,8.75), name: "produkt", fill: white)
+            rect((3,4),(9,5), name: "cena", fill: white)
+            content("opinia", [#smallcaps[opinions]])
+            content("fakty", [#smallcaps[facts]])
+            content("cena", [#smallcaps[price]])
+            content("produkt", [#smallcaps[product]])
+
+          })
+        ],
+        [
+          #v(25%)
+          - #highlight[price] operationalizes #highlight[importance] of the product
+          - 4 products in two price categories
+          - rotating the side displaying facts and opinions
+          - built-in #highlight[eyetracker] tracked fixation duration
+        ]
+  )
+]
+
+#slide(title: [Schemat badawczy])[
+  #v(25%)
+  #set align(center)
+  #cetz.canvas({
+    import cetz.draw: *
+    rect((0,0), (5,2), name: "trust", fill: green.lighten(40%))
+    content("trust", [#smallcaps[Trusted]])
+    rect((0,-4), (5,-2), name: "untrust", fill: red.lighten(40%))
+    content("untrust", [#smallcaps[Unstrusted]])
+    for x in (8,13,18,23) {
+      if x in (8,18) {
+        rect((x,-2),(x+2,0), name: "price", fill: gray.lighten(40%))
+        content("price", box([#set align(center); #text(size: 12pt)[#smallcaps[High \ price]]]))
+      } else {
+        rect((x,-2),(x+2,0), name: "price", fill: yellow.lighten(60%))
+        content("price", box([#set align(center); #text(size: 12pt)[#smallcaps[Low \ price]]]))
+      }
+      content("price.north", [#text(size: 14pt, weight: "black")[15s]], anchor: "south", padding: .2)
+
+    }
+    for x in (10.5, 15.5, 20.5, 25.5){
+      rect((x,-2), (x+2,0), name: "rating")
+      content("rating", [#box(image("png/rating.png"), width: 1.5cm)])
+    }
+    line((5.25,1),(7,1), stroke: (dash: "dashed"))
+    line((5.25,-3),(7,-3), stroke: (dash: "dashed"))
+    line((7,1),(7,-3), stroke: (dash: "dashed"))
+    line((7,-1), (7.75,-1), mark: (end: ">"), stroke: (dash:"dashed"))
+  })
+]
+
+#slide(title: [Results])[
+  #v(5%)
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
+    [
+      #v(15%)
+      - High price products were observed longer for facts than opinions.
+
+      - Facts were observed longer for high price products than for low price products.
+    ],
+    [
+      #image("png/figure_3.png")
+    ]
+  )
+]
+
+#slide(title: [Results])[
+  #v(5%)
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
+    [
+      #image("png/figure_2.png")
+    ],
+    [
+      #v(15%)
+      - In the untrusted condition, facts were observed longer than opinions.
+      - Opinions were observed longer in the trusted condition than in the untrusted condition.
+    ]
+  )
+]
+
+#slide(title: [Exercise])[
+  #v(10%)
+  #grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1em,
     [
       - Group in teams of 3 people.
-      - Think about a study that investigates opinions on migration.
-      - Your study needs to use either VR or eye-tracking technology.
+      - Think about a study that uses either VR or eye-tracking technology.
       - What would be your research question?
       - What would you measure in your study?
       - How would you analyze the data collected?
     ],
     [
-      // Right column content
+      #image("png/vr_headset.jpg")
     ]
   )
 ]
