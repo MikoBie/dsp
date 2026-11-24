@@ -376,7 +376,7 @@
       #v(25%)
       1. Split into two groups.
       2. Imagine you are stranded on a desert island.
-      3. Without discussing with others, write down up to 3 items you would choose.
+      3. Without discussing with others, write down up to 3 items you would take to the desert island.
     ],
     [
       #set text(16pt)
