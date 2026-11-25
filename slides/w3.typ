@@ -144,7 +144,7 @@
     align: (left, center),
     [
       #v(15%)
-      #highlight[None of us can be excluded from the consumption:] each country is free to use energy resources of its choice, international initiatives are falling short of their initial promises (e.g., Paris Agreement, New Green Deal, or Carbon Neutrality by 2030).
+      #highlight[None of us can be excluded from the consumption:] each country is free to use energy resources of its choice; international initiatives are falling short of their initial promises (e.g., Paris Agreement, New Green Deal, or Carbon Neutrality by 2030).
     ],
     [
       #v(5%)
@@ -169,7 +169,7 @@
 ]
 
 #focus-slide(background: mainColor)[
-  However, climate emergency has delayed effects so first-hand experience required for shift in behavior might not be psychologically available (Myers et al., 2013).
+  However, the climate emergency has delayed effects, so first-hand experience required for a shift in behavior might not be psychologically available (Myers et al., 2013).
 
 ]
 #slide(title: [Climate emergency])[
@@ -181,7 +181,7 @@
       #v(15%)
         - #highlight[Climate change is already visible:] rapid floods, prolonged droughts, or extreme weather conditions (Coumou and Rahmstorf, 2012).
 
-        - #highlight[But not for everyone:] in the temperate climate zones climate change is psychologically distant (Wang et al., 2019).
+        - #highlight[But not for everyone:] in the temperate climate zones, climate change is psychologically distant (Wang et al., 2019).
     ],
     [
       #figure(
@@ -210,13 +210,13 @@
     column-gutter: 1em,
     align: (left, left),
     [
-      - In the VR environment the participants engage in tragedy of the commons-based decision-making game.
+      - In the VR environment, the participants engage in a tragedy-of-the-commons-based decision-making game.
 
       - The game provides real-time audio-visual feedback on collective actions.
 
-      - Two between subjects conditions:
-        - Limited visible effects of the participants actions;
-        - Extensive audio-visible effects of the participants actions;
+      - Two between-subjects conditions:
+        - Limited visible effects of the participants' actions;
+        - Extensive audio-visual effects of the participants' actions;
     ],
     [
       #v(5%)
@@ -233,7 +233,7 @@
     align: (left, left),
     [
       - Players are seated around a central table where a common energy resource is situated;
-      - Participants must collect these energy to earn pointsa;
+      - Participants must collect this energy to earn points;
       - The game is structured into eight 30-second rounds of harvesting, each followed by a 15-second break;
       - During the breaks, players in the experimental condition receive auditory and visual feedback on the state of their environment and their collective strategy.
     ],
@@ -255,10 +255,10 @@
   column-gutter: (.1em, 0em, 0em, 0em),
   row-gutter: (.1em, 0em, 0em, 0em),
   [Fog], [The red fog appears during the break after $E<0.3$],
-  [Sound], [By default the background sound is a pleasant sound of nature. The industrial sound is played instead during the break after $E<0.3$.],
-  [Tree], [The color of the tree changes to red during the break after $E < 0.5$],
-  [Cubes], [By default the color of the energy block during the round is green. If $E < 0.5$ the color changes to orange; if $E < 0.3$ the color changes to red.],
-  [Environment outside], [The color of the environment outside changes to red during the break after $E < 0.5$]
+  [Sound], [By default, the background sound is a pleasant sound of nature. The industrial sound is played instead during the break after $E<0.3$.],
+  [Tree], [The color of the tree changes to red during the break after $E < 0.5$.],
+  [Cubes], [By default, the color of the energy block during the round is green. If $E < 0.5$ the color changes to orange; if $E < 0.3$ the color changes to red.],
+  [Environment outside], [The color of the environment outside changes to red during the break after $E < 0.5$.]
 )
 ]
 
@@ -275,9 +275,11 @@
 #slide(title: [Results -- Qualitative])[
   #quote(attribution: "Interventions Player")[
     Later when I saw that it was uneven...  well, then I started to realize that
-    (...) I should kind of pass with mining the resource and I waved at the
+    (...) I should kind of pass on mining the resource and I waved at the
     other player – Calm down.
   ]
+
+  #v(10%)
   #quote(attribution: "No Interventions Player")[
     I saw that other players started, like, already having their hands on the
     controllers during the break, so that when the round started, they could
@@ -336,6 +338,7 @@
         - Provision Rules.
     ],
     [
+      #image("png/rules.png")
     ]
   )
 ]
@@ -467,18 +470,18 @@
   )
 ]
 
-#slide(title: [Motion synchrony in VR])[
+#slide(title: [Motion Synchrony])[
   #grid(
     columns: (1fr, 1fr),
     column-gutter: 1em,
     align: (left, center),
     [
-      - Mimicking partners behavior increases the chances of establishing rapport (Miles, Nind, & Macrae, 2009)
+      - Mimicking partners' behavior increases the chances of establishing rapport (Miles, Nind, & Macrae, 2009)
       - People tend to synchronize their body movements with their speech (McNeill & Duncan, 2000)
-      - Change of heads’ movements patterns
+      - Change in head movement patterns
       - Two experimental conditions:
         - Cooperation condition 
-        - Competitive condition
+        - Competition condition
       
     ],
     [
@@ -500,11 +503,8 @@
   The experiment aimed to investigate motion synchrony in virtual reality within basic modes of social cognition: cooperation and competition. 
 ]
 
-#slide(title: [Motion Synchrony in VR])[
-  #grid(
-    rows: (1fr, 1fr),
-    row-gutter: 1em,
-    [
+#slide(title: [Motion Synchrony])[
+  #v(20%)
   #grid(
     columns: (1fr, 1fr),
     column-gutter: 1em,
@@ -555,23 +555,6 @@
       )
     ]
   )
-],
-[
-  #grid(
-    columns: (1fr, 1fr, 1fr),
-    column-gutter: -10em,
-    align: (center, center, center),
-    [
-      #image("png/tropical_woman.png")
-    ],
-    [
-      #image("png/tropical_island.png")
-    ],
-    [
-      #image("png/tropical_man.png")
-    ]
-  )
-])
 ]
 
 #slide(title: [Results])[
@@ -593,27 +576,47 @@
   )
 ]
 
+#slide(title: [VR replication])[
+  #v(10%)
+  #grid(
+    columns: (1fr, 1fr, 1fr),
+    column-gutter: 1em,
+    align: (center, center, center),
+    [
+      #image("png/tropical_woman.png")
+    ],
+    [
+      #image("png/tropical_island.png")
+    ],
+    [
+      #image("png/tropical_man.png")
+    ]
+  )
+]
+
 #slide(title: [Regulatory Theory of Social Influence])[
   #grid(
   columns: (1fr, .5fr),
   align: (left, right),
+  column-gutter: 1em,
   [
     - The majority of the studies on social influence focus on the source of the influence (e.g., Cialdini, 1993);
 
     - RTSI focuses on the target of the influence (Nowak, et al., 2020; Nowak, et al., 2023):
-      - cognitive resources limits lead to delegation of the imformation processing;
+      - cognitive resource limits lead to delegation of information processing;
       - interaction between (1) trust towards the source, (2) importance of the issue, (3) coherence of the source, and (4) expertise decides whether to delegate processing of the information.
   ],
   [
-    #image("png/target_in_control.jpg")
+    #v(5%)
+    #image("png/foot-in-the-door.jpeg")
   ]
 
   )
 ]
 
 #slide(title: [Hypotheses])[
-  + Importance of the issue regulates the level of seek information.
-    - when the issue is not important (e.g., buying the box of matches), the target is likely to seek for processed informaiton (opinions) while when the issue is important, the target is more likely to process the information themselves.
+  + The importance of the issue regulates the level of information.
+    - when the issue is not important (e.g., buying a box of matches), the target is likely to seek processed information (opinions), while when the issue is important, the target is more likely to process the information themselves.
   + Trust towards the source affects whether the target delegates processing of the information.
     - when the target trusts the source (e.g., friends), they are more likely to delegate processing of the information (seek opinions), whereas lack of trust leads to independent processing (facts).
 ]
@@ -639,11 +642,11 @@
           })
         ],
         [
-          #v(25%)
-          - #highlight[price] operationalizes #highlight[importance] of the product
-          - 4 products in two price categories
-          - rotating the side displaying facts and opinions
-          - built-in #highlight[eyetracker] tracked fixation duration
+          #v(20%)
+          - #highlight[Importance] was operationalized as a #highlight[price] of the product;
+          - 4 products in two price categories;
+          - Rotating the side displaying facts and opinions;
+          - Built-in #highlight[eyetracker] tracked fixation duration.
         ]
   )
 ]
@@ -686,9 +689,9 @@
     column-gutter: 1em,
     [
       #v(15%)
-      - High price products were observed longer for facts than opinions.
+      - High-price products were observed longer for facts than for opinions.
 
-      - Facts were observed longer for high price products than for low price products.
+      - Facts were observed longer for high-price products than for low-price products.
     ],
     [
       #image("png/figure_3.png")
@@ -728,4 +731,28 @@
       #image("png/vr_headset.jpg")
     ]
   )
+]
+
+#slide(title: [Bibliography])[
+  #set text(14pt)
+  + Boros, A., Talaga, S., Nowak, A., Biesaga, M., Spanlang, B., Bartkowski, W., Ziembowicz, K., Zurera, M. J. P., Lewandowska, W., & Ganza, R. P. (2026). Gamifying Climate Change: How Climate-Oriented Boosts Influence Strategy in a Virtual Reality Common Pool Resource Game. Proceedings of the 59th Hawaii International Conference on System Sciences, 1527–1536.
+
+  + Coumou, D., & Rahmstorf, S. (2012). A decade of weather extremes. Nature climate change, 2(7), 491–496.
+
+  + Myers, T. A., Maibach, E. W., Roser-Renouf, C., Akerlof, K., & Leiserowitz, A. A. (2013). The relationship between personal experience and belief in the reality of global warming. Nature Climate Change, 3(4), 343–347.
+
+  + Nowak, A., Biesaga, M., Ziembowicz, K., Baran, T., & Winkielman, P. (2023). Subjective consistency increases trust. Scientific Reports, 13(1), 5657. 
+
+  + Nowak, A. K., Vallacher, R. R., Rychwalska, A., Roszczyńska-Kurasińska, M., Ziembowicz, K., Biesaga, M., & Kacprzyk-Murawska, M. (2019). Target in Control: Social Influence as Distributed Information Processing. Springer International Publishing.
+
+  + Trope, Y., & Liberman, N. (2010). Construal-level theory of psychological distance. Psychological review, 117(2), 440.
+
+  + Lee, T. M., Markowitz, E. M., Howe, P. D., Ko, C.-Y., & Leiserowitz, A. A. (2015). Predictors of public climate change awareness and risk perception around the world. Nature Climate Change, 5(11), 1014–1020.
+
+  + Lewandowska, W. M., Spanlang, B., Nowak, A., Talaga, S., Zurera, M. J. P., Ganza, R. P., Boros, A., Bartkowski, W., Ziembowicz, K., & Biesaga, M. (2025). Cooperation for environmental sustainability – a common pool resource virtual experience. 2025 IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and Workshops (VRW), 1542–1543.
+
+  + Wang, S., Hurlstone, M. J., Leviston, Z., Walker, I., & Lawrence, C. (2019). Climate change from a distance: An analysis of construal level and psychological distance from climate change. Frontiers in psychology, 10, 230.
+
+
+
 ]
