@@ -289,7 +289,7 @@
 
 ]
 
-#slide(title: [Ostrom's Principles Summary])[
+#slide(title: [Ostrom's Principles])[
   + Clearly Defined Boundaries
 
   + Congruence Between Rules and Local Conditions
@@ -470,6 +470,8 @@
   )
 ]
 
+#new-section-slide()[Motion Synchrony]
+
 #slide(title: [Motion Synchrony])[
   #grid(
     columns: (1fr, 1fr),
@@ -500,7 +502,7 @@
 ]
 
 #focus-slide(background: mainColor)[
-  The experiment aimed to investigate motion synchrony in virtual reality within basic modes of social cognition: cooperation and competition. 
+  The experiment aimed to investigate motion synchrony within basic modes of social cognition: cooperation and competition. 
 ]
 
 #slide(title: [Motion Synchrony])[
@@ -594,13 +596,15 @@
   )
 ]
 
+#new-section-slide()[Eye-tracking]
+
 #slide(title: [Regulatory Theory of Social Influence])[
   #grid(
   columns: (1fr, .5fr),
   align: (left, right),
   column-gutter: 1em,
   [
-    - The majority of the studies on social influence focus on the source of the influence (e.g., Cialdini, 1993);
+    - The majority of the studies on social influence focus on the source of the influence (e.g., Cialdini, 1995);
 
     - RTSI focuses on the target of the influence (Nowak, et al., 2020; Nowak, et al., 2023):
       - cognitive resource limits lead to delegation of information processing;
@@ -735,23 +739,32 @@
 
 #slide(title: [Bibliography])[
   #set text(14pt)
-  + Boros, A., Talaga, S., Nowak, A., Biesaga, M., Spanlang, B., Bartkowski, W., Ziembowicz, K., Zurera, M. J. P., Lewandowska, W., & Ganza, R. P. (2026). Gamifying Climate Change: How Climate-Oriented Boosts Influence Strategy in a Virtual Reality Common Pool Resource Game. Proceedings of the 59th Hawaii International Conference on System Sciences, 1527–1536.
+  - Boros, A., Talaga, S., Nowak, A., Biesaga, M., Spanlang, B., Bartkowski, W., Ziembowicz, K., Zurera, M. J. P., Lewandowska, W., & Ganza, R. P. (2026). Gamifying Climate Change: How Climate-Oriented Boosts Influence Strategy in a Virtual Reality Common Pool Resource Game. Proceedings of the 59th Hawaii International Conference on System Sciences, 1527–1536.
 
-  + Coumou, D., & Rahmstorf, S. (2012). A decade of weather extremes. Nature climate change, 2(7), 491–496.
+  - Cialdini, R. B. (1995). Principles and techniques of social influence. Advanced social psychology, 256, 281.
+  
 
-  + Myers, T. A., Maibach, E. W., Roser-Renouf, C., Akerlof, K., & Leiserowitz, A. A. (2013). The relationship between personal experience and belief in the reality of global warming. Nature Climate Change, 3(4), 343–347.
+  - Coumou, D., & Rahmstorf, S. (2012). A decade of weather extremes. Nature climate change, 2(7), 491–496.
+  
+  - Jackson, R. B., Friedlingstein, P., Andrew, R. M., Canadell, J. G., Le Quéré, C., & Peters, G. P. (2019). Persistent fossil fuel growth threatens the Paris Agreement and planetary health. Environmental Research Letters, 14(12), 121001.
 
-  + Nowak, A., Biesaga, M., Ziembowicz, K., Baran, T., & Winkielman, P. (2023). Subjective consistency increases trust. Scientific Reports, 13(1), 5657. 
+  - Miles, L. K., Nind, L. K., & Macrae, C. N. (2009). The rhythm of rapport: Interpersonal synchrony and social perception. Journal of experimental social psychology, 45(3), 585-589.
 
-  + Nowak, A. K., Vallacher, R. R., Rychwalska, A., Roszczyńska-Kurasińska, M., Ziembowicz, K., Biesaga, M., & Kacprzyk-Murawska, M. (2019). Target in Control: Social Influence as Distributed Information Processing. Springer International Publishing.
+  - McNeill, D., & Duncan, S. D. (2000). Growth points in thinking-for-speaking. Language and gesture, 1987, 141-161.
 
-  + Trope, Y., & Liberman, N. (2010). Construal-level theory of psychological distance. Psychological review, 117(2), 440.
+  - Myers, T. A., Maibach, E. W., Roser-Renouf, C., Akerlof, K., & Leiserowitz, A. A. (2013). The relationship between personal experience and belief in the reality of global warming. Nature Climate Change, 3(4), 343–347.
 
-  + Lee, T. M., Markowitz, E. M., Howe, P. D., Ko, C.-Y., & Leiserowitz, A. A. (2015). Predictors of public climate change awareness and risk perception around the world. Nature Climate Change, 5(11), 1014–1020.
+  - Nowak, A., Biesaga, M., Ziembowicz, K., Baran, T., & Winkielman, P. (2023). Subjective consistency increases trust. Scientific Reports, 13(1), 5657. 
 
-  + Lewandowska, W. M., Spanlang, B., Nowak, A., Talaga, S., Zurera, M. J. P., Ganza, R. P., Boros, A., Bartkowski, W., Ziembowicz, K., & Biesaga, M. (2025). Cooperation for environmental sustainability – a common pool resource virtual experience. 2025 IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and Workshops (VRW), 1542–1543.
+  - Nowak, A. K., Vallacher, R. R., Rychwalska, A., Roszczyńska-Kurasińska, M., Ziembowicz, K., Biesaga, M., & Kacprzyk-Murawska, M. (2019). Target in Control: Social Influence as Distributed Information Processing. Springer International Publishing.
 
-  + Wang, S., Hurlstone, M. J., Leviston, Z., Walker, I., & Lawrence, C. (2019). Climate change from a distance: An analysis of construal level and psychological distance from climate change. Frontiers in psychology, 10, 230.
+  - Trope, Y., & Liberman, N. (2010). Construal-level theory of psychological distance. Psychological review, 117(2), 440.
+
+  - Lee, T. M., Markowitz, E. M., Howe, P. D., Ko, C.-Y., & Leiserowitz, A. A. (2015). Predictors of public climate change awareness and risk perception around the world. Nature Climate Change, 5(11), 1014–1020.
+
+  - Lewandowska, W. M., Spanlang, B., Nowak, A., Talaga, S., Zurera, M. J. P., Ganza, R. P., Boros, A., Bartkowski, W., Ziembowicz, K., & Biesaga, M. (2025). Cooperation for environmental sustainability – a common pool resource virtual experience. 2025 IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and Workshops (VRW), 1542–1543.
+
+  - Wang, S., Hurlstone, M. J., Leviston, Z., Walker, I., & Lawrence, C. (2019). Climate change from a distance: An analysis of construal level and psychological distance from climate change. Frontiers in psychology, 10, 230.
 
 
 
