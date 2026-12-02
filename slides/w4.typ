@@ -115,7 +115,7 @@
     align: (left, center),
     [
       - Formalizing a theory into a model allows the researcher to describe their ideas in a precise and testable manner (Goldstone & Janssen, 2005; Epstein, 2008);
-      - Models are conceptually precise, their assumptions are clear; they allow formal deduction and an easy way to verify their internal validity (Timpone & Taber, 1996);
+      - Models are conceptually precise; their assumptions are clear; they allow formal deduction and an easy way to verify their internal validity (Timpone & Taber, 1996);
       - They provide an unambiguous way to communicate within the scientific community (Nowak, Rychwalska, & Borkowski, 2015).
     ],
     [
@@ -200,7 +200,7 @@
 
 #focus-slide(background: mainColor)[
   #set align(center)
-  To develope mental models!
+  To develop mental models!
 ]
 
 #slide(title: [Why simulate?])[
@@ -210,21 +210,22 @@
     align: (left, center),
     [
       #quote(attribution: "Nowak, Rychwalska, & Borkwoski, 2015")[
-        Mental models are the mind's replicas of phenomena, upon which humans manipulate to learn the mechanism and workings of the surrounding enviroment
+        Mental models are the mind's replicas of phenomena, which humans manipulate to learn the mechanism and workings of the surrounding environment.
       ]
       #v(10%)
 
-      Mental models develop most accurately through #highlight[itneraction] with the target system (Norman, 1983).
+      Mental models develop most accurately through #highlight[interaction] with the target system (Norman, 1983).
     ],
     [
+      #set text(size: 14pt)
       #cetz.canvas({
         import cetz.draw: *
 
         content((5, 3), [Mental Model])
         content((5,0), [#box(height: 4cm)[#image("png/stickman.png")]])
-        content((0,0), [#smallcaps[First Date]])
-        content((5,-6), [#box(height: 4cm)[#image("png/pattinson.jpg")]])
-        content((0,-6), [#smallcaps[Third Date]])
+        content((0,0), [#smallcaps[First Date:]])
+        content((5,-5), [#box(height: 4cm)[#image("png/pattinson.jpg")]])
+        content((0,-5), [#smallcaps[Third Date:]])
       })
     ]
   )
@@ -239,9 +240,9 @@
     [
       Cellular automata is a discrete model consisting of a grid of cells that evolve through a set of rules based on the states of neighboring cells.
 
-      - Orginally, it was conceived in the 1940s by Stanislaw Ulam and John von Neumann.
+      - Originally, it was conceived in the 1940s by Stanislaw Ulam and John von Neumann.
       
-      - In the 1970s John Horton Conway popularised a two-state, two-dimensional cellular automaton named Game of Life.
+      - In the 1970s, John Horton Conway popularised a two-state, two-dimensional cellular automaton named Game of Life.
     ],
     [
       #v(10%)
@@ -322,7 +323,7 @@
     column-gutter: 1em,
     [
       #v(10%)
-      #quote(attribution: "Schelling, 1971", quotes: true)[If an individual is surrounded by more individuals of different types than the number of individuals of their own type, then the individual moves from the current location to a random empty location.]
+      #quote(attribution: "Schelling, 1971", quotes: true)[If an individual is surrounded by more individuals of different types than by individuals of their own type, then the individual moves from the current location to a random empty location.]
     ],
     [ 
       #figure(
@@ -340,7 +341,7 @@
     [
       According to Berry (1980, 1997), minority-group members who wish to be part of the "host" society need to answer two key questions:
 
-      + To what to extent to maintain their heritage culture and identity?
+      + To what extent maintain their heritage culture and identity?
 
       + To what extent to seek contact with and participate in their "host" society?
 
@@ -395,7 +396,7 @@
         ),
         title: [Acculturation],
         [
-          Individuals do not wish to maintain their cultural identity, but prefer to maintain contacts with another culture.
+          Individuals do not wish to maintain their cultural identity, but prefer to maintain contact with another culture.
         ]
       )
     ],
@@ -474,10 +475,10 @@
     columns: (1fr, .7fr),
     column-gutter: 1em,
     [
-      Assumption of de Raad, Nowak, and Borkowski (2013) model:
+      Assumptions of the de Raad, Nowak, and Borkowski (2013) model:
 
-      - Individuals are assigned to a group and given an attitude towards the own and other groups ranging from -1 to 1.
-      - A decision to move would be made if a spot would provide higher level of happiness than the current location.
+      - Individuals are assigned to a group and given an attitude towards their own and other groups ranging from -1 to 1.
+      - A decision to move would be made if a spot would provide a higher level of happiness than the current location.
 
       Happiness function:
       $ H = A_("own") times root(2, N_("own")) + A_("other") times root(2, N_("other")) $
@@ -560,7 +561,7 @@
   ]
   #set text(size: 18pt)
   Pattern of intergroup contact between agents with equal and mutually positive
-  attitudes towards each other. In the picture on the left mutual attitudes are
+  attitudes towards each other. In the picture on the left, mutual attitudes are
   1.00; in the right picture the mutual attitudes are 0.50.
 ]
 
@@ -604,6 +605,11 @@
 #focus-slide(background: mainColor)[
   #set align(center)
   Is the model in the Trust Game realistic?
+]
+
+#focus-slide(background: mainColor)[
+  #set align(center)
+  Do you think it would be possible to address the same kind of questions using a different methods? If yes, how?
 ]
 
 #new-section-slide()[
@@ -663,4 +669,16 @@
       #image("png/colab_dsp.png")
     ]
   )
+]
+
+#slide(title: [Bibliography])[
+  #set text(14pt)
+  - De Raad, W. E., Nowak, A., & Borkowski, W. (2013). Modeling Dynamics of Multicultural Integration and Conflict. W K. Sycara, M. Gelfand, & A. Abbe (Red.), Models for Intercultural Collaboration and Negotiation (T. 6, s. 183–197). Springer Netherlands.
+  - Epstein, J. M. (2008) "Why Model?" Journal of Artificial Societies and Social Simulation, 11(4), 12.
+  - Goldstone, R. L., & Janssen, M. A. (2005). Computational models of collective behavior. Trends in Cognitive Sciences, 9(9), 424-430.
+  - Timpone, R. J., \& Taber, C. S. (1996). Computational Modeling. London: SAGE.
+  - Norman, D. A. (1983). Some observations on mental models. In D. Gentner & A. L. Stevens (Eds), Mental models, pp . 7-14. Hillsdale, NJ: Erlbaum.
+  - Nowak, A., Szamrej, J., & Latané, B. (1990). From private attitude to public opinion: A dynamic theory of social impact. Psychological review, 97(3), 362.
+  - Nowak, A., Rychwalska, A., & Borkowski, W. (2013). Why Simulate? To Develop a Mental Model. Journal of Artificial Societies and Social Simulation, 16(3), 12.
+  - Schelling, T. C. (1971). DYNAMIC MODELS OF SEGREGATION. Journal of Mathematical Psychology, 1, 143–186.
 ]
