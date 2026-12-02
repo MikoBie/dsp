@@ -266,6 +266,11 @@
   )
 ]
 
+#focus-slide(background: mainColor)[
+  #set align(center)
+  Can you think about social phenomena that could be modeled using cellular automata?
+]
+
 #slide(title: [Dynamical Theory of Social Influence])[
   #figure(
     image("png/dsi.png", height: 80%),
@@ -562,15 +567,72 @@
 ]
 
 #slide(title: [Trust Game])[
+  #grid(
+    columns: (1fr, 1fr),
+    align: (left, center),
+    [
+      #v(20%)
+      + Go to the Evolution of Trust website.
 
+      + Explore the game (please either switch off the music or use headphones).
+
+    ],
+    [
+      #figure(
+        image("png/trust_game.png", height: 10cm),
+        caption: [from #link("https://ncase.me/trust/")[Evolution of Trust] by Nicky Case]
+      )
+    ]
+  )
 ]
 
-#slide(title: [Trust Game simulation])[
-
+#focus-slide(background: mainColor)[
+  #set align(center)
+  What does the strategy in the Trust Game depend on?
 ]
 
-#slide(title: [Colab])[
-
+#focus-slide(background: mainColor)[
+  #set align(center)
+  Is the model in the Trust Game realistic?
 ]
 
+#new-section-slide()[
+  Practice!
+]
+
+#slide(title: [Google Colab])[
+  #grid(
+    columns: (1fr, 1fr),
+    align: (left, center),
+    [
+      #set par(justify: false)
+      #v(20%)
+      + Go to #link("https://colab.research.google.com")[https://colab.research.google.com]
+
+      + Press Upload Notebook.
+
+    ],
+    [
+      #image("png/colab_upload.png")
+    ]
+  )
+]
+
+#slide(title: [Google Colab])[
+  #grid(
+    columns: (1fr, 1fr),
+    align: (left, center),
+    [
+      #set par(justify: false)
+      #v(20%)
+      + Choose GitHub as the source for your notebook.
+
+      + Type: `MikoBie` in the search box.
+
+    ],
+    [
+      #image("png/colab_github.png")
+    ]
+  )
+]
 
