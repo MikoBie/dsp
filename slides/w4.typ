@@ -207,6 +207,7 @@
   #grid(
     columns: (1.5fr, 1fr),
     column-gutter: 1em,
+    align: (left, center),
     [
       #quote(attribution: "Nowak, Rychwalska, & Borkwoski, 2015")[
         Mental models are the mind's replicas of phenomena, upon which humans manipulate to learn the mechanism and workings of the surrounding enviroment
@@ -216,6 +217,15 @@
       Mental models develop most accurately through #highlight[itneraction] with the target system (Norman, 1983).
     ],
     [
+      #cetz.canvas({
+        import cetz.draw: *
+
+        content((5, 3), [Mental Model])
+        content((5,0), [#box(height: 4cm)[#image("png/stickman.png")]])
+        content((0,0), [#smallcaps[First Date]])
+        content((5,-6), [#box(height: 4cm)[#image("png/pattinson.jpg")]])
+        content((0,-6), [#smallcaps[Third Date]])
+      })
     ]
   )
 ]
@@ -636,3 +646,21 @@
   )
 ]
 
+
+#slide(title: [Google Colab])[
+  #grid(
+    columns: (1fr, 1fr),
+    align: (left, center),
+    [
+      #set par(justify: false)
+      #v(20%)
+      + Select: `dsp` from the list.
+
+      + Open: `N1`.
+
+    ],
+    [
+      #image("png/colab_dsp.png")
+    ]
+  )
+]
